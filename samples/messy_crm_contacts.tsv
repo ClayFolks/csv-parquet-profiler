@@ -1,0 +1,936 @@
+contact_id	full_name	email	phone	company	job_title	lead_source	lifecycle_stage	country	created_date	last_contacted	annual_revenue	employees	opt_in
+CRM-5467	Sara Dubois	sara.dubois18@mail.test	(516) 525-5626	Northwind Traders	Analyst	Cold Email	customer	USA	11/03/2025			56	no
+CRM-5829	Mason Kim	mason.kim40@inbox.test	673-475-2595	Hooli	Procurement Lead	Referral	churned	United Kingdom	2024-02-06	2024-05-04	657660		no
+CRM-5280	Lucas Garcia	lucas.garcia12@corp.example	(613) 423-6615	Initech	VP Sales	LinkedIn	churned	UK	07-Nov-2025		18793296	75	
+CRM-5120	Lucas Haddad	lucas.haddad96@example.com	463.444.4436	Acme Corp	Procurement Lead	Website	marketing qualified		2026-05-28	2026-09-14	$3,416,087	278	no
+CRM-5204	Omar Smith	omar.smith24@inbox.test	352.747.2191	Soylent Labs	Marketing Manager	Trade Show	marketing qualified	Germany	2024-05-10	2024-12-26		104	N
+CRM-5091	Ava Patel	ava.patel47@corp.example	+1 299 566 4741	Initech	Operations Director	Referral	sales qualified	Canada	10-May-2025	2025-06-06	$8,955,133	140	yes
+CRM-5089	Ethan Silva	ethan.silva13@inbox.test	+1 254 873 1275	Hooli		Webinar	marketing qualified	United Kingdom	2025-04-27				yes
+CRM-5628	Mason Silva	mason.silva79@inbox.test	(231) 252-2909	Initech	CEO	Trade Show	lead	UK	21-May-2025	2025-12-14		626	1
+CRM-5359	Leila Haddad	leila.haddad36@corp.example	(237) 636-7116	Umbrella Health	Founder	Partner	sales qualified	United Kingdom	06-Jan-2024	2024-05-26	1602378		yes
+CRM-5519	Nina Khan	nina.khan99@mail.test	281.267.5573	Vandelay Imports		Cold Email	sales qualified	United Kingdom	2024-01-16			18	TRUE
+CRM-5266	Amir Patel	amir.patel28@corp.example	668-315-4827	Soylent Labs		Webinar	churned	United Kingdom	2025-02-02	2025-11-18	5875303	37	0
+CRM-5686	Mia Brown	mia.brown27@example.com	567.288.6040	Vandelay Imports	Procurement Lead	Cold Email	opportunity	France	26-May-2024	2025-03-14		16	false
+CRM-9012	Omar Muller	omar.muller65@example.com	(316) 963-5671			Cold Email	customer	France	2026-07-07	2027-02-20		73	0
+CRM-5538	Mia Garcia	mia.garcia53@example.com	(645) 984-8291	Northwind Traders	VP Sales	Cold Email	marketing qualified	US	05/12/2026				TRUE
+CRM-5590	Noah Haddad	noah.haddad27@example.com	425-908-4225	Stark Logistics	Analyst	Referral	marketing qualified		01-Jul-2025	2025-07-03	4121471	16	0
+CRM-5421	Sophia Silva	sophia.silva88@mail.test	unknown	Stark Logistics	Operations Director	Webinar	opportunity	Canada	03/20/2024		583208	53	no
+CRM-5579	Emma Garcia	emma.garcia95@example.com	(812) 903-1789	Stark Logistics	Procurement Lead	Cold Email	sales qualified	United States	2024-07-23		$1,530,142	14	
+CRM-5355	Noah Haddad	noah.haddad90@corp.example	+1 805 422 7960	Acme Corp	CEO	Webinar	opportunity	USA	2025-03-13		$2,593,651	96	N
+CRM-5094	Sophia Patel	SOPHIA.PATEL71@CORP.EXAMPLE	unknown	Globex	Analyst	Cold Email	sales qualified	United Kingdom	03-Mar-2026			44	false
+CRM-5259	Nina Garcia	nina.garcia35@corp.example	(556) 700-1479	Northwind Traders	Marketing Manager	Website	customer	united states	27-Oct-2025	2026-06-19	4688424	145	false
+CRM-5113	Olivia Dubois		(891) 368-8146	Hooli	Procurement Lead	Partner	lead	USA	2025-06-26		78957010	194	no
+CRM-5055	Sophia Silva	sophia.silva71@mail.test	+1 817 262 4012	Vandelay Imports	Procurement Lead	LinkedIn	sales qualified	USA	2025-10-06	2026-06-09	$1,599,861	292	1
+CRM-5866	Jon Kim	jon.kim5@corp.example	+1 726 948 7793	Hooli		Webinar	marketing qualified	USA	2024-04-04	2024-04-12	7817519	46	Y
+CRM-5724	Nina Kim	nina.kim74 at mail.test	270-784-6237	Soylent Labs	cto	Trade Show	churned	France	2025-03-15		1306451	19	0
+CRM-5282	Liam Smith	liam.smith70@inbox.test	375.873.2170	Soylent Labs	Marketing Manager	Webinar	marketing qualified	Canada	09/26/2024	2024-12-26		17	Y
+CRM-5342	Emma Khan	emma.khan25@corp.example	+1 481 474 6737	Soylent Labs	Analyst	Referral	customer	Canada	2024-07-07		1917189	287	
+CRM-5044	Sara Carter	sara.carter81 at corp.example	+1 815 870 7955		Analyst	Webinar	lead	UK	04/16/2026	2026-09-07	$1,147,072	69	TRUE
+CRM-5383	Leila Rossi	leila.rossi59@example.com	852-889-3783	Vandelay Imports	CEO	Referral	marketing qualified	France	10/07/2025	2026-04-13	4548728	570	1
+CRM-5812	Mason Haddad	mason.haddad31@example.com	(200) 289-2291	Initech	Analyst	Cold Email	marketing qualified	US	2025-12-14		1117764	12	Y
+CRM-5057	Ava Khan	ava.khan62@corp.example	384.923.9107	Umbrella Health	Procurement Lead	Website	marketing qualified	USA	2025-03-03			61	0
+CRM-5568	Ava Khan	ava.khan68@mail.test	432.991.6354	Vandelay Imports	CEO	Website	churned	UK	2025-09-23	2026-03-21		285	
+CRM-5476	Liam Khan	liam.khan64@example.com	unknown	Vandelay Imports	CEO	Partner	churned	United Kingdom	22-Jun-2026		3422842	23	TRUE
+CRM-5587	Jon Nguyen	jon.nguyen66@inbox.test	(667) 797-8874	Initech	Operations Director	Trade Show	opportunity	United Kingdom	2024-03-11	2024-06-15		13	N
+CRM-5174	Noah Nguyen	noah.nguyen50@corp.example	271-836-1706	Globex	Procurement Lead	Webinar	sales qualified	France	2026-07-14	2026-11-01	$686,331	226	TRUE
+CRM-5589	Liam Nguyen	liam.nguyen96@inbox.test	408.649.2622	Wayne Foods	Marketing Manager	LinkedIn	marketing qualified	Germany	07/09/2024	2024-12-22	1091692	10	0
+CRM-5076	Jon Silva	jon.silva70@corp.example	965-986-8307		Procurement Lead	Partner	opportunity	United States	08-Nov-2025			408	0
+CRM-5863	Liam Silva	liam.silva13@example.com	362-662-2415	Initech	CEO	Cold Email	customer	US	2025-12-23		1875237	22	false
+CRM-5635	Liam Kim	liam.kim55@mail.test	+1 205 769 4668	Globex	Procurement Lead	Cold Email	marketing qualified	UK	15-Mar-2024	2025-01-02		185	N
+CRM-5118	Nina Muller	nina.muller39 at example.com	(441) 689-7471	Globex	CEO	LinkedIn	sales qualified	USA	01-Jul-2024		601298	650	1
+CRM-5459	Nina Rossi	nina.rossi24@corp.example	227-495-1256	Northwind Traders	CEO	LinkedIn	churned	UK	05/03/2024	2025-01-10	$1,527,831	128	TRUE
+CRM-5877	Amir Brown	AMIR.BROWN71@CORP.EXAMPLE	235.696.8178	Stark Logistics	cto	LinkedIn	customer	United States	2024-11-20		11369110		N
+CRM-5380	Noah Carter	noah.carter50@example.com	unknown	Northwind Traders	Analyst	Partner	lead	US	2025-12-18		1271515	64	yes
+CRM-5157	Jon Kim	jon.kim73@example.com	297-763-1741	Northwind Traders		LinkedIn	marketing qualified	US	2024-05-31		3439086	76	Y
+CRM-5752	Sophia Rossi	sophia.rossi68@corp.example	(271) 235-9083	Acme Corp		Trade Show	sales qualified	United Kingdom	09/26/2025	2026-01-05		11	N
+CRM-5647	Liam Kim	liam.kim42@corp.example	(310) 760-5029	Umbrella Health	Marketing Manager	Website	churned	UK	2025-01-19		924024	149	1
+CRM-5706	Jon Garcia		831.738.4584	Umbrella Health	CEO	LinkedIn	customer	USA	12/23/2025	2026-04-21	18246318	152	TRUE
+CRM-5336	Jon Brown	jon.brown54@inbox.test	+1 613 768 6775	Northwind Traders	Founder	Webinar	lead	united states	2024-10-11	2025-05-10	$3,647,742	11	TRUE
+CRM-5456	Mia Nguyen	mia.nguyen61@corp.example	+1 496 841 4931	Northwind Traders	Analyst	Trade Show	marketing qualified	US	2026-03-23	2026-09-15	367935	59	N
+CRM-5349	Noah Carter	noah.carter51@corp.example	526.452.3533	Acme Corp	Analyst	LinkedIn	customer	France	2024-09-03	2025-01-31	$2,903,808	26	1
+CRM-5850	Sophia Kim	sophia.kim13@example.com	+1 943 843 2728	Northwind Traders	Operations Director	Website	marketing qualified	United States	2024-09-16		1591061	8	1
+CRM-5169	  amir nguyen 	amir.nguyen29@mail.test	(890) 792-9218	Vandelay Imports	VP Sales	Referral	customer	United States	2025-03-08				false
+CRM-5840	Ethan Nguyen	ethan.nguyen74@corp.example	(986) 606-3516	Northwind Traders	CEO	Webinar	customer	France	06/08/2025				false
+CRM-5592	Liam Carter	liam.carter26 at corp.example	783.866.2830	Stark Logistics	Operations Director	Partner	customer	France	08/12/2026	2027-04-07	176944	38	
+CRM-5506	  ava garcia 	ava.garcia42@example.com	566.777.1379			LinkedIn	lead		2025-01-27	2025-03-22	1967922	110	0
+CRM-5809	Noah Khan	noah.khan94@example.com	692-886-2922	Hooli		Referral	opportunity	united states	2026-07-17	2026-12-22	$3,656,605	38	TRUE
+CRM-5744	Sophia Haddad	sophia.haddad67@example.com	672-735-9230			Cold Email	lead	United Kingdom	20-Mar-2024		11540832	135	0
+CRM-5245	Omar Kim	omar.kim94@mail.test	601.773.8382	Umbrella Health	Operations Director	Website	churned	USA	30-Jun-2025	2026-04-21	$1,827,331	37	false
+CRM-5389	Sophia Silva	sophia.silva45 at corp.example	706-405-4450	Initech	CEO	Trade Show	opportunity	Germany	18-Dec-2025	2026-07-11		408	0
+CRM-5163	Amir Haddad	amir.haddad33@inbox.test	unknown	Initech	CEO	Cold Email	churned	USA	01/22/2026	2026-09-09	21043789		no
+CRM-5317	Sophia Rossi		674-568-3480	Stark Logistics	cto	LinkedIn	customer		2025-10-14	2026-05-25		1737	Y
+CRM-5533	Mia Patel	mia.patel95@mail.test	(497) 805-9560	Wayne Foods	VP Sales	Referral	customer	USA	18-May-2025		$1,612,807	114	N
+CRM-5698	Sophia Nguyen	sophia.nguyen28@inbox.test	(602) 962-2887	Wayne Foods		Webinar	opportunity	Germany	04/30/2025	2026-01-24	9174270	303	Y
+CRM-5612	Noah Garcia	NOAH.GARCIA82@EXAMPLE.COM	325-416-9117	Northwind Traders		Cold Email	marketing qualified	Germany	2025-07-11	2025-09-18	2435099	23	1
+CRM-5250	Mason Kim	mason.kim21 at corp.example	(813) 921-2799	Initech	Procurement Lead	LinkedIn	marketing qualified	France	2025-05-20		$1,221,349	594	TRUE
+CRM-5087	Jon Khan	jon.khan76@inbox.test	(630) 927-1617	Acme Corp	cto	Webinar	churned	UK	26-Aug-2024	2024-11-09		214	yes
+CRM-5445	Amir Rossi	amir.rossi53@example.com	+1 340 554 7644	Wayne Foods	Marketing Manager	Trade Show	customer	US	2025-12-23	2026-02-23	8746380	434	
+CRM-5583	Sophia Rossi	sophia.rossi87@corp.example	766-763-2147	Soylent Labs	Founder	Cold Email	churned	US	2026-09-24	2027-02-07	2264889	35	N
+CRM-5782	Liam Patel		+1 873 535 1370	Northwind Traders	Operations Director	Referral	lead	USA	2024-07-06	2025-01-21	6738811	29	N
+CRM-5479	Olivia Haddad	olivia.haddad97@inbox.test	340.299.4011	Stark Logistics	Procurement Lead	Referral	marketing qualified	Canada	2026-04-24	2026-06-20	2562050	25	yes
+CRM-5127	Ava Silva		379.865.8654	Umbrella Health	Operations Director	Website	sales qualified	Germany	08/24/2025	2026-06-18	977554	14	0
+CRM-5021	Lucas Rossi	lucas.rossi15@inbox.test	(639) 538-1726	Umbrella Health	Marketing Manager	Trade Show	opportunity	united states	2024-04-14			30	0
+CRM-5669	Liam Dubois		+1 730 915 2834	Hooli	cto	Trade Show	customer	united states	2026-04-25	2026-12-18	568992		TRUE
+CRM-5573	Omar Brown	omar.brown78@inbox.test	(919) 934-9451	Soylent Labs		LinkedIn	customer	United States	02/13/2025	2025-08-30	$287,506	291	TRUE
+CRM-9599	Liam Nguyen	liam.nguyen31@example.com	+1 489 413 9161	Acme Corp	VP Sales	Website	lead	Canada	03-Jul-2025		5679259	139	0
+CRM-5406	Olivia Dubois	olivia.dubois3@example.com	623-256-9267	Acme Corp	CEO	Partner	marketing qualified	USA	22-Apr-2025	2025-10-31	5225289		false
+CRM-5268	Amir Nguyen	amir.nguyen43@inbox.test	472-213-3815	Northwind Traders	Operations Director	Partner	sales qualified	US	2026-05-05		$1,494,968	6	0
+CRM-5524	Sophia Brown	sophia.brown11@corp.example	(861) 886-5051	Wayne Foods	cto	LinkedIn	marketing qualified		2025-10-23	2025-10-28	9015303	852	no
+CRM-5035	Amir Dubois	amir.dubois27@inbox.test	789-407-6818	Umbrella Health		Website	sales qualified	Canada	13-Feb-2024	2024-04-30	1979276	89	Y
+CRM-5254	Mason Dubois	mason.dubois72@example.com	+1 679 616 3269	Initech	Founder	Trade Show	customer	united states	29-Sep-2024		1672823	22	
+CRM-5607	Sara Brown	sara.brown90@corp.example	unknown	Wayne Foods		Trade Show	customer	Germany	2026-08-10	2026-12-07	5850056	38	0
+CRM-5704	Mia Garcia	mia.garcia40@inbox.test	943-324-5482	Soylent Labs	Procurement Lead	LinkedIn	marketing qualified	United States	17-Dec-2024	2025-05-02	6700251	12	no
+CRM-5769	Lucas Rossi	lucas.rossi37@mail.test	203.331.2975	Umbrella Health	Operations Director	LinkedIn	opportunity	France	11-Jan-2025	2025-07-03		21	1
+CRM-5312	Omar Smith	omar.smith42@example.com	326-677-3314	Acme Corp	VP Sales	Partner	lead	France	2025-03-16	2025-11-27	$23,914,173	893	1
+CRM-5581	Ethan Rossi	ethan.rossi20 at inbox.test	465.955.2170		Analyst	Partner	opportunity	Germany	2026-03-10	2026-04-10	887148	28	0
+CRM-5645	Ava Rossi	ava.rossi94@mail.test	+1 412 738 6953		Analyst	Cold Email	customer	Canada	2025-05-12	2025-06-18	$336,696		false
+CRM-5511	Olivia Carter	olivia.carter22@inbox.test	+1 204 569 8622	Acme Corp	Operations Director	Referral	churned		07/22/2024	2024-12-25	3225474	32	TRUE
+CRM-5611	Omar Garcia	omar.garcia82@mail.test	807-476-8978	Acme Corp	Marketing Manager	LinkedIn	sales qualified		04-Feb-2025	2025-10-06	238859	89	
+CRM-5430	Jon Smith	jon.smith11@example.com	+1 203 635 1267	Vandelay Imports	CEO	Trade Show	customer	United Kingdom	2026-03-11	2026-08-06	1852415	71	
+CRM-5295	Amir Brown	amir.brown55@corp.example	+1 380 725 3263	Vandelay Imports	Operations Director	Partner	churned	UK	2026-07-01	2026-08-01	1242306	407	yes
+CRM-5497	Nina Silva	nina.silva51@inbox.test	+1 805 205 1741	Globex	VP Sales	LinkedIn	opportunity	United Kingdom	05/03/2026	2027-01-24		18	
+CRM-5651	Emma Rossi	emma.rossi92@corp.example	512.477.9298	Stark Logistics	Operations Director	Cold Email	marketing qualified	UK	12/14/2025	2026-04-07	1234297	170	no
+CRM-5580	Leila Carter	leila.carter52@inbox.test	781-706-8165	Initech	Procurement Lead	Webinar	marketing qualified	United Kingdom	07/12/2026	2026-12-08		58	TRUE
+CRM-5763	Sophia Haddad	sophia.haddad82@inbox.test	346.382.9898	Wayne Foods		Website	opportunity	Germany	20-Jan-2025	2025-06-29		66	no
+CRM-5865	Ava Smith	AVA.SMITH64@EXAMPLE.COM	366-747-6380	Wayne Foods	Analyst	Referral	churned	Canada	07/17/2026	2027-01-27	249354	66	TRUE
+CRM-5373	Liam Patel	liam.patel7@inbox.test	+1 747 599 8194	Northwind Traders	Founder	LinkedIn	marketing qualified	Germany	01/26/2026	2026-06-21	$3,336,524	10	
+CRM-5522	Liam Silva	liam.silva88@mail.test	(963) 961-4642	Northwind Traders		Partner	sales qualified	USA	08/15/2024	2024-10-19	$926,287	104	yes
+CRM-5499	Olivia Dubois	olivia.dubois60@corp.example	unknown	Soylent Labs	Founder	Website	churned	US	2024-03-27	2024-11-21	1167805	49	N
+CRM-5514	Liam Nguyen	liam.nguyen62@corp.example	452-891-7668	Hooli	Operations Director	LinkedIn	opportunity	UK	07/11/2024	2025-04-05	1287321	406	1
+CRM-5596	Mia Carter	mia.carter98@corp.example	+1 977 820 2064	Wayne Foods	Analyst	Partner	sales qualified	US	2025-09-17	2025-12-16		32	1
+CRM-5717	Liam Carter	liam.carter15@inbox.test	368-799-7798	Soylent Labs	VP Sales	Cold Email	opportunity	Germany	09-Jul-2024	2024-07-12	4251412	81	yes
+CRM-5874	Omar Nguyen	omar.nguyen29@mail.test	+1 728 933 8393	Acme Corp	Procurement Lead	Website	marketing qualified	united states	2025-10-10		$1,901,718	263	yes
+CRM-5422	Leila Khan	leila.khan47@corp.example	+1 907 282 1533		VP Sales	Referral	churned	United States	08/13/2025	2025-11-24	6488273	42	no
+CRM-5756	Ava Brown	ava.brown64@example.com	(701) 666-5951	Hooli	VP Sales	Partner	customer	UK	04/22/2024	2024-07-14	$11,015,809	215	1
+CRM-5411	Lucas Rossi	lucas.rossi40@corp.example	571-708-9588	Globex	cto	Webinar	churned	UK	08/04/2026	2026-11-07		30	Y
+CRM-9038	Amir Kim	amir.kim29@inbox.test	unknown	Initech	cto	Trade Show	sales qualified		2025-08-05		$10,716,251	14	
+CRM-5172	Sophia Kim	sophia.kim42@mail.test	(859) 821-1716	Initech	CEO	LinkedIn	marketing qualified	Germany	2024-07-02	2024-08-18	557836	6	false
+CRM-5713	Amir Silva	AMIR.SILVA81@EXAMPLE.COM	+1 404 281 1590	Umbrella Health		Referral	marketing qualified	united states	16-Nov-2025	2026-08-26	2841263	29	1
+CRM-9242	  leila rossi 	leila.rossi80@mail.test	(567) 988-4584	Soylent Labs	CEO	Referral	opportunity	Canada	11/18/2024	2025-04-07	$8,533,425	20	Y
+CRM-5789	Jon Smith	jon.smith39 at example.com	+1 663 247 3099		VP Sales	Partner	customer	UK	01/17/2025		2338101	53	Y
+CRM-5226	Sara Silva	sara.silva77@corp.example	664-557-1259	Initech	VP Sales	Cold Email	churned	Germany	2024-04-04	2024-04-11	1491193	128	
+CRM-5011	  mia kim 	mia.kim36@corp.example	+1 623 923 2000		VP Sales	Referral	customer	France	07/20/2024	2025-04-11	2091541	464	TRUE
+CRM-5066	Mason Kim	mason.kim9@inbox.test	(202) 901-6161	Globex	VP Sales	Webinar	opportunity	UK	2025-12-05			132	Y
+CRM-5028	Noah Garcia	noah.garcia53@example.com	+1 975 252 4489	Soylent Labs	CEO	Webinar	marketing qualified	United States	03/22/2026		$5,216,757	67	TRUE
+CRM-5203	  mia muller 	mia.muller15@example.com	+1 855 750 6856	Hooli	cto	LinkedIn	marketing qualified	US	18-Mar-2025		$4,857,550	48	TRUE
+CRM-5399	Omar Carter	omar.carter90@example.com	(924) 611-8136	Northwind Traders	Procurement Lead	Webinar	marketing qualified	France	21-Jan-2024			306	1
+CRM-5111	Sophia Patel	sophia.patel55@corp.example	+1 630 238 5521	Hooli	CEO	Cold Email	churned	Canada	10/19/2024	2025-02-13	2409892	10	1
+CRM-5572	Lucas Garcia	lucas.garcia34 at corp.example	629-968-3958	Initech	Analyst	Webinar	marketing qualified	France	2024-02-19				false
+CRM-5792	Olivia Kim	olivia.kim96@mail.test	+1 385 470 6288	Initech	CEO	Referral	sales qualified	US	09/25/2026	2027-02-07	631782	10	false
+CRM-5828	Noah Patel	noah.patel16@inbox.test	+1 649 823 8370	Northwind Traders	Procurement Lead	Trade Show	opportunity	France	2026-05-30	2026-08-12		31	TRUE
+CRM-5609	Sara Dubois	sara.dubois61@example.com	+1 218 904 2247	Hooli		Website	opportunity	USA	2024-03-05		5725450	67	N
+CRM-5041	Sara Dubois	sara.dubois29@example.com	363.970.4106	Stark Logistics	cto	Referral	churned	United Kingdom	01-Apr-2024	2024-09-09		42	
+CRM-5267	Liam Rossi		271.203.6063	Umbrella Health	VP Sales	Website	opportunity	US	2025-04-18	2025-10-04	$4,819,629		no
+CRM-5899	Sophia Haddad	sophia.haddad9@example.com	801.698.4153	Hooli	Procurement Lead	Website	lead	Germany	25-Aug-2026	2026-11-26	$1,131,443	122	no
+CRM-5081	Sara Kim	sara.kim91@mail.test	+1 356 354 8842		Operations Director	LinkedIn	opportunity	US	05/20/2026		6411734		yes
+CRM-5892	Amir Garcia	amir.garcia65@example.com	(564) 949-9396	Initech	VP Sales	Cold Email	sales qualified	US	26-Oct-2024	2025-05-02		26	Y
+CRM-5765	Emma Brown	emma.brown71@example.com	(300) 311-6631	Initech	VP Sales	LinkedIn	lead	USA	2025-02-19	2025-12-11	1224864	125	TRUE
+CRM-5650	Sophia Brown	sophia.brown80@example.com	+1 563 920 7235	Umbrella Health	cto	Webinar	lead	France	2025-10-12	2025-10-25	1880417	39	
+CRM-5257	Olivia Smith	olivia.smith92@example.com	+1 791 991 1113		VP Sales	Referral	lead	US	2024-07-04	2024-08-24	$2,763,964	6	Y
+CRM-5551	Ethan Carter	ethan.carter13@example.com	332.291.8756	Northwind Traders	Analyst	Trade Show	lead	United States	2026-01-21	2026-07-04	3133974	153	Y
+CRM-5237	Amir Smith	amir.smith33@mail.test	(288) 399-8598	Acme Corp	VP Sales	Webinar	opportunity	USA	06/12/2024		$914,901	122	yes
+CRM-5440	Leila Patel	leila.patel75@inbox.test	278.741.6117	Umbrella Health	Founder	Webinar	marketing qualified	united states	2026-03-14	2026-05-18		11	0
+CRM-5599	Liam Nguyen	liam.nguyen31@example.com	+1 489 413 9161	Acme Corp	VP Sales	Website	lead	Canada	03-Jul-2025		5679259	139	0
+CRM-5390	Ava Smith	ava.smith89@example.com	+1 307 409 3165	Soylent Labs	VP Sales	Cold Email	marketing qualified	UK	11/04/2025	2025-12-27	1541686	61	TRUE
+CRM-5100	Leila Patel	leila.patel10@example.com	808-965-1828	Wayne Foods	Operations Director	Partner	marketing qualified	United Kingdom	03/13/2026	2026-10-09	3696248	22	N
+CRM-5403	  sara khan 	sara.khan56@inbox.test	658.472.1180	Soylent Labs	Procurement Lead	Cold Email	churned	UK	2025-09-21		925077	39	N
+CRM-5137	Leila Silva	leila.silva36@corp.example	+1 413 482 2092	Wayne Foods		Webinar	lead	US	2024-05-07		1772907	4	yes
+CRM-5488	Sophia Brown	sophia.brown65@mail.test	(983) 772-1377	Hooli		Cold Email	sales qualified	US	2025-07-06	2026-03-09	2918554	34	yes
+CRM-5225	Leila Kim	leila.kim63@mail.test	unknown	Acme Corp	Marketing Manager	LinkedIn	lead	France	05/11/2025	2025-10-08	3527465	60	Y
+CRM-5550	Emma Smith	emma.smith76@example.com	778-953-8996	Globex	cto	Trade Show	customer	USA	07/22/2026	2027-03-30	4889557	2	
+CRM-5595	Sophia Garcia	sophia.garcia20@example.com	836.813.8993	Initech	Founder	Referral	marketing qualified	Canada	12-Jun-2024	2024-07-21	1366714	9	
+CRM-5842	Ava Brown	ava.brown92@mail.test	(545) 279-1115	Soylent Labs	Analyst	Website	churned		2024-09-06			65	false
+CRM-5646	Ava Khan	ava.khan84 at mail.test	519.746.8289	Wayne Foods	Founder	LinkedIn	marketing qualified	United States	16-Jan-2025	2025-09-05	$1,432,248	54	1
+CRM-5859	Ethan Nguyen	ethan.nguyen28@mail.test	unknown		CEO	LinkedIn	churned	US	2026-04-27			443	yes
+CRM-5074	Ethan Khan		(595) 584-7651	Stark Logistics	cto	Referral	lead	UK	2025-12-17	2026-06-23	2816878	27	0
+CRM-5151	Omar Brown	omar.brown60@example.com	(670) 646-8583	Acme Corp		Cold Email	sales qualified	Canada	2024-11-09		4353812	96	yes
+CRM-5517	Jon Patel	jon.patel57@inbox.test	610-298-7527	Wayne Foods	CEO	Referral	opportunity	USA	15-Dec-2025	2026-06-14	1606622	12	Y
+CRM-5670	Sara Patel	sara.patel56@inbox.test	+1 473 917 8768	Hooli	Operations Director	Webinar	sales qualified	united states	22-Jun-2025	2026-03-09		156	no
+CRM-5104	Lucas Silva	lucas.silva69 at example.com	703.333.5945	Soylent Labs	Analyst	Website	churned		08/09/2025	2025-08-24		24	yes
+CRM-9840	Ethan Nguyen	ethan.nguyen74@corp.example	(986) 606-3516	Northwind Traders	CEO	Webinar	customer	France	06/08/2025				false
+CRM-5299	Liam Garcia	liam.garcia25@mail.test	(241) 380-9243	Initech	Analyst	Trade Show	churned	UK	07/25/2026	2026-12-04	2453480	19	1
+CRM-5887	  lucas dubois 	lucas.dubois56@example.com	964.270.4031	Hooli	Founder	Trade Show	churned	Canada	2025-05-13	2025-10-11	4555746		1
+CRM-5362	Amir Dubois		+1 216 854 4006	Umbrella Health	Founder	Trade Show	opportunity	USA	2024-11-17		3810117		0
+CRM-5171	Mason Nguyen	mason.nguyen55@corp.example	(984) 314-7272	Vandelay Imports	CEO	Webinar	marketing qualified	USA	09/14/2025	2025-10-10	2650910	170	
+CRM-5885	Lucas Patel	lucas.patel99 at example.com	(420) 823-6323	Hooli	CEO	Cold Email	lead		2026-09-18		1256250	44	no
+CRM-5376	Ava Garcia	ava.garcia61@corp.example	(213) 615-8434	Initech	cto	LinkedIn	opportunity	united states	2025-04-16		2049919	187	Y
+CRM-5183	Olivia Nguyen	olivia.nguyen44 at corp.example	777-906-6572	Initech	Marketing Manager	Webinar	opportunity	Canada	2024-06-22		72310		false
+CRM-5082	  omar dubois 	omar.dubois82@example.com	814.305.3528	Vandelay Imports	Procurement Lead	Referral	sales qualified	US	08/09/2024		3685476	188	false
+CRM-5833	Sara Patel	sara.patel4@example.com	+1 911 424 9550	Initech	Procurement Lead	Website	opportunity	Germany	03/31/2025	2025-05-22	3011373	42	0
+CRM-5585	Nina Carter	nina.carter48@mail.test	328-574-4183	Globex	Analyst	Trade Show	marketing qualified	US	12/30/2025	2026-03-01	1561392	31	Y
+CRM-5851	Olivia Rossi	olivia.rossi25@example.com	836.382.3166	Umbrella Health	Marketing Manager	Cold Email	marketing qualified	united states	2025-02-14			62	0
+CRM-5085	Leila Brown	leila.brown1@mail.test	757.429.7063	Northwind Traders	Founder	Cold Email	sales qualified	united states	2025-10-17			159	TRUE
+CRM-5274	Nina Muller	nina.muller59@example.com	+1 435 354 4236	Stark Logistics	Operations Director	Webinar	marketing qualified	UK	06-Sep-2024	2024-10-23	1199404		no
+CRM-5793	Olivia Kim	olivia.kim68@example.com	+1 345 912 5611	Hooli	CEO	Trade Show	customer	US	2025-06-03	2026-01-09	$1,719,774	20	false
+CRM-5540	Amir Brown	amir.brown39@example.com	(536) 427-8903	Umbrella Health	Founder	Partner	customer	United Kingdom	2025-08-27		4240839	80	Y
+CRM-5190	Leila Kim		unknown	Soylent Labs	Analyst	Referral	opportunity	United States	2024-12-30	2025-06-06	5905622	184	
+CRM-5534	Jon Rossi	jon.rossi61@inbox.test	508.686.9824	Globex	VP Sales	Website	customer	France	26-Oct-2024	2024-12-07	3551028	86	Y
+CRM-5170	  jon rossi 	jon.rossi96@corp.example	+1 254 688 5758	Hooli	cto	LinkedIn	marketing qualified	United States	24-Sep-2026		$1,246,033	64	no
+CRM-5189	Mason Muller	mason.muller98@inbox.test	975.857.4383		CEO	Partner	customer	Germany	26-Apr-2024		2314919	60	0
+CRM-5071	Noah Patel	noah.patel3@inbox.test	+1 475 400 7228	Initech	CEO	Cold Email	opportunity	USA	2025-01-15	2025-04-08		93	false
+CRM-5712	Sophia Dubois	sophia.dubois94@inbox.test	+1 763 639 1485	Acme Corp	Founder	Referral	lead	US	21-Aug-2024	2025-04-14	1871790	96	1
+CRM-5610	Ava Muller	ava.muller11@inbox.test	+1 899 709 6784	Wayne Foods	cto	Trade Show	marketing qualified	USA	2024-01-20	2024-07-31		14	0
+CRM-5110	  amir smith 	amir.smith57@inbox.test	944.783.9099	Stark Logistics	CEO	Website	opportunity	Germany	2024-05-26		764737	6	no
+CRM-5001	Olivia Silva		(934) 814-6919	Northwind Traders	Founder	Trade Show	marketing qualified		2026-09-23	2027-01-03	2597418	15	1
+CRM-5210	Sara Dubois	sara.dubois32@mail.test	881-439-2752	Umbrella Health	cto	Trade Show	churned	united states	07/16/2026	2026-09-02	$2,059,890	388	TRUE
+CRM-5484	Sara Rossi	sara.rossi68@inbox.test	(202) 341-8863	Initech	VP Sales	Referral	sales qualified		2025-04-11	2026-01-10		32	TRUE
+CRM-5305	Omar Rossi	omar.rossi50@example.com	243.410.3282	Umbrella Health	VP Sales	Referral	churned	Canada	2025-06-30	2026-03-02	$1,822,403	73	N
+CRM-5325	Amir Haddad	amir.haddad67@corp.example	528.367.1468	Globex	Analyst	Webinar	sales qualified	United Kingdom	2025-05-27		9126288	93	no
+CRM-5495	Nina Brown	nina.brown15@mail.test	(220) 797-2500	Umbrella Health	Operations Director	Website	marketing qualified	USA	2024-09-24	2025-01-15	2931679		Y
+CRM-5879	Sara Silva	sara.silva2@mail.test	unknown	Acme Corp	cto	Trade Show	lead	Canada	14-Feb-2025	2025-03-01	$2,643,548	34	yes
+CRM-5402	Mia Patel	mia.patel79@example.com	466.322.8377		Founder	LinkedIn	opportunity	UK	2026-08-15	2026-10-01	12983657	54	yes
+CRM-5882	Mason Garcia	mason.garcia82@example.com	644-348-1428	Initech	Procurement Lead	Trade Show	opportunity	United Kingdom	01/07/2024	2024-07-07	4803086	5	
+CRM-5426	Lucas Silva	lucas.silva25@mail.test	(983) 698-9421	Umbrella Health	Marketing Manager	Trade Show	customer	United Kingdom	2026-07-02	2026-07-21		72	false
+CRM-5286	Omar Garcia	omar.garcia46@corp.example	549-515-2092	Initech	Analyst	Referral	customer	United Kingdom	2025-01-17		1729388	26	false
+CRM-5208	Lucas Silva	lucas.silva3@corp.example	740-985-8753	Initech	Operations Director	Referral	customer	US	07/11/2024		$3,842,404	26	Y
+CRM-5552	Omar Silva	omar.silva10@corp.example	unknown	Globex	Founder	Cold Email	lead	united states	2025-11-28	2025-12-13	284324	6	1
+CRM-5563	Nina Dubois	nina.dubois9@corp.example	+1 718 604 3132		Analyst	Cold Email	opportunity	Germany	03/30/2026		2766627		0
+CRM-5512	Noah Kim	noah.kim18@corp.example	916-818-8160	Soylent Labs	Procurement Lead	Partner	sales qualified	united states	2024-06-18	2025-04-03	4046765	65	no
+CRM-5231	Sophia Muller	sophia.muller22 at mail.test	556-353-6823	Acme Corp	CEO	Trade Show	customer	Germany	04-Mar-2026	2026-11-07	3507815	60	
+CRM-5720	Ava Rossi	ava.rossi19@example.com	+1 646 651 6744	Initech	Procurement Lead	Webinar	sales qualified	united states	2026-04-06	2026-10-13	$1,839,793	31	N
+CRM-5272	Sophia Dubois	sophia.dubois89@corp.example	894-636-8777	Stark Logistics	Procurement Lead	Webinar	lead	United States	2026-05-28	2026-06-30	2106845	89	0
+CRM-5338	Emma Brown		+1 424 990 2984	Acme Corp	cto	Trade Show	lead	united states	05/03/2026		601785	67	no
+CRM-5687	Ava Garcia	ava.garcia5@example.com	924-902-1645	Initech	cto	LinkedIn	churned	Germany	2026-01-31	2026-03-25	$939,864	141	
+CRM-5795	Sophia Rossi	sophia.rossi97@inbox.test	(203) 320-3120	Stark Logistics	Operations Director	Referral	opportunity	USA	02/28/2024		365336	10	N
+CRM-5108	Leila Silva		(816) 955-6707	Globex	Marketing Manager	Referral	opportunity	Canada	03/24/2024	2024-04-22	7851177	119	yes
+CRM-5779	Omar Carter	omar.carter93@inbox.test	(815) 276-6549	Vandelay Imports	Operations Director	Partner	churned	United Kingdom	2025-02-28		1836598	89	1
+CRM-5119	Jon Carter	jon.carter50@mail.test	544-905-2407			LinkedIn	customer	USA	2026-05-28	2026-09-12		40	no
+CRM-5451	Emma Kim	emma.kim80@example.com	248.683.1946	Globex		Referral	sales qualified	US	10-Nov-2025		2298683	2213	Y
+CRM-5429	Emma Haddad	emma.haddad11@inbox.test	978.778.7104	Acme Corp	CEO	Partner	churned	United Kingdom	24-Dec-2025	2026-07-14	1967442	111	TRUE
+CRM-5708	Sara Garcia	sara.garcia94@corp.example	558.767.5622	Acme Corp	CEO	Webinar	sales qualified	United States	09-Jan-2026		5034424	59	TRUE
+CRM-5695	Lucas Brown		(670) 950-7770	Umbrella Health	Procurement Lead	Partner	sales qualified	USA	08/30/2024			148	false
+CRM-5897	Nina Khan	nina.khan95@inbox.test	(664) 593-2215	Soylent Labs	Operations Director	Cold Email	opportunity	Canada	03-Feb-2024	2024-11-28	4397985	1783	
+CRM-5270	Sara Silva	sara.silva4@example.com	(972) 558-1213	Vandelay Imports	Founder	Website	customer	United Kingdom	2026-06-12	2027-03-23	5667770	100	yes
+CRM-5582	  olivia rossi 	olivia.rossi54@example.com	(234) 630-6415	Globex	cto	Webinar	lead	Canada	01/30/2025	2025-03-09		28	no
+CRM-5025	Nina Muller	nina.muller3@inbox.test	+1 363 726 6039	Globex	cto	Partner	opportunity	United States	12/28/2025	2026-07-11	1233156	91	Y
+CRM-5508	Ethan Garcia	ethan.garcia31@corp.example	853.410.3980	Globex	cto	Cold Email	sales qualified	united states	2025-06-01			102	0
+CRM-5138	Nina Smith	nina.smith24@mail.test	+1 235 739 6449		Founder	Website	opportunity	Germany	04-Dec-2025	2026-08-27	549894	460	no
+CRM-5452	Mason Dubois	mason.dubois91@corp.example	+1 611 584 6222	Globex	Marketing Manager	Partner	customer	France	09-Apr-2026		$4,842,854	41	N
+CRM-5492	Sophia Haddad	sophia.haddad88@corp.example	unknown	Stark Logistics	CEO	Webinar	churned	USA	04/04/2025	2025-09-09	$656,558	181	yes
+CRM-5668	  mason patel 	mason.patel34@inbox.test	480-366-7653	Globex	Analyst	Cold Email	churned	United States	12-May-2026	2026-09-16	6607776	271	TRUE
+CRM-5302	Jon Khan	jon.khan42@corp.example	(219) 949-9827	Acme Corp	VP Sales	Referral	customer	United Kingdom	2024-01-06	2024-06-10	1955517	579	false
+CRM-5588	Omar Silva	OMAR.SILVA45@EXAMPLE.COM	287-362-3785	Umbrella Health	cto	Partner	marketing qualified	united states	03/16/2025	2025-12-10	2883892	9	no
+CRM-5260	Mason Carter		(845) 990-9099	Umbrella Health	Operations Director	Trade Show	marketing qualified	US	2024-07-29	2024-10-26			
+CRM-5884	Ava Khan	ava.khan53@corp.example	+1 684 763 1614	Vandelay Imports	Operations Director	Partner	marketing qualified	US	2026-03-28	2026-10-30	1443531	11	Y
+CRM-5604	Olivia Smith	olivia.smith1@example.com	(888) 327-1015	Initech	VP Sales	LinkedIn	marketing qualified	USA	04/10/2024	2025-01-14		127	
+CRM-5530	Mason Dubois	mason.dubois27@inbox.test	243.747.1820	Hooli		Referral	marketing qualified	USA	2026-07-17		$591,242		1
+CRM-5088	Ethan Khan	ethan.khan28@corp.example	+1 281 308 1681	Hooli		Trade Show	customer	Germany	07/03/2026	2026-09-10	$106,364	29	no
+CRM-5415	Ava Muller	AVA.MULLER51@MAIL.TEST	(472) 710-1265		Procurement Lead	Trade Show	opportunity	united states	05-Apr-2026		325476	13	false
+CRM-5318	Liam Brown	liam.brown92@inbox.test	469-252-5613	Hooli	Procurement Lead	Trade Show	customer	Germany	31-Aug-2026	2026-10-26	$4,885,966	128	no
+CRM-5461	  liam dubois 	liam.dubois67@corp.example	456.912.4959	Stark Logistics	Analyst	Trade Show	opportunity		2026-06-22	2026-09-02	2433552	11	false
+CRM-5757	Nina Silva		759.887.8360		Procurement Lead	Webinar	lead	USA	2026-09-02		459382		TRUE
+CRM-5441	  mia khan 	mia.khan52@mail.test	356.984.3457	Hooli	Founder	LinkedIn	opportunity	Canada	2025-12-03	2026-01-03	458013	268	yes
+CRM-5277	Olivia Rossi	olivia.rossi55 at corp.example	511.850.6568	Soylent Labs	cto	Trade Show	churned	Germany	30-Aug-2025	2026-02-04	806311	271	false
+CRM-5566	  olivia garcia 	olivia.garcia3@corp.example	+1 952 679 1073	Wayne Foods	VP Sales	Webinar	lead	US	06/10/2026	2026-06-17	1648781	189	TRUE
+CRM-5388	Ava Patel	ava.patel52@mail.test	+1 204 925 6613	Stark Logistics		Website	churned	Germany	2025-01-22	2025-07-12	$856,197	25	0
+CRM-5860	Jon Carter	jon.carter85@corp.example	+1 312 425 7751	Hooli	Marketing Manager	Website	opportunity	Canada	10-Mar-2024	2024-11-18		26	Y
+CRM-5776	Amir Nguyen	amir.nguyen58@mail.test	444.686.3956	Hooli	CEO	Cold Email	opportunity	France	06/13/2025	2026-01-19	$91,506	328	1
+CRM-5869	Amir Garcia	amir.garcia88@inbox.test	813-235-5110	Soylent Labs	Marketing Manager	Webinar	marketing qualified	united states	17-Nov-2024		4649692	756	yes
+CRM-5556	Omar Silva	omar.silva67@example.com	+1 590 305 9107	Globex	CEO	Partner	marketing qualified	Germany	14-Dec-2024			78	1
+CRM-5145	Mia Nguyen	mia.nguyen78@corp.example	(792) 847-2129	Umbrella Health	Operations Director	Trade Show	sales qualified	France	2024-03-07		4060606	45	yes
+CRM-5326	Liam Smith	liam.smith58@example.com	989.258.6300		Procurement Lead	Partner	lead	UK	2026-08-01	2027-01-07	$2,194,563	19	Y
+CRM-5397	Amir Nguyen	amir.nguyen73@example.com	844.848.6381	Vandelay Imports		Website	opportunity	United Kingdom	29-Jun-2025	2025-12-25	497582	121	no
+CRM-5343	Mia Smith	mia.smith94@mail.test	512.542.8515		Marketing Manager	Trade Show	churned	UK	04-Feb-2026			62	N
+CRM-5058	  sara muller 	sara.muller40@inbox.test	975-432-2950	Acme Corp	Procurement Lead	Referral	lead	united states	14-Mar-2025	2025-10-14	$1,638,448	62	1
+CRM-5019	Emma Muller	emma.muller32@mail.test	+1 530 292 3937			Partner	marketing qualified		03-Sep-2025	2026-04-06	2545628	84	Y
+CRM-5498	  omar rossi 	omar.rossi4@example.com	478.686.4145	Soylent Labs	Procurement Lead	Website	opportunity	USA	08-Mar-2026	2026-04-09	$4,616,997	47	0
+CRM-5637	Leila Silva	leila.silva42@example.com	413-525-8209	Northwind Traders	Procurement Lead	Cold Email	opportunity	France	26-Feb-2026	2026-09-06	3536875	397	yes
+CRM-5817	Mason Brown	mason.brown84@mail.test	632.685.7482	Vandelay Imports	cto	Cold Email	opportunity	United States	2024-04-09		$10,154,081	110	TRUE
+CRM-5806	Ava Rossi	ava.rossi32@example.com	926.646.3052	Northwind Traders		Partner	lead	UK	2024-09-28	2025-01-28	$1,579,954		yes
+CRM-5093	Lucas Garcia	lucas.garcia42@inbox.test	(683) 761-4439	Wayne Foods	Operations Director	Trade Show	customer	USA	10/19/2025	2026-07-28	8823668	54	0
+CRM-5159	Sara Carter	sara.carter67@mail.test	(655) 467-1615	Acme Corp		Cold Email	marketing qualified	United States	02-Dec-2025	2026-03-22	4497849	239	N
+CRM-9679	Leila Kim	leila.kim9@corp.example	944.288.3944	Acme Corp	CEO	Trade Show	sales qualified	USA	2025-04-13		$2,990,255	167	false
+CRM-5777	Emma Rossi	emma.rossi70 at inbox.test	858.624.5489	Stark Logistics	cto	Webinar	customer	United States	2025-01-25	2025-08-24	3621429	22	Y
+CRM-5642	Jon Rossi	jon.rossi2@inbox.test	570-626-6055		Procurement Lead	Webinar	customer	US	2026-07-03	2027-01-02	$1,496,922	147	1
+CRM-5162	Mason Muller	mason.muller30@inbox.test	631.459.7085	Hooli	Analyst	LinkedIn	opportunity	United Kingdom	23-Mar-2024	2024-08-13	2052155	20	false
+CRM-5200	Sophia Nguyen	sophia.nguyen31@corp.example	(964) 214-6395	Wayne Foods	Analyst	Webinar	churned	France	2026-06-08	2026-07-24	$3,101,838	14	N
+CRM-5269	Noah Khan	noah.khan95@mail.test	875.632.6164	Hooli	Analyst	LinkedIn	marketing qualified	United States	2024-12-03		2819747	113	Y
+CRM-5244	  lucas rossi 	lucas.rossi17@mail.test	923-524-1984	Northwind Traders	Founder	Cold Email	customer	Germany	11-Nov-2024		7433748		Y
+CRM-5095	  sara nguyen 	sara.nguyen47@example.com	(751) 825-7335	Acme Corp	cto	LinkedIn	churned	United Kingdom	08/12/2026	2027-01-31	1522374	7	yes
+CRM-5130	Emma Garcia	emma.garcia12@mail.test	921-235-1527	Vandelay Imports	Marketing Manager	Cold Email	customer	united states	2026-08-29		2020371	95	TRUE
+CRM-5466	Noah Rossi	noah.rossi47 at corp.example	(886) 261-2553	Hooli		Website	opportunity	UK	27-Aug-2025	2025-12-08	1456133	42	1
+CRM-5878	Mia Haddad	mia.haddad42@inbox.test	(879) 753-4008	Vandelay Imports	Operations Director	Referral	churned	US	2025-11-20		2468626	44	0
+CRM-5723	Lucas Haddad	lucas.haddad18 at example.com	777-392-7991	Soylent Labs	Marketing Manager	Trade Show	lead	US	04/04/2024		$1,515,804	12	
+CRM-5404	Leila Muller	leila.muller27@mail.test	+1 495 636 3072	Wayne Foods	VP Sales	LinkedIn	customer	USA	2026-09-01	2027-01-26		2	0
+CRM-5432	Omar Kim	omar.kim19@example.com	429.678.6233	Globex	Operations Director	Website	churned	Germany	07/02/2024	2024-07-11	1459768	33	no
+CRM-5808	Sara Smith	sara.smith94@example.com	460-967-6312	Acme Corp	Analyst	Website	opportunity	Canada	2024-04-14	2024-04-18	$6,645,727	51	N
+CRM-5069	Noah Patel	noah.patel85@mail.test	(606) 984-2800	Stark Logistics	Founder	Partner	lead	Canada	2026-01-08	2026-03-12	1056783	60	N
+CRM-5496	Mason Muller	mason.muller38@example.com	(307) 288-5796	Northwind Traders	CEO	Webinar	churned	Germany	2025-02-23	2025-02-26	$6,377,125	16	
+CRM-5503	Mia Patel	mia.patel22@inbox.test	504.861.7341	Northwind Traders	Analyst	Partner	marketing qualified	US	09/19/2025	2025-10-21	$7,728,086	38	yes
+CRM-5715	Olivia Carter	OLIVIA.CARTER94@MAIL.TEST	661-347-6620	Vandelay Imports	cto	Partner	churned	UK	07/08/2026	2026-09-24	2211364	31	1
+CRM-5396	Sara Carter	sara.carter60@inbox.test	909-711-1070	Acme Corp	cto	Referral	sales qualified	UK	2025-10-06	2025-11-08	$1,303,728	304	Y
+CRM-5197	Sara Brown	sara.brown69@inbox.test	+1 591 646 5654	Soylent Labs	Procurement Lead	Website	lead		2026-01-08	2026-05-14	2607177	4	0
+CRM-5160	Nina Smith	nina.smith92@inbox.test	unknown	Initech	Operations Director	Partner	lead	Canada	07-Jan-2026	2026-02-13	638805	116	TRUE
+CRM-5365	Leila Garcia	leila.garcia31 at example.com	658-732-6355	Wayne Foods	VP Sales	Partner	lead	Canada	2025-11-23	2025-12-23	587240	19	no
+CRM-5876	Ava Kim	ava.kim51@mail.test	873.568.8534	Soylent Labs	VP Sales	Cold Email	lead	Canada	2025-05-24	2025-09-07	12469601	218	false
+CRM-5188	Lucas Brown	lucas.brown14@inbox.test	(791) 955-1235	Vandelay Imports		Website	sales qualified	United States	01-Jan-2025	2025-02-23		15	TRUE
+CRM-5692	Ethan Smith	ethan.smith24@corp.example	923-503-4438	Wayne Foods		Website	sales qualified	United States	14-Sep-2025	2026-03-01	$3,313,122	527	no
+CRM-5005	Liam Brown		715-258-3043	Umbrella Health	Founder	Partner	customer	Germany	2026-04-18	2026-10-01	$2,613,326	59	0
+CRM-5048	Emma Smith	emma.smith18@mail.test	500.478.9779	Initech	CEO	Referral	sales qualified	Canada	2024-02-21	2024-11-12	$5,373,346		TRUE
+CRM-5418	Ava Muller	ava.muller31@inbox.test	unknown	Acme Corp	CEO	Cold Email	opportunity	US	2025-06-24		$410,393	15	no
+CRM-9345	Leila Haddad	leila.haddad45@corp.example	(287) 648-7334	Vandelay Imports	Marketing Manager	Referral	opportunity	Canada	07/05/2024	2024-11-22	5371046	112	Y
+CRM-5012	Omar Muller	omar.muller65@example.com	(316) 963-5671			Cold Email	customer	France	2026-07-07	2027-02-20		73	0
+CRM-9228	Amir Nguyen	amir.nguyen59@mail.test	982-436-4696	Hooli	VP Sales	Partner	churned		11/25/2025	2026-01-18	$600,672	320	N
+CRM-5096	Leila Nguyen	leila.nguyen47@corp.example	913-516-9634	Umbrella Health	Analyst	Webinar	lead	US	04/12/2025	2025-12-22	15610025		1
+CRM-5049	  lucas muller 	lucas.muller25@mail.test	344-502-4287	Vandelay Imports	cto	Website	sales qualified		2026-08-27	2027-01-22	5100360	217	TRUE
+CRM-5125	Sara Patel	sara.patel2@mail.test	+1 583 746 2817	Northwind Traders	Founder	Website	sales qualified	united states	2026-07-23	2026-11-19	1534829	347	1
+CRM-5478	Emma Brown	emma.brown90@mail.test	658-333-4538	Stark Logistics	Operations Director	Referral	marketing qualified	USA	03/27/2024	2024-11-08	$3,448,168	37	
+CRM-5889	Jon Rossi	jon.rossi23 at inbox.test	258.456.8424	Umbrella Health	Operations Director	Webinar	opportunity	France	2025-05-04		2096522	22	yes
+CRM-5124	Liam Dubois	liam.dubois34 at example.com	+1 382 785 1510	Vandelay Imports	Marketing Manager	Trade Show	customer	United Kingdom	2025-05-18	2025-09-22	3748378	174	yes
+CRM-5845	Sophia Muller	sophia.muller96@mail.test	+1 973 834 1049	Initech	Marketing Manager	Cold Email	marketing qualified	France	23-Oct-2024	2025-01-05	$18,281,473	56	TRUE
+CRM-5664	Sophia Khan	sophia.khan75@example.com	394.285.2436	Acme Corp		Referral	lead	Canada	10-Dec-2024	2025-05-26	$442,146	18	
+CRM-5502	Nina Muller		unknown		Operations Director	Trade Show	churned	United States	2024-12-06	2025-04-12	201218	59	1
+CRM-5745	Mason Brown	mason.brown51@inbox.test	+1 251 578 6675	Wayne Foods	Founder	Partner	lead	united states	11/20/2024			24	yes
+CRM-5881	Mia Smith	mia.smith64@corp.example	unknown	Umbrella Health	Procurement Lead	Cold Email	churned	US	17-Feb-2025	2025-05-10		45	false
+CRM-5211	Sara Nguyen	sara.nguyen98@example.com	(686) 202-5332	Soylent Labs	cto	Partner	lead	UK	03/12/2026	2026-10-13	1461428		
+CRM-5358	Lucas Garcia	lucas.garcia63@corp.example	+1 699 896 3306	Stark Logistics	Procurement Lead	Cold Email	customer	Canada	30-May-2026	2026-11-12	1791140	99	0
+CRM-5215	Nina Garcia	nina.garcia41@mail.test	+1 292 614 6148	Northwind Traders	Analyst	Webinar	marketing qualified	united states	2025-01-03	2025-08-19	$2,615,117	74	TRUE
+CRM-5175	Olivia Nguyen		489-531-5694	Initech	Marketing Manager	Trade Show	lead	United States	11-Aug-2024	2024-09-06	$633,322	34	1
+CRM-5597	  ethan silva 	ETHAN.SILVA40@CORP.EXAMPLE	(226) 322-1663	Globex	CEO	Website	lead	US	09/16/2026	2027-02-17	13840514	62	yes
+CRM-5560	Mia Patel		+1 486 576 1925	Hooli		Webinar	sales qualified	UK	02/19/2026	2026-03-26	$843,668	87	1
+CRM-5264	Mia Khan	mia.khan66@inbox.test	238.985.1757		VP Sales	Website	customer	United States	2025-09-04	2026-01-24		60	no
+CRM-5201	  mia brown 	mia.brown32@corp.example	(754) 901-5826	Wayne Foods	VP Sales	Trade Show	sales qualified	US	2026-09-16	2026-12-19	701538	60	
+CRM-5329	Liam Smith	liam.smith9@mail.test	940-792-9499	Stark Logistics	CEO	Partner	marketing qualified	united states	09/02/2024	2025-02-11	$6,091,802	169	Y
+CRM-5663	Ava Silva	ava.silva30@inbox.test	(768) 511-3357	Stark Logistics	Procurement Lead	LinkedIn	customer		2024-10-12	2025-05-31		82	false
+CRM-5065	Liam Khan	liam.khan13@inbox.test	621.503.4581	Stark Logistics		LinkedIn	sales qualified	Germany	2026-04-27	2026-07-15	$23,365,779	148	yes
+CRM-5732	Ava Silva	ava.silva80@mail.test	+1 723 297 4355	Soylent Labs	cto	LinkedIn	opportunity	USA	2026-02-08	2026-03-10	4137560	2	
+CRM-5754	Sara Carter	sara.carter71@example.com	(458) 727-7117	Wayne Foods	Operations Director	Referral	customer	US	2024-07-06	2024-07-08	3566262		no
+CRM-5643	Liam Haddad	liam.haddad75@inbox.test	895.718.3736	Soylent Labs		Cold Email	churned	united states	07/24/2025	2026-04-04	8866258	46	1
+CRM-5490	Amir Kim	amir.kim4@inbox.test	(555) 662-9289	Vandelay Imports	VP Sales	Webinar	sales qualified	USA	03/08/2024	2024-12-10	$2,735,513	326	false
+CRM-5192	Amir Silva	amir.silva37@inbox.test	430.719.7628		Procurement Lead	Partner	opportunity	France	04-Aug-2024	2025-05-30	4383363		
+CRM-5195	Olivia Silva	olivia.silva56@mail.test	unknown	Northwind Traders	cto	Website	sales qualified	United States	2026-01-05	2026-06-07	1003950	28	1
+CRM-5455	  lucas patel 	LUCAS.PATEL64@CORP.EXAMPLE	592.320.7377	Hooli	CEO	Webinar	lead	UK	2026-07-18	2026-12-29	$599,827		N
+CRM-5420	Mia Khan		+1 305 220 1560	Acme Corp	Marketing Manager	Cold Email	lead	Canada	02/18/2024		1485075	92	yes
+CRM-5401	Sara Garcia	SARA.GARCIA96@CORP.EXAMPLE	+1 627 778 5333	Northwind Traders	cto	Website	lead	USA	02/21/2024	2024-10-24	$170,449	313	Y
+CRM-5314	  nina dubois 		(558) 274-6245	Soylent Labs	VP Sales	LinkedIn	sales qualified	USA	2025-12-26		4547424	29	TRUE
+CRM-5238	Leila Haddad	leila.haddad37@mail.test	(767) 848-2337	Acme Corp	Marketing Manager	Website	lead	United States	14-Oct-2024	2025-03-25	653698	20	TRUE
+CRM-5741	Omar Khan	omar.khan40@mail.test	654.909.5491		Marketing Manager	Cold Email	opportunity	united states	2024-05-02	2024-07-31	8531340	21	0
+CRM-5796	Sophia Patel	sophia.patel28@example.com	+1 526 967 9095	Umbrella Health	Founder	Partner	customer	United States	07/27/2024	2024-12-16		176	TRUE
+CRM-5193	Olivia Silva	olivia.silva47@inbox.test	+1 478 993 4592	Stark Logistics	Analyst	Website	opportunity	UK	2024-06-14	2024-10-01	5888028	14	no
+CRM-5261	Sara Khan	sara.khan84@mail.test	(657) 976-4709	Umbrella Health	Procurement Lead	Trade Show	customer	Canada	02/23/2025	2025-05-02	2085544	4	N
+CRM-5366	Lucas Carter	lucas.carter83@corp.example	+1 676 744 5907	Wayne Foods	cto	Partner	marketing qualified	United States	01/31/2026		3459084	67	no
+CRM-5239	Ethan Muller	ethan.muller58 at inbox.test	+1 543 980 5283	Soylent Labs		Partner	opportunity	UK	04-Apr-2026	2026-07-23		112	0
+CRM-5061	Lucas Brown	lucas.brown16@corp.example	988-588-3790	Soylent Labs	CEO	LinkedIn	marketing qualified	US	2024-08-29	2025-03-11	1008157	409	1
+CRM-5409	Jon Dubois	jon.dubois42@inbox.test	unknown	Northwind Traders	Founder	Referral	churned	Canada	2025-01-26		459368	76	1
+CRM-5285	  ethan haddad 	ethan.haddad28@inbox.test	481.549.5004	Acme Corp	cto	Partner	sales qualified	UK	2025-09-03		$1,525,675	24	yes
+CRM-5871	Sophia Dubois	sophia.dubois83@mail.test	301.803.5678	Initech	cto	Website	sales qualified	France	12/15/2025	2026-05-06	1170111	36	
+CRM-5895	Leila Muller	leila.muller53@example.com	+1 351 846 8668	Soylent Labs	Procurement Lead	Website	sales qualified	US	2025-02-10	2025-09-12	$989,742	36	no
+CRM-5700	  amir brown 		(821) 807-4110	Acme Corp	CEO	LinkedIn	opportunity	UK	2024-06-29	2025-01-15		18	1
+CRM-5648	Ethan Haddad	ethan.haddad74@inbox.test	846-260-9365	Umbrella Health	Procurement Lead	LinkedIn	lead	USA	08/24/2025	2026-04-14		22	no
+CRM-5463	Sara Rossi	sara.rossi90@corp.example	855-718-6286	Stark Logistics	Founder	Cold Email	marketing qualified	united states	2026-01-26			231	N
+CRM-9738	Liam Carter	liam.carter39@corp.example	+1 227 771 4394	Initech	Analyst	Cold Email	lead	United States	09/16/2026	2027-04-10	4462815	221	yes
+CRM-5760	Jon Rossi	jon.rossi81@corp.example	372-573-8459	Initech	Analyst	Website	customer	Germany	15-Apr-2026	2026-08-18		15	
+CRM-5086	Omar Nguyen	omar.nguyen51@corp.example	547.974.9683	Acme Corp	CEO	LinkedIn	opportunity		03/17/2026	2026-10-24		256	yes
+CRM-5814	Olivia Carter	olivia.carter84@corp.example	(774) 661-9921	Acme Corp	VP Sales	Partner	marketing qualified		2025-04-05			23	no
+CRM-5525	Mia Rossi	mia.rossi13@example.com	582.392.6687		Procurement Lead	Partner	customer	US	2026-04-27			20	N
+CRM-5640	Jon Dubois	jon.dubois17@mail.test	+1 709 437 2836	Soylent Labs	Analyst	LinkedIn	opportunity	France	2024-12-18	2025-01-05	7448470	139	false
+CRM-5271	Olivia Carter	olivia.carter48@corp.example	394.258.8803	Vandelay Imports	CEO	Cold Email	churned	united states	30-Jan-2025		8577102		yes
+CRM-5031	Olivia Garcia	olivia.garcia90@inbox.test	234-676-1255	Acme Corp	CEO	Referral	lead	United States	2025-07-08	2026-04-06		90	N
+CRM-5198	Jon Brown	jon.brown54@example.com	831.995.2293	Vandelay Imports	CEO	LinkedIn	opportunity	France	2024-08-03	2024-10-06		27	no
+CRM-9525	Mia Rossi	mia.rossi13@example.com	582.392.6687		Procurement Lead	Partner	customer	US	2026-04-27			20	N
+CRM-5298	Jon Brown	jon.brown23@example.com	(753) 687-3014	Vandelay Imports	Procurement Lead	Cold Email	customer	US	2025-02-08	2025-06-09	3995978	439	
+CRM-5236	Omar Rossi	omar.rossi31@corp.example	672.769.8409	Northwind Traders		Cold Email	marketing qualified	US	10-Nov-2024	2025-06-30	1504584	213	0
+CRM-5191	Mason Garcia	mason.garcia66 at inbox.test	+1 548 624 2140	Northwind Traders	cto	Webinar	sales qualified	France	2025-11-14			59	
+CRM-5303	Noah Muller	noah.muller99@inbox.test	(707) 640-2214	Initech	Analyst	Webinar	marketing qualified	US	2025-03-16	2025-10-16		16	Y
+CRM-5734	Omar Brown	omar.brown57@corp.example	(664) 616-3556	Stark Logistics	Operations Director	Trade Show	sales qualified		04/12/2024	2025-01-25	2066537	68	0
+CRM-5202	Noah Silva	noah.silva31@corp.example	(756) 684-7589	Globex	cto	Partner	customer	United States	2024-05-23	2025-03-06	1376154	72	
+CRM-5219	Ava Smith	ava.smith32@inbox.test	232.316.7090	Wayne Foods	Founder	Cold Email	opportunity	Canada	06/24/2026	2026-10-27	1249403	23	Y
+CRM-5728	  ava khan 	ava.khan94@mail.test	902-907-5352	Stark Logistics	VP Sales	Referral	sales qualified	USA	13-May-2025		$1,068,938	172	yes
+CRM-5527	Jon Haddad	jon.haddad8@example.com	(427) 318-7008		Procurement Lead	Website	customer	US	09/29/2024	2025-02-06	5637102	2	no
+CRM-5077	Sara Brown		+1 635 335 1153	Soylent Labs	CEO	Webinar	customer		2026-09-17	2026-11-25	3417022	132	TRUE
+CRM-5117	Mason Smith	mason.smith60@mail.test	254.859.6233	Hooli		Referral	opportunity	Germany	07-Dec-2024	2025-01-19		69	0
+CRM-5018	Ethan Silva	ethan.silva61@inbox.test	+1 700 325 5643	Globex	Procurement Lead	Trade Show	opportunity	United Kingdom	2025-10-10	2026-06-04	8956225	33	yes
+CRM-5658	  noah rossi 	noah.rossi24@example.com	562.524.8316	Acme Corp	VP Sales	Website	sales qualified	Canada	2026-06-22	2027-03-01	3566122	38	0
+CRM-5232	Jon Nguyen	jon.nguyen52@inbox.test	558.823.8121	Globex		Trade Show	customer		13-Jan-2024		521044	9	false
+CRM-5073	Ethan Silva	ethan.silva11@mail.test	532-324-8606	Acme Corp	CEO	Cold Email	sales qualified	Canada	2024-04-22			238	0
+CRM-5797	Liam Carter	liam.carter60@inbox.test	(749) 801-2923	Vandelay Imports	Marketing Manager	Webinar	opportunity		2025-03-31	2025-05-01	2837303	370	false
+CRM-5460	  ethan patel 	ethan.patel99@example.com	+1 527 451 3359	Northwind Traders	Founder	Trade Show	lead		2025-09-27			49	Y
+CRM-5240	Amir Garcia	amir.garcia30@corp.example	(200) 666-4852	Initech	VP Sales	LinkedIn	sales qualified	Germany	2025-02-09	2025-06-19	237284	15	false
+CRM-5288	Sophia Silva		465-982-1828	Stark Logistics	Operations Director	Website	opportunity	France	08/19/2024	2025-05-15	2948500	31	yes
+CRM-5666	Ethan Carter	ethan.carter99@inbox.test	716-295-1509	Hooli		Webinar	opportunity	United Kingdom	2025-01-02	2025-02-10	8096521		1
+CRM-5775	Jon Muller	jon.muller56@example.com	+1 243 556 7451	Acme Corp	Marketing Manager	Trade Show	customer	USA	2024-08-10	2025-03-10	4951856	52	
+CRM-5375	Jon Silva	jon.silva17 at example.com	538.825.5569	Stark Logistics	Founder	Partner	marketing qualified	United Kingdom	2026-03-12	2026-09-10	4747355	75	Y
+CRM-5369	Liam Brown	liam.brown61@mail.test	+1 967 800 9042	Northwind Traders	Founder	Referral	marketing qualified	USA	06/11/2025	2025-12-03	$596,016	36	1
+CRM-5450	Olivia Carter	olivia.carter70@example.com	+1 952 241 6378	Acme Corp	VP Sales	Cold Email	lead	US	2026-09-22	2027-04-16	7697064	727	false
+CRM-5633	Mason Muller	mason.muller29@corp.example	+1 524 240 7124		VP Sales	LinkedIn	opportunity		04/02/2025	2025-09-11		65	TRUE
+CRM-5783	Liam Brown	liam.brown60@inbox.test	(601) 379-2123	Acme Corp	Marketing Manager	Trade Show	customer	United Kingdom	2024-11-16		1609050	178	false
+CRM-5265	Mason Brown	mason.brown32@mail.test	+1 363 481 1937	Umbrella Health	CEO	Referral	opportunity	USA	05/08/2026	2027-02-10	1623949	6	
+CRM-5395	Mason Khan	mason.khan29@inbox.test	(937) 899-2335	Northwind Traders	Operations Director	Referral	opportunity	UK	09/30/2024	2025-01-25		10	Y
+CRM-5526	Omar Muller	omar.muller40@inbox.test	832.303.4314	Wayne Foods	Marketing Manager	LinkedIn	opportunity	Germany	2024-03-29	2024-11-11	$1,683,993	2	
+CRM-5537	Amir Smith	AMIR.SMITH16@MAIL.TEST	936.311.1304	Globex	cto	Referral	customer	Germany	08/03/2025	2026-05-11		180	false
+CRM-5727	Ava Patel	ava.patel89@corp.example	+1 203 669 6730	Hooli	cto	Trade Show	lead	Germany	02/23/2025	2025-11-21		161	
+CRM-5662	Mason Smith	mason.smith32@inbox.test	(432) 560-1784	Globex	cto	Webinar	opportunity	Canada	06/19/2025	2025-12-29	4422599	48	0
+CRM-5068	Ethan Garcia	ethan.garcia86@inbox.test	+1 868 377 7333	Vandelay Imports	Operations Director	Partner	lead	united states	27-May-2024	2024-09-21	7306145	12	no
+CRM-5029	Ethan Dubois	ethan.dubois79@corp.example	(480) 894-5536	Vandelay Imports		Cold Email	opportunity		2025-06-28	2026-03-08		51	0
+CRM-5778	Ethan Garcia	ethan.garcia26@inbox.test	(265) 289-3758	Stark Logistics		Cold Email	customer	united states	2025-02-03	2025-06-16	$1,039,836	10	N
+CRM-5234	Olivia Dubois	olivia.dubois17@corp.example	+1 676 218 1413	Acme Corp	VP Sales	Webinar	lead	France	2025-01-17	2025-06-28	317386	95	N
+CRM-5053	Lucas Nguyen	lucas.nguyen81@corp.example	(479) 779-7614		cto	Webinar	lead	United States	2025-03-13	2025-08-22	2625574	192	Y
+CRM-5680	Mia Khan	mia.khan64@mail.test	864.252.3285	Vandelay Imports	Procurement Lead	Cold Email	lead	USA	2025-07-03				false
+CRM-5770	Omar Patel	omar.patel46@mail.test	269.855.6359	Globex	Analyst	LinkedIn	sales qualified	France	2025-01-31		617684	8	
+CRM-5880	Mason Khan	mason.khan71@corp.example	(534) 585-9570		Founder	Trade Show	churned	US	12/22/2024	2025-05-02	37883441	254	
+CRM-5613	Nina Garcia	nina.garcia63@corp.example	(665) 609-4338	Globex	Founder	Referral	churned	Canada	06/08/2026	2026-10-09	3001236	14	Y
+CRM-5098	Leila Nguyen	leila.nguyen74@example.com	unknown	Initech	Founder	Referral	churned	United States	11/15/2024	2025-05-29	$622,179	50	Y
+CRM-5115	Ethan Muller	ETHAN.MULLER67@INBOX.TEST	+1 720 514 2599	Northwind Traders	Founder	Trade Show	opportunity	USA	2025-02-10	2025-10-13	$1,063,581	66	false
+CRM-5787	Emma Silva	emma.silva74@mail.test	456.694.6700	Acme Corp	Founder	Webinar	churned	united states	2026-09-05	2026-10-10	$114,819		Y
+CRM-5491	Nina Silva	nina.silva70@corp.example	327-282-7690	Stark Logistics	CEO	Cold Email	churned	united states	2025-03-05	2025-03-26	$805,745	25	false
+CRM-9540	Amir Brown	amir.brown39@example.com	(536) 427-8903	Umbrella Health	Founder	Partner	customer	United Kingdom	2025-08-27		4240839	80	Y
+CRM-5504	Sophia Nguyen	sophia.nguyen57@example.com	844-370-3146	Hooli	CEO	Trade Show	customer	USA	12/21/2024	2025-03-26	2384393	90	false
+CRM-5675	Olivia Nguyen	olivia.nguyen80@mail.test	724.464.2982	Hooli	CEO	Webinar	churned	USA	2025-06-16	2025-11-17	11091504		
+CRM-5391	Emma Dubois	emma.dubois30@corp.example	236-250-1011	Hooli	Analyst	Referral	opportunity	Germany	2025-06-28	2025-10-17	1416279	7	N
+CRM-5861	Olivia Garcia	olivia.garcia45@mail.test	941-788-2833	Northwind Traders	Procurement Lead	Webinar	churned		08/30/2026	2027-04-05	805132	35	false
+CRM-5321	Sara Smith	sara.smith76@corp.example	618-359-6689	Wayne Foods	Founder	Webinar	marketing qualified	United States	2026-05-17	2026-10-23		141	yes
+CRM-5032	Liam Nguyen	liam.nguyen71@example.com	+1 579 885 5309	Stark Logistics	cto	Partner	lead	USA	2024-11-22	2024-12-26	3280364	10	N
+CRM-5620	Jon Carter	jon.carter8@example.com	259.300.7481	Vandelay Imports	Procurement Lead	LinkedIn	marketing qualified	united states	25-Jan-2024		$4,734,455	5	
+CRM-5834	Lucas Silva	lucas.silva57@mail.test	420.231.9044	Soylent Labs	Operations Director	Referral	marketing qualified	USA	05/16/2026		$14,343,469	14	TRUE
+CRM-5217	Nina Dubois		+1 442 569 4786	Wayne Foods	Analyst	Trade Show	marketing qualified	USA	2024-01-13				Y
+CRM-5166	Lucas Nguyen	lucas.nguyen25@inbox.test	816-727-8435	Acme Corp	Analyst	Website	sales qualified	United Kingdom	16-Dec-2024		$6,663,650	33	yes
+CRM-5279	Nina Nguyen	nina.nguyen92@corp.example	901.957.5076	Wayne Foods	CEO	Webinar	churned		2026-04-15	2026-09-14	$4,773,926	94	TRUE
+CRM-5435	Noah Carter	noah.carter93@mail.test	unknown	Wayne Foods		Website	sales qualified		2025-06-21	2025-07-04		12	yes
+CRM-9165	Mason Nguyen	mason.nguyen6@mail.test	863-669-1179	Hooli	cto	Referral	marketing qualified	US	16-Feb-2025	2025-06-19	993810		false
+CRM-5242	  leila rossi 	leila.rossi80@mail.test	(567) 988-4584	Soylent Labs	CEO	Referral	opportunity	Canada	11/18/2024	2025-04-07	$8,533,425	20	Y
+CRM-5719	Sophia Nguyen	sophia.nguyen19@corp.example	+1 715 774 1131	Soylent Labs	VP Sales	Webinar	churned	United States	09-Apr-2026		2225080	165	Y
+CRM-5248	Sara Rossi	sara.rossi22@inbox.test	+1 453 285 4994	Northwind Traders	Founder	Website	lead	United States	2025-01-21	2025-09-11	1033118	88	Y
+CRM-5679	Leila Kim	leila.kim9@corp.example	944.288.3944	Acme Corp	CEO	Trade Show	sales qualified	USA	2025-04-13		$2,990,255	167	false
+CRM-5553	Omar Carter	omar.carter96@inbox.test	+1 954 447 4849	Hooli	CEO	LinkedIn	opportunity	France	18-Sep-2024		2256556	45	TRUE
+CRM-5618	Emma Khan	emma.khan64@mail.test	808.377.8378		cto	Webinar	lead	USA	2024-10-19	2024-10-21	683538	155	TRUE
+CRM-9144	Mia Haddad	mia.haddad58@inbox.test	350.622.2821	Vandelay Imports	Procurement Lead	Cold Email	marketing qualified	UK	2026-08-11	2026-08-26		7	TRUE
+CRM-5532	Nina Brown	nina.brown84@corp.example	431.210.2649	Northwind Traders	VP Sales	Website	customer	Canada	04-Jul-2026	2026-09-24	$4,355,578		N
+CRM-5287	Noah Patel	noah.patel71@mail.test	767.225.6094	Northwind Traders		Referral	opportunity	United States	2026-06-01	2026-06-03		43	0
+CRM-5015	Emma Kim	emma.kim27@example.com	216.785.9443	Hooli	Procurement Lead	Referral	sales qualified	USA	2025-06-17	2025-08-07	49681194		no
+CRM-5123	Olivia Carter		unknown	Vandelay Imports	Procurement Lead	Trade Show	customer	France	11/03/2025	2026-07-20	11318475	40	N
+CRM-5780	Liam Patel	liam.patel78@corp.example	629-631-2093	Umbrella Health		Webinar	marketing qualified	USA	2026-03-12	2026-03-16		94	0
+CRM-5483	Ava Garcia	ava.garcia94@mail.test	960-614-2514	Umbrella Health	Analyst	Trade Show	lead	UK	2026-07-05	2027-01-23	976386		0
+CRM-5408	Sara Kim	sara.kim11 at corp.example	+1 666 833 7312		CEO	Webinar	churned	United States	2024-07-25		1049150	8	TRUE
+CRM-5634	Mia Carter	mia.carter88@mail.test	+1 391 558 4696	Umbrella Health	Procurement Lead	Website	lead	United Kingdom	2025-05-04	2025-06-16	$13,873,740	41	N
+CRM-5781	Sophia Garcia	sophia.garcia72@corp.example	+1 734 264 7863		Founder	Partner	customer	France	2024-01-14	2024-02-19	$395,756	20	Y
+CRM-5487	  leila carter 	leila.carter29@corp.example	220-466-1232	Acme Corp	CEO	Cold Email	churned	UK	19-Jun-2025	2026-02-27			no
+CRM-5825	Jon Khan	jon.khan49@corp.example	+1 923 759 9471	Wayne Foods		Referral	sales qualified	USA	2025-04-28		1344899	263	1
+CRM-5112	Mason Carter	mason.carter2@mail.test	670-666-3882	Northwind Traders	VP Sales	Webinar	opportunity	UK	2026-06-04		$719,958	150	0
+CRM-5324	Leila Haddad	leila.haddad39@mail.test	(959) 974-5213	Wayne Foods		Website	sales qualified	United States	2024-04-30	2024-12-16			0
+CRM-5367	Emma Nguyen	emma.nguyen18@example.com	unknown		Marketing Manager	Partner	churned	Germany	08-Feb-2024	2024-07-10	$451,218	92	yes
+CRM-5320	Ava Kim	ava.kim4@example.com	unknown	Northwind Traders	Procurement Lead	Webinar	opportunity	United Kingdom	06-Jul-2025	2025-10-27	$3,014,763	4	1
+CRM-5092	Jon Rossi	jon.rossi97@mail.test	(652) 929-6636	Hooli	Operations Director	Trade Show	marketing qualified		2024-03-21		5369495	623	false
+CRM-5173	Mia Khan	mia.khan36@inbox.test	775.842.2627	Acme Corp	cto	Trade Show	sales qualified	United Kingdom	01/12/2024	2024-04-17	10386083	64	1
+CRM-5641	Emma Nguyen	emma.nguyen83@inbox.test	(377) 314-3877	Northwind Traders	Founder	Referral	lead	United States	11-Mar-2026		$769,892	15	
+CRM-5836	  sara smith 		273.505.1197	Stark Logistics	Procurement Lead	Website	customer		2024-04-25		1146085	128	
+CRM-5689	Omar Garcia	omar.garcia16@inbox.test	228.275.2498	Vandelay Imports	CEO	Website	churned	US	2026-03-22		$1,523,362	144	yes
+CRM-5307	Nina Patel	nina.patel58@inbox.test	452.537.7711	Globex	CEO	Trade Show	opportunity	United States	2024-05-14	2024-11-02	$7,891,333	17	0
+CRM-5822	Nina Brown	nina.brown7@corp.example	+1 500 724 4852	Umbrella Health	Analyst	Referral	marketing qualified	Canada	2025-04-12		$1,211,953	30	Y
+CRM-5444	Nina Garcia		+1 806 467 1040	Soylent Labs	VP Sales	Trade Show	sales qualified	USA	09/15/2024		5431951	81	
+CRM-5140	Sara Muller	sara.muller60@example.com	230.587.8092	Globex	Founder	Webinar	lead	US	10/05/2025		6220878	110	no
+CRM-5893	Omar Kim	omar.kim1@mail.test	382-671-1063	Stark Logistics	Marketing Manager	Referral	sales qualified	US	15-Mar-2025	2025-07-29	$442,960	79	
+CRM-5843	Sara Rossi	sara.rossi78@inbox.test	+1 887 706 2175	Acme Corp	Founder	Trade Show	customer	Canada	09/22/2026	2027-01-03	4020032	312	no
+CRM-5167	Emma Dubois	emma.dubois62@mail.test	(818) 828-8333	Stark Logistics	CEO	Referral	marketing qualified	Germany	14-Sep-2026	2027-05-11	808959	19	0
+CRM-5293	Jon Rossi	jon.rossi28@example.com	328.698.9333	Stark Logistics	Founder	LinkedIn	sales qualified	united states	2024-04-03	2024-11-02		316	1
+CRM-5378	Ava Brown	ava.brown24@corp.example	295.428.2229	Wayne Foods	Analyst	LinkedIn	opportunity	France	05-Aug-2025	2026-03-23		46	TRUE
+CRM-5693	  jon khan 	jon.khan66@inbox.test	(501) 478-4284	Northwind Traders	Marketing Manager	Webinar	sales qualified	united states	02-Feb-2026	2026-10-13	1074341	11	0
+CRM-5800	Liam Patel	liam.patel26@mail.test	772-248-4377	Stark Logistics	Founder	LinkedIn	opportunity	Germany	2025-12-04		318297		no
+CRM-5101	Mia Garcia	mia.garcia95@mail.test	331-379-6126	Stark Logistics		LinkedIn	customer		09/24/2024		1537089	131	0
+CRM-5220	Emma Khan	emma.khan37@mail.test	908.556.2233	Acme Corp	CEO	Partner	churned	United States	29-Jan-2024	2024-07-30	$1,463,537	36	yes
+CRM-5731	Noah Silva	noah.silva82@example.com	281-302-7578	Initech	Founder	Trade Show	sales qualified	France	03/14/2025		1502218	257	
+CRM-5673	Leila Nguyen		(926) 791-7058	Wayne Foods	CEO	Trade Show	customer	UK	2025-06-27	2025-12-24			0
+CRM-5154	Mia Haddad	mia.haddad74@mail.test	+1 359 832 6907	Vandelay Imports	CEO	LinkedIn	churned	united states	08-May-2025	2025-12-05	8794462	7	false
+CRM-5671	Mia Dubois	mia.dubois43@corp.example	unknown	Initech	cto	Website	customer	Germany	25-Dec-2024	2025-04-19		20	false
+CRM-5774	Nina Muller		572-904-8791		Marketing Manager	Cold Email	sales qualified	Germany	2024-06-20	2024-10-15	3339577	100	no
+CRM-5747	Ava Khan	ava.khan69@corp.example	(890) 812-5702	Soylent Labs	cto	Trade Show	lead	United States	02/25/2025		1143688	33	TRUE
+CRM-5593	Leila Kim	leila.kim2@example.com	unknown	Acme Corp	Founder	Trade Show	sales qualified	Germany	2025-01-06	2025-09-11		284	false
+CRM-5158	Sara Nguyen	sara.nguyen12@inbox.test	934-244-9275	Vandelay Imports	VP Sales	LinkedIn	churned	United States	2025-07-17	2026-02-02	3239065	53	Y
+CRM-5629	Emma Kim	emma.kim83@mail.test	398.573.1968	Vandelay Imports	cto	Trade Show	lead	United Kingdom	2025-04-05	2025-10-19	$276,746	21	false
+CRM-5891	Emma Garcia	emma.garcia34@mail.test	unknown	Umbrella Health	Marketing Manager	Webinar	marketing qualified	USA	2024-04-30	2024-11-06	$39,016,758	28	1
+CRM-5405	Nina Silva	nina.silva94@inbox.test	+1 591 414 2433	Vandelay Imports	cto	Cold Email	opportunity	USA	05/05/2026		$1,459,773		1
+CRM-5099	Nina Smith	nina.smith77@inbox.test	(304) 788-2994	Acme Corp	CEO	Partner	marketing qualified	France	15-Oct-2025	2025-11-21	1946189	59	TRUE
+CRM-5468	Emma Rossi	emma.rossi9@corp.example	458.470.2979	Vandelay Imports	CEO	Referral	marketing qualified	France	18-Jan-2024	2024-11-04	$1,588,653	182	Y
+CRM-5439	Mason Dubois	mason.dubois43@example.com	+1 676 625 2861	Umbrella Health	VP Sales	Referral	churned	USA	2026-02-17	2026-07-25		25	yes
+CRM-5709	Amir Silva	amir.silva59@example.com	+1 576 955 6950	Acme Corp	Operations Director	Cold Email	customer	France	2024-11-27	2025-06-24		35	false
+CRM-5820	Leila Khan	leila.khan65@inbox.test	(755) 243-2165	Vandelay Imports	Analyst	Partner	lead	UK	08/03/2024	2025-03-29	2799233		Y
+CRM-5281	Noah Nguyen	noah.nguyen96 at mail.test	+1 908 257 8580	Globex	Founder	Website	marketing qualified	US	03/09/2025	2025-08-19	1540169	10	1
+CRM-5283	Lucas Carter	lucas.carter2@inbox.test	+1 887 200 4443	Soylent Labs	Procurement Lead	Partner	opportunity	USA	2026-06-18				0
+CRM-5165	Mason Nguyen	mason.nguyen6@mail.test	863-669-1179	Hooli	cto	Referral	marketing qualified	US	16-Feb-2025	2025-06-19	993810		false
+CRM-5251	Liam Dubois	liam.dubois19@corp.example	811-821-7141	Hooli	cto	Website	customer	US	2026-04-18		855993	120	no
+CRM-5182	Olivia Rossi	olivia.rossi13@example.com	774.465.9369	Hooli	Procurement Lead	Partner	opportunity	united states	10/06/2025	2026-07-27	$4,575,533		false
+CRM-5423	Omar Dubois	omar.dubois42@corp.example	unknown	Stark Logistics	CEO	Referral	churned		25-Jul-2024	2025-03-10	$808,290	3	false
+CRM-5632	Jon Rossi	jon.rossi61@example.com	+1 565 832 2979	Hooli	Marketing Manager	LinkedIn	churned	United States	05-Mar-2026	2026-05-13	6515487	45	0
+CRM-5785	Leila Carter	leila.carter97@mail.test	unknown	Initech		Webinar	lead	United States	20-Jul-2026	2026-11-06	1878787	124	yes
+CRM-5241	Ethan Kim	ethan.kim23@mail.test	563-567-8546	Hooli	Procurement Lead	Webinar	customer	US	07/10/2024	2025-03-23		136	N
+CRM-5801	Sara Garcia	sara.garcia19@mail.test	(853) 912-4671	Northwind Traders	Marketing Manager	Partner	marketing qualified	United States	2024-11-28	2025-05-28	925447	75	
+CRM-5758	Mia Garcia	mia.garcia66@inbox.test	964.856.1786	Soylent Labs	Marketing Manager	Referral	customer	US	03/14/2025	2025-07-28	$356,777		0
+CRM-5319	Ava Rossi	ava.rossi87@example.com	473.258.6331	Acme Corp	Procurement Lead	Referral	opportunity	United Kingdom	2026-09-04			58	
+CRM-5655	Mason Brown	mason.brown2@mail.test	601.656.3327	Acme Corp	cto	Cold Email	opportunity	United States	05/28/2025	2025-09-29	1047910	42	TRUE
+CRM-5528	Sara Brown	sara.brown26@example.com	229.624.5023	Initech		Trade Show	customer	USA	07/02/2024	2025-02-26	1657557	470	TRUE
+CRM-5574	Sara Carter	sara.carter16@inbox.test	(615) 840-8180	Initech	cto	Website	lead	United States	2024-06-01		$2,417,249	23	false
+CRM-5853	Noah Haddad	noah.haddad40 at inbox.test	659-795-7528	Acme Corp	Founder	LinkedIn	customer	United Kingdom	03/01/2025		$7,137,262	288	TRUE
+CRM-5060	Leila Kim	leila.kim18@corp.example	735.970.1772	Globex	Operations Director	Partner	sales qualified	United States	2025-10-21		11675059	41	
+CRM-5347	Liam Haddad	liam.haddad50@mail.test	772.719.8072		CEO	Cold Email	lead	UK	19-Dec-2025	2026-03-06	$977,228	6	0
+CRM-5605	Omar Khan	omar.khan39@inbox.test	(624) 621-9542	Globex	CEO	Partner	opportunity	Germany	03/22/2026	2026-06-05	18379977	100	0
+CRM-5308	Nina Rossi	nina.rossi62@inbox.test	404.234.4200	Stark Logistics		Website	churned	France	19-Aug-2024	2025-05-08	$1,632,832	91	1
+CRM-5578	Liam Haddad	liam.haddad11@corp.example	+1 812 729 3177	Wayne Foods	VP Sales	Webinar	churned	France	08/31/2024		5182772	29	1
+CRM-5437	Mia Nguyen	MIA.NGUYEN87@CORP.EXAMPLE	+1 623 262 6205	Wayne Foods	CEO	Website	sales qualified	France	2026-01-12	2026-04-14	777123	12	TRUE
+CRM-5653	Amir Nguyen	amir.nguyen6@mail.test	(255) 415-8537		VP Sales	Partner	opportunity	USA	2025-01-07	2025-08-25	1340858	50	N
+CRM-5090	Noah Silva	noah.silva88@example.com	747-779-4049	Initech	cto	Cold Email	opportunity	USA	12-Jun-2025	2025-12-08	254245	78	false
+CRM-5705	Amir Smith	amir.smith32@corp.example	+1 989 496 7186	Initech	Analyst	Partner	opportunity	Canada	03/30/2025	2025-06-12	1427918	5	0
+CRM-5515	Omar Kim	omar.kim58@inbox.test	443-911-3605	Vandelay Imports	VP Sales	Cold Email	marketing qualified	USA	2025-02-28	2025-08-28	$451,333	44	1
+CRM-5357	Nina Kim	nina.kim68@example.com	446.642.2271	Initech	Marketing Manager	LinkedIn	sales qualified	United Kingdom	05/27/2024	2024-06-21	$3,313,301	30	
+CRM-5289	Amir Garcia		910-231-6829	Initech	Founder	Cold Email	lead	Canada	09/17/2026	2027-06-02	$430,343	165	TRUE
+CRM-5114	Liam Smith	liam.smith85@example.com	+1 947 953 4312	Umbrella Health	Founder	Trade Show	churned		2026-05-21	2026-11-26	440402	19	no
+CRM-5051	Nina Smith	nina.smith15@example.com	(266) 519-9409	Soylent Labs	Marketing Manager	Webinar	customer	United States	2025-10-06	2025-10-29	$2,773,645	19	
+CRM-5134	Ethan Rossi	ethan.rossi21@mail.test	463-493-5396	Globex	cto	Webinar	customer	UK	14-Jan-2024	2024-06-29	$2,047,250	392	TRUE
+CRM-5161	Omar Rossi	omar.rossi1@corp.example	+1 839 867 4137	Initech	Procurement Lead	Referral	churned	US	05/11/2024	2024-10-18	1665628	15	false
+CRM-5601	Sophia Nguyen	sophia.nguyen41@mail.test	+1 806 507 7588	Soylent Labs	Analyst	Partner	customer	Germany	05/15/2025	2026-01-11		215	1
+CRM-5016	Liam Rossi	liam.rossi10@corp.example	(387) 216-7183	Hooli	Procurement Lead	Cold Email	churned		10/22/2024	2024-12-24	3495451	34	1
+CRM-5561	Nina Brown	nina.brown10@mail.test	unknown	Wayne Foods	Founder	Webinar	customer	US	2026-08-27	2027-02-13	$429,508	66	1
+CRM-5022	Olivia Carter	olivia.carter23@mail.test	(273) 610-1580	Vandelay Imports	cto	LinkedIn	opportunity	United Kingdom	09/18/2025	2026-01-31	532446	61	Y
+CRM-5548	Mia Patel	mia.patel63@mail.test	406-236-1970	Soylent Labs	CEO	Website	churned	Canada	06/22/2025	2025-09-18		33	
+CRM-5898	Nina Smith	nina.smith3@corp.example	(833) 307-3649	Hooli	Marketing Manager	LinkedIn	lead	United Kingdom	2026-09-21	2027-06-23	5996012	25	
+CRM-5178	Sara Silva	sara.silva8@corp.example	(620) 492-2792	Wayne Foods	Procurement Lead	Website	churned	united states	02/17/2026	2026-10-05	2204697	82	N
+CRM-5054	Omar Haddad	omar.haddad95@corp.example	426-346-7375	Vandelay Imports	Founder	Trade Show	marketing qualified	UK	2026-03-10		4478307	96	false
+CRM-5381	Sophia Kim	sophia.kim90@corp.example	+1 276 964 5358	Umbrella Health	CEO	Trade Show	lead		22-Aug-2025	2026-01-21	4765747	373	Y
+CRM-5304	Sara Khan	sara.khan19@mail.test	unknown	Northwind Traders	Operations Director	Website	marketing qualified	USA	05/13/2025	2026-03-08	447014	70	yes
+CRM-5803	Lucas Muller	lucas.muller63@example.com	707.244.7695	Northwind Traders	Founder	Referral	lead		21-Jul-2024	2024-10-24	2207542		no
+CRM-5275	Ethan Muller	ETHAN.MULLER42@EXAMPLE.COM	529.430.6496	Wayne Foods	Analyst	Partner	lead		2025-02-23	2025-03-13	1977693	51	1
+CRM-5013	Noah Smith	noah.smith90@corp.example	908-285-2608	Vandelay Imports	Operations Director	Referral	opportunity	UK	05-Jun-2024		814125	30	Y
+CRM-5356	Olivia Kim	olivia.kim6@inbox.test	(818) 229-3960	Umbrella Health	Analyst	Partner	marketing qualified	USA	18-Sep-2026	2027-02-09	1905500	74	no
+CRM-5253	Emma Nguyen	emma.nguyen27@corp.example	+1 270 346 1764		Founder	Referral	marketing qualified		2024-03-10				
+CRM-5310	Leila Garcia	leila.garcia66@mail.test	382-259-8875	Hooli	Marketing Manager	Website	opportunity	UK	12/16/2025	2025-12-24	$8,864,036	91	false
+CRM-5335	Mason Rossi	mason.rossi8@corp.example	942.530.6549	Vandelay Imports	VP Sales	Cold Email	sales qualified	UK	2025-06-05		819410	34	Y
+CRM-5216	  sara carter 	sara.carter54@example.com	unknown	Umbrella Health	cto	Cold Email	marketing qualified	United Kingdom	16-Jan-2026		3529460	94	N
+CRM-5036	Lucas Nguyen	lucas.nguyen82@inbox.test	unknown	Vandelay Imports	Analyst	Referral	marketing qualified	united states	15-Jul-2025	2026-04-28	$1,880,745	221	no
+CRM-5639	Emma Nguyen		(730) 258-8558	Soylent Labs	cto	Referral	sales qualified	united states	2025-04-01		$2,193,426		1
+CRM-5672	  nina nguyen 	nina.nguyen90@example.com	809.302.8894	Stark Logistics	Founder	Referral	marketing qualified	Germany	2024-08-20	2025-03-24	464021	463	1
+CRM-5627	Noah Smith	noah.smith72@corp.example	unknown	Stark Logistics	CEO	Website	marketing qualified	US	04/24/2024	2024-09-08	$2,027,081	408	yes
+CRM-5449	Ethan Silva	ethan.silva82@corp.example	unknown	Umbrella Health	Operations Director	Partner	opportunity	United States	08/20/2026	2027-03-31	3479641	48	
+CRM-5246	  sophia garcia 	sophia.garcia80@example.com	239-611-4289	Wayne Foods	Operations Director	Webinar	churned	USA	09-Nov-2025	2026-08-26	1563918	83	yes
+CRM-5835	Mason Muller	mason.muller31@example.com	unknown	Stark Logistics	Operations Director	Referral	sales qualified	United Kingdom	25-Jul-2025	2026-01-11	1975342	89	no
+CRM-5844	Mason Silva	mason.silva72@corp.example	411-266-2598	Initech		Webinar	marketing qualified	United States	21-Jun-2025		$2,341,428	13	Y
+CRM-5372	Nina Silva	nina.silva85@inbox.test	518.339.4028	Wayne Foods	Operations Director	LinkedIn	churned	United Kingdom	2024-06-17	2024-12-29	4438505	551	no
+CRM-9227	Mia Rossi	mia.rossi65@corp.example	unknown	Initech	Analyst	Trade Show	sales qualified	France	2025-01-04	2025-01-31	3957483	13	1
+CRM-5872	  leila carter 	leila.carter65@example.com	+1 424 937 9667	Umbrella Health	CEO	Trade Show	lead	United Kingdom	07/09/2024		3595235	45	false
+CRM-5735	Jon Garcia	jon.garcia85 at corp.example	891-771-6915			LinkedIn	sales qualified	USA	2024-08-26			28	yes
+CRM-5047	Sophia Dubois	sophia.dubois78@corp.example	585-602-7342	Globex	VP Sales	Referral	opportunity	United Kingdom	2024-02-20	2024-09-27	1512326	48	yes
+CRM-5482	Jon Rossi	jon.rossi92@example.com	212-293-4811	Stark Logistics		Cold Email	churned	UK	24-Dec-2025	2026-08-26	7811582	27	0
+CRM-5306	Amir Smith	amir.smith10@corp.example	(405) 512-9832	Northwind Traders	cto	Cold Email	customer	France	2024-07-31	2024-09-20	775416	140	false
+CRM-5688	Amir Kim	amir.kim79@example.com	(985) 853-3171	Umbrella Health	Operations Director	Website	churned	United States	10/10/2024	2024-11-23			N
+CRM-9594	Jon Rossi	jon.rossi81@corp.example	361-928-9695	Hooli	CEO	Partner	customer	France	06-Sep-2025			20	0
+CRM-5766	Emma Nguyen	emma.nguyen71@mail.test	(896) 764-4367	Hooli	Analyst	Website	marketing qualified	Canada	16-May-2026		3727920	9	Y
+CRM-5221	Jon Brown	jon.brown79@mail.test	(609) 479-3943	Globex	Operations Director	Referral	lead	United Kingdom	2024-03-09	2024-05-29	1174070	513	TRUE
+CRM-5394	Ava Carter	ava.carter27@mail.test	(278) 818-2694	Stark Logistics	cto	Webinar	marketing qualified	United Kingdom	2025-09-03	2025-12-01	1903947	92	no
+CRM-5126	Liam Nguyen	liam.nguyen84@mail.test	+1 474 443 4820	Soylent Labs	CEO	Referral	customer	Germany	04/02/2026	2026-07-22	675951	227	N
+CRM-5565	Mason Haddad	mason.haddad50@corp.example	unknown	Vandelay Imports	Marketing Manager	Website	churned		03/09/2026	2026-08-12		388	TRUE
+CRM-5014	Nina Smith	nina.smith81 at inbox.test	903-870-7177	Northwind Traders	Procurement Lead	Website	marketing qualified	USA	2024-01-30	2024-05-10	$3,073,843	11	yes
+CRM-5509	  noah khan 	noah.khan38@corp.example	308.488.3542	Northwind Traders		Partner	customer	Germany	09/05/2025	2026-06-19	4106389	12	TRUE
+CRM-5480	Sophia Dubois	sophia.dubois73@example.com	(847) 711-3705	Hooli	CEO	Webinar	churned	United Kingdom	26-Oct-2024		2156910	255	0
+CRM-5385	Amir Kim	amir.kim58@inbox.test	unknown	Soylent Labs	cto	Trade Show	churned	UK	08/14/2025	2026-05-05	$4,621,151	28	1
+CRM-5691	Lucas Brown		+1 313 711 7614	Initech	Operations Director	Website	sales qualified		2026-04-14	2027-01-17	1116511	5	false
+CRM-5598	Noah Brown	noah.brown83@example.com	(594) 746-9014	Stark Logistics	cto	Trade Show	marketing qualified	USA	2024-08-18	2025-05-26	2241258	150	N
+CRM-5535	Jon Kim	jon.kim29@inbox.test	+1 370 847 2415	Initech	Procurement Lead	LinkedIn	lead	UK	2024-12-09		$2,484,264	82	TRUE
+CRM-5856	Ethan Nguyen	ethan.nguyen82@inbox.test	+1 443 222 5580	Acme Corp	CEO	Trade Show	sales qualified	united states	05/08/2024	2024-05-17	1411647	48	1
+CRM-5252	Lucas Kim	lucas.kim98@corp.example	+1 659 439 8131	Initech	Operations Director	Referral	lead	US	2024-05-10	2024-11-26	$754,231	12	TRUE
+CRM-5413	Sophia Patel	sophia.patel71@mail.test	904-624-4746		Procurement Lead	Cold Email	sales qualified		02/24/2025	2025-09-07	1098571	458	yes
+CRM-5448	Ava Garcia	ava.garcia57@inbox.test	563-775-2236	Umbrella Health		LinkedIn	marketing qualified	UK	10/21/2025	2026-06-28			no
+CRM-5284	Ava Smith		+1 318 300 7305	Soylent Labs	cto	Referral	sales qualified	Canada	24-Mar-2026	2026-04-03	2114316	16	no
+CRM-5630	Ethan Brown	ETHAN.BROWN29@CORP.EXAMPLE	(650) 278-5392	Acme Corp	cto	Referral	marketing qualified	Germany	2025-02-19	2025-10-23	3379643	11	1
+CRM-5196	Mia Garcia	mia.garcia65@corp.example	+1 712 907 7525	Hooli	cto	LinkedIn	churned	UK	2025-10-18			209	
+CRM-5156	Sophia Garcia	sophia.garcia85@corp.example	923-278-2998	Stark Logistics	CEO	LinkedIn	customer	Germany	09/25/2024		4702908	98	1
+CRM-5446	Lucas Haddad	lucas.haddad34@inbox.test	529.353.6040	Wayne Foods	Analyst	Partner	opportunity		04/26/2025	2025-10-01	7953402	20	no
+CRM-5045	Jon Silva	jon.silva54@corp.example	+1 749 895 5364	Wayne Foods	Analyst	Referral	marketing qualified	Germany	2026-06-07	2026-12-16	712620	11	1
+CRM-5297	Ava Haddad	ava.haddad46@corp.example	(508) 868-6198	Umbrella Health	Analyst	Website	churned	USA	19-Jul-2025		1877358	266	1
+CRM-5788	Amir Muller	amir.muller53@inbox.test	387-820-9932	Wayne Foods	Procurement Lead	Cold Email	churned		08/19/2024				1
+CRM-5507	Nina Khan	nina.khan12@corp.example	(966) 400-3756	Vandelay Imports	CEO	LinkedIn	sales qualified	France	02-Aug-2025	2025-10-24	380339	454	TRUE
+CRM-5661	Olivia Dubois	olivia.dubois30@mail.test	(341) 221-1147	Hooli	CEO	Website	marketing qualified	UK	03/20/2025	2025-03-29	162319	135	Y
+CRM-5690	Amir Haddad	amir.haddad11@inbox.test	485.961.2024	Wayne Foods	Marketing Manager	Trade Show	lead	France	2026-09-08	2027-03-08		24	no
+CRM-5043	Noah Carter	noah.carter97@corp.example	(621) 734-3008	Wayne Foods	Analyst	Webinar	opportunity	United Kingdom	27-Jan-2024		3911200	16	false
+CRM-5846	Leila Rossi	leila.rossi54 at corp.example	(466) 880-3582	Wayne Foods	Marketing Manager	Webinar	sales qualified	USA	2024-12-02	2025-05-11	675953	124	yes
+CRM-5393	Jon Silva	jon.silva17@mail.test	581-767-2869	Globex	CEO	Referral	marketing qualified		03/19/2024		778270	466	
+CRM-5875	Sophia Brown	sophia.brown23@corp.example	+1 848 623 2369	Hooli	Marketing Manager	Cold Email	customer	United Kingdom	12/12/2025		4493560	17	
+CRM-5327	Emma Silva	emma.silva2@example.com	+1 721 379 9836	Stark Logistics	Marketing Manager	Referral	customer	France	20-Dec-2025	2026-04-25	$1,240,594	38	false
+CRM-5006	Jon Garcia	jon.garcia22@corp.example	unknown	Umbrella Health	Marketing Manager	Trade Show	marketing qualified	United Kingdom	2024-11-17		7450869	379	0
+CRM-5148	Amir Patel	amir.patel28@inbox.test	+1 862 429 3022			Website	churned	US	12/07/2024		$550,422	67	TRUE
+CRM-5139	Sara Carter	sara.carter15@inbox.test	927-308-6021	Hooli	Procurement Lead	Website	lead		25-Mar-2025		$1,286,554	26	yes
+CRM-5500	Ethan Silva		764-565-8817	Vandelay Imports	Operations Director	Webinar	churned	United States	2024-12-23	2025-02-10	$4,324,144	7	
+CRM-5854	Sara Smith	sara.smith10@inbox.test	490.222.2424		Operations Director	Partner	churned	USA	2026-03-04	2026-03-19		74	Y
+CRM-5144	Mia Haddad	mia.haddad58@inbox.test	350.622.2821	Vandelay Imports	Procurement Lead	Cold Email	marketing qualified	UK	2026-08-11	2026-08-26		7	TRUE
+CRM-5294	Sophia Brown	sophia.brown32@inbox.test	+1 649 603 5942	Initech	Procurement Lead	Referral	sales qualified	Canada	18-Aug-2025	2025-09-26	6291954	104	no
+CRM-5180	  jon kim 	jon.kim39@mail.test	+1 957 508 7163	Initech	Marketing Manager	Cold Email	sales qualified	united states	12/28/2024	2025-08-13	$11,342,742	80	false
+CRM-5339	Lucas Brown	lucas.brown13 at mail.test	+1 378 281 1406	Soylent Labs	VP Sales	Webinar	opportunity	US	01-Aug-2024	2024-08-26		88	0
+CRM-5614	Noah Khan	noah.khan69@example.com	+1 621 859 1921	Initech	Marketing Manager	Website	marketing qualified	UK	06-Dec-2024		$1,031,734	13	N
+CRM-9584	Olivia Khan	olivia.khan40@mail.test	+1 733 261 1680		Analyst	Trade Show	customer		2026-02-21	2026-07-01	2850327	93	
+CRM-5331	Jon Dubois	jon.dubois10@example.com	(359) 790-9045	Wayne Foods	Operations Director	LinkedIn	lead	Canada	08/21/2025		277818	32	yes
+CRM-5392	Jon Brown	JON.BROWN37@INBOX.TEST	866.833.3918	Globex	VP Sales	Trade Show	marketing qualified	USA	2025-05-20	2025-10-23	$1,591,712	7	no
+CRM-5194	Liam Khan	liam.khan7@inbox.test	unknown		Marketing Manager	Referral	marketing qualified		17-Dec-2024		$11,254,786	13	N
+CRM-5674	Jon Garcia	jon.garcia86@corp.example	611-440-5364	Vandelay Imports		Referral	marketing qualified	Canada	23-Dec-2024	2025-08-13	$4,182,734		Y
+CRM-5546	Noah Nguyen	noah.nguyen5@corp.example	304-970-2411	Northwind Traders	Analyst	LinkedIn	marketing qualified	US	30-Mar-2025	2025-11-07		26	no
+CRM-5823	Emma Khan	emma.khan49 at inbox.test	(431) 953-6170	Northwind Traders	Marketing Manager	Partner	opportunity	united states	24-Mar-2025		$9,126,618	271	0
+CRM-5621	Amir Smith	amir.smith17@inbox.test	unknown	Hooli	Procurement Lead	LinkedIn	customer	UK	2026-06-16	2026-06-27	6396287	736	no
+CRM-5428	Lucas Smith	lucas.smith51@example.com	unknown	Hooli		Cold Email	customer	Canada	2025-06-30	2025-08-04		135	yes
+CRM-5762	Mason Dubois	mason.dubois17@inbox.test	(621) 995-2427	Wayne Foods	CEO	Trade Show	opportunity		2025-04-13		884096	42	yes
+CRM-5558	Omar Carter	omar.carter68@mail.test	+1 641 621 6681	Soylent Labs	Operations Director	Referral	opportunity	USA	08/29/2026	2027-06-10	6235750	197	TRUE
+CRM-5177	  lucas smith 	lucas.smith11@example.com	(948) 375-9951	Soylent Labs	Operations Director	Trade Show	marketing qualified	united states	11/23/2025	2026-01-23	$3,080,364	20	
+CRM-5184	Olivia Brown	olivia.brown34@mail.test	unknown		VP Sales	LinkedIn	churned	united states	01/02/2025	2025-08-13	2380214		false
+CRM-5185	Olivia Smith	olivia.smith41@mail.test	(949) 859-6035	Initech	Marketing Manager	Cold Email	lead	US	2024-01-23	2024-10-04	$2,761,974	314	
+CRM-5425	Mia Kim		375.391.3973	Globex	VP Sales	Webinar	sales qualified	USA	11/01/2024	2025-03-25	4405844	27	TRUE
+CRM-5513	Noah Patel	noah.patel96@mail.test	+1 969 826 4987	Globex	Operations Director	Cold Email	marketing qualified	USA	2026-05-01	2026-09-01	10701782	34	
+CRM-5142	Ethan Patel	ETHAN.PATEL61@MAIL.TEST	777-945-1609	Soylent Labs	cto	Trade Show	marketing qualified		2024-11-09	2025-02-20	7729838	439	Y
+CRM-5433	Olivia Khan	olivia.khan22@example.com	376.399.9863		Marketing Manager	Webinar	sales qualified	Germany	2024-05-14	2024-11-30	$9,338,924	125	Y
+CRM-5827	  jon garcia 	jon.garcia41@inbox.test	+1 618 895 1844	Wayne Foods	Marketing Manager	Partner	customer	united states	2024-04-02		1122034	37	TRUE
+CRM-5733	Jon Brown		+1 785 918 2230	Northwind Traders	Procurement Lead	Partner	lead	Germany	2026-03-25	2026-10-24	933494	13	Y
+CRM-5414	Sara Patel	sara.patel51@example.com	+1 806 973 9741		VP Sales	Referral	lead	France	03/09/2024		$5,391,366	327	
+CRM-5273	Lucas Nguyen	LUCAS.NGUYEN80@INBOX.TEST	813.529.2245	Globex	CEO	Webinar	sales qualified	Canada	2026-05-15	2027-02-08	1445083	24	TRUE
+CRM-5334	Ava Garcia	ava.garcia24@inbox.test	+1 876 953 1861		Marketing Manager	Trade Show	marketing qualified	United States	04/06/2024			124	
+CRM-5328	  mason brown 	mason.brown68@corp.example	(273) 622-4548	Soylent Labs	VP Sales	Partner	lead	Canada	08/10/2026	2026-09-19	$5,854,296	428	no
+CRM-5742	Leila Silva	leila.silva28@inbox.test	(808) 901-3237	Stark Logistics	Procurement Lead	Trade Show	sales qualified	United States	2024-10-09	2024-12-22	1331131	26	0
+CRM-5109	Olivia Smith	olivia.smith4@example.com	267-386-6748	Northwind Traders	cto	Referral	opportunity	united states	21-Apr-2026	2026-12-01	2480393	208	false
+CRM-5427	Sophia Smith	sophia.smith90@example.com	(978) 822-1706	Globex	CEO	Website	sales qualified		2025-02-05	2025-02-26	1043601		0
+CRM-5529	Nina Khan	nina.khan13@mail.test	967.672.9427	Soylent Labs	CEO	Partner	marketing qualified	France	01/16/2026	2026-03-23	6820556	273	1
+CRM-5350	Omar Muller	omar.muller24@inbox.test	+1 508 561 7879	Globex	Analyst	LinkedIn	churned	Germany	2024-08-12	2025-01-05		192	
+CRM-5205	Mia Rossi	mia.rossi69@inbox.test	(202) 353-6589	Northwind Traders	Marketing Manager	LinkedIn	opportunity	UK	2024-07-07	2024-10-12	660065		false
+CRM-5149	Emma Silva	emma.silva21@corp.example	unknown	Umbrella Health	Analyst	Cold Email	lead	united states	2025-01-01	2025-09-23	2442114	39	1
+CRM-5023	Amir Carter	amir.carter25@inbox.test	856-596-5916	Stark Logistics	VP Sales	Website	customer	United States	2025-10-15		10900515	122	0
+CRM-9601	Sophia Nguyen	sophia.nguyen41@mail.test	+1 806 507 7588	Soylent Labs	Analyst	Partner	customer	Germany	05/15/2025	2026-01-11		215	1
+CRM-5764	Sara Carter	sara.carter5@example.com	657-408-8095	Stark Logistics	Operations Director	Partner	sales qualified	Germany	12/06/2024	2025-01-18	922602	1853	no
+CRM-5811	Sophia Garcia		980-263-5238	Umbrella Health	Procurement Lead	LinkedIn	lead	US	2024-04-15		2586444	39	Y
+CRM-5536	Mason Carter	mason.carter5@corp.example	435.645.1461	Hooli	Analyst	LinkedIn	marketing qualified	United States	24-Mar-2024	2024-06-30			no
+CRM-5033	Emma Nguyen	emma.nguyen4@mail.test	381-488-1072	Soylent Labs	Marketing Manager	Partner	lead	France	04/30/2026		$8,661,525	81	1
+CRM-5296	Nina Smith	nina.smith20 at corp.example	(638) 724-9125	Soylent Labs	Operations Director	Website	lead	UK	26-Sep-2026	2027-03-12	2137853	132	
+CRM-5736	Sara Nguyen	sara.nguyen34@corp.example	+1 979 735 3670		Operations Director	Webinar	customer	United Kingdom	2024-02-10	2024-06-13	$772,342	44	0
+CRM-5549	Olivia Haddad	olivia.haddad70@example.com	585-302-2572	Northwind Traders	Operations Director	Website	sales qualified	Germany	2024-01-27	2024-02-07	2882538	20	1
+CRM-5721	Sara Kim	sara.kim55@corp.example	unknown	Hooli	Operations Director	LinkedIn	churned	Germany	03/14/2026		$2,619,183	17	false
+CRM-5008	Noah Dubois		+1 889 864 8595	Acme Corp	VP Sales	Website	lead	UK	2026-01-17		$378,482	609	false
+CRM-5591	Sophia Nguyen	sophia.nguyen71@inbox.test	743-833-3776	Hooli	Operations Director	Referral	customer	USA	15-Nov-2024		$2,899,876	291	false
+CRM-5039	Lucas Khan	LUCAS.KHAN31@INBOX.TEST	295.264.3506	Umbrella Health	CEO	Webinar	sales qualified	United States	12/04/2024		260914	34	yes
+CRM-5072	Ava Kim	ava.kim75 at corp.example	+1 749 509 3282	Umbrella Health	cto	Webinar	churned	Canada	28-Feb-2025	2025-11-02	1326672		1
+CRM-5129	Emma Smith	emma.smith74@inbox.test	(954) 239-5994	Hooli	Marketing Manager	Trade Show	marketing qualified	United Kingdom	2024-05-17	2024-06-26	870787	87	Y
+CRM-5849	Sara Carter	sara.carter16@mail.test	872-703-8651	Umbrella Health	Founder	Cold Email	customer	UK	2026-08-07	2027-03-04	$694,723	399	1
+CRM-5852	Leila Kim	leila.kim48@example.com	(920) 240-9874	Umbrella Health		Website	marketing qualified	UK	2024-07-14	2024-10-28	17657032	13	Y
+CRM-5301	Nina Kim	nina.kim57@corp.example	875.832.3351	Initech	cto	Partner	customer	Germany	12-Dec-2024	2025-08-07	4573544	54	0
+CRM-5207	Noah Dubois	noah.dubois9@example.com	(906) 901-5400	Vandelay Imports	Operations Director	Referral	sales qualified	UK	2025-11-13		995883	41	yes
+CRM-5153	Mason Garcia	mason.garcia11@corp.example	+1 321 458 4084	Vandelay Imports	CEO	Referral	marketing qualified	United Kingdom	07/27/2025	2026-01-02	421612		no
+CRM-5316	Ava Patel	AVA.PATEL39@CORP.EXAMPLE	+1 325 252 7299	Initech	Analyst	LinkedIn	marketing qualified		2024-02-24	2024-05-20	1227887	26	false
+CRM-5710	Leila Rossi	leila.rossi70 at inbox.test	+1 486 882 4967	Initech	Marketing Manager	LinkedIn	opportunity		09/19/2024	2025-07-13	917236	16	
+CRM-5209	Leila Garcia	leila.garcia84@example.com	unknown	Stark Logistics		Website	sales qualified	USA	2024-05-12	2024-06-04	909703	87	N
+CRM-5474	Olivia Silva	olivia.silva48@inbox.test	217-904-4817	Initech	Marketing Manager	Website	opportunity	France	10/07/2024		2064998	44	
+CRM-5594	Jon Rossi	jon.rossi81@corp.example	361-928-9695	Hooli	CEO	Partner	customer	France	06-Sep-2025			20	0
+CRM-5707	Sophia Smith	sophia.smith57@corp.example	+1 513 503 5150	Vandelay Imports	Operations Director	Referral	customer	United States	07/07/2026		$810,928	3	0
+CRM-5890	Nina Rossi	nina.rossi70@example.com	779.558.6463	Initech	Operations Director	Webinar	lead	USA	2024-07-27		10384843	2	Y
+CRM-5802	Olivia Muller		+1 211 822 5986	Umbrella Health	CEO	Cold Email	customer	Germany	06/10/2024		552982	39	1
+CRM-5262	Liam Rossi	liam.rossi5 at corp.example	689-380-9763	Umbrella Health	Marketing Manager	Referral	opportunity	France	2024-01-05	2024-08-10	796715		1
+CRM-5436	Lucas Dubois	lucas.dubois23@inbox.test	(319) 591-6532	Initech	VP Sales	LinkedIn	opportunity	France	01/06/2026		769063	44	false
+CRM-5315	Lucas Garcia	lucas.garcia23@mail.test	758.486.3259	Stark Logistics	Marketing Manager	Trade Show	opportunity		06/23/2026		$10,228,325	9	
+CRM-5575	Nina Garcia	nina.garcia89@corp.example	986.545.8969	Initech	Procurement Lead	Trade Show	sales qualified	UK	2026-01-14	2026-07-24	1981454	69	Y
+CRM-5826	  amir dubois 	amir.dubois12@example.com	unknown	Globex	Procurement Lead	Cold Email	sales qualified	UK	02-May-2024	2024-12-29	643517	60	TRUE
+CRM-5097	Olivia Carter	olivia.carter97@mail.test	+1 294 290 7459	Stark Logistics	Procurement Lead	Cold Email	marketing qualified	France	2026-05-07	2026-11-09		91	no
+CRM-5434	Liam Smith	liam.smith67@mail.test	+1 478 682 4015	Soylent Labs	CEO	Partner	churned	united states	2025-12-14		8059824	348	Y
+CRM-5223	Liam Haddad	liam.haddad65@corp.example	+1 814 826 6647	Northwind Traders	VP Sales	Webinar	churned	Germany	28-Jul-2025	2025-11-08	3827149	3	TRUE
+CRM-5382	Mason Brown	mason.brown63@inbox.test	unknown	Initech	Analyst	LinkedIn	opportunity	France	2024-10-06	2025-01-30	$755,762	13	false
+CRM-5214	Omar Carter	omar.carter4@inbox.test	(737) 812-5493	Umbrella Health	cto	Webinar	opportunity	US	02-Jun-2025		3644149	56	
+CRM-5654	Ava Dubois	ava.dubois74@inbox.test	+1 560 333 5510	Umbrella Health	VP Sales	Website	churned	Germany	23-Mar-2025	2025-10-06	3640518	255	N
+CRM-5743	Nina Brown	nina.brown60@inbox.test	+1 246 598 8199	Stark Logistics		Partner	sales qualified	united states	14-Sep-2024	2025-06-29	$5,269,710	5	N
+CRM-5038	Amir Kim	amir.kim29@inbox.test	unknown	Initech	cto	Trade Show	sales qualified		2025-08-05		$10,716,251	14	
+CRM-5751	Sara Khan	sara.khan82@inbox.test	+1 527 904 5744	Northwind Traders	Marketing Manager	Website	sales qualified	Canada	2026-05-26			25	false
+CRM-5442	Lucas Brown		+1 899 382 3646	Globex	CEO	Website	sales qualified	Germany	07-Jul-2025		$4,011,264	509	no
+CRM-5371	Lucas Khan	lucas.khan48@mail.test	584.267.7920	Soylent Labs	cto	Website	marketing qualified	United States	2026-09-06		819968	21	no
+CRM-5608	Noah Muller	noah.muller83@inbox.test	(494) 201-8893	Stark Logistics	Founder	Webinar	lead	US	2025-06-18	2026-03-01	1664671	56	1
+CRM-5009	Emma Haddad		+1 210 958 1486	Initech	Analyst	Webinar	churned	Canada	2026-02-06	2026-05-07	6284756	96	TRUE
+CRM-5278	Amir Rossi	amir.rossi8@mail.test	798.903.5639	Umbrella Health	Analyst	Cold Email	churned	Germany	08-Feb-2024	2024-10-27	$2,784,229	39	0
+CRM-5790	Amir Muller	amir.muller89@inbox.test	371-840-5575	Hooli	Operations Director	Website	customer	Canada	2026-03-02	2026-09-02	1876537	310	TRUE
+CRM-5363	Nina Kim	nina.kim37@mail.test	unknown	Northwind Traders	Analyst	Cold Email	marketing qualified	France	2025-06-09	2025-11-02	$1,074,695	40	TRUE
+CRM-5150	Olivia Smith	olivia.smith16@example.com	644-556-4104	Soylent Labs		Webinar	customer	USA	2024-11-12	2025-02-26	$19,038,101	28	false
+CRM-5337	Ethan Haddad	ethan.haddad99@mail.test	479-537-5366	Initech	Analyst	Website	customer	US	04/06/2024	2024-06-21	$294,380	24	
+CRM-5026	Amir Muller	amir.muller66@inbox.test	506.600.7430	Umbrella Health	Founder	Referral	sales qualified	United States	14-Aug-2024	2024-09-17	$2,115,080	249	yes
+CRM-5722	Olivia Khan	olivia.khan65@corp.example	+1 419 524 6474	Vandelay Imports	Operations Director	Webinar	marketing qualified	Germany	09-Sep-2024	2025-02-27	3111668	15	TRUE
+CRM-5228	Amir Nguyen	amir.nguyen59@mail.test	982-436-4696	Hooli	VP Sales	Partner	churned		11/25/2025	2026-01-18	$600,672	320	N
+CRM-5145	Mia Nguyen	mia.nguyen78@corp.example	(792) 847-2129	Umbrella Health	Operations Director	Trade Show	sales qualified	France	2024-03-07		4060606	45	yes
+CRM-5570	Amir Silva	amir.silva66@example.com	unknown	Northwind Traders	Analyst	Trade Show	churned	United Kingdom	2026-07-23	2026-08-31		1344	no
+CRM-5759	Mia Muller	mia.muller53@mail.test	(378) 970-5233	Northwind Traders	cto	Cold Email	lead	UK	2025-12-28		2770335	37	1
+CRM-5615	Noah Khan	noah.khan1@inbox.test	(588) 325-8029	Northwind Traders	Procurement Lead	Webinar	lead	USA	28-Aug-2026	2027-04-03		220	no
+CRM-5837	Mason Muller	mason.muller12@corp.example	unknown	Stark Logistics		Cold Email	customer	United States	02/16/2026		$871,803	157	no
+CRM-5730	Sara Nguyen	sara.nguyen81@corp.example	956-322-1839	Stark Logistics	Marketing Manager	Referral	opportunity	United Kingdom	2024-04-18	2024-07-12	1491270	30	Y
+CRM-5040	Olivia Smith	olivia.smith92@example.com	unknown	Northwind Traders	Procurement Lead	Website	customer	US	2025-08-08	2025-08-10	4965850	85	false
+CRM-5489	Emma Dubois	emma.dubois19@mail.test	(851) 395-5327	Vandelay Imports	Founder	Trade Show	opportunity	USA	2026-04-11	2026-05-16			false
+CRM-5164	Mason Dubois	mason.dubois20@inbox.test	793.293.5696	Globex	cto	Website	churned	united states	28-Nov-2025	2026-05-07	$1,343,472	53	
+CRM-5571	Lucas Garcia	lucas.garcia96 at corp.example	405-548-1532	Hooli	Procurement Lead	Website	sales qualified	united states	07/06/2026	2027-03-08			no
+CRM-5230	Ethan Silva	ethan.silva69@mail.test	+1 929 401 1445	Acme Corp	Operations Director	LinkedIn	opportunity	Germany	04/08/2024	2024-08-07	6525455	14	
+CRM-5804	Liam Haddad	liam.haddad59@mail.test	+1 899 472 9485	Globex	VP Sales	Referral	marketing qualified	UK	2025-09-22	2026-03-20	$5,252,331	106	TRUE
+CRM-5622	Nina Dubois	nina.dubois60 at example.com	(679) 852-5712	Northwind Traders	Analyst	Webinar	customer	Canada	11/02/2025		$2,078,298	43	no
+CRM-5839	Sophia Silva	sophia.silva92@mail.test	+1 898 983 4105	Soylent Labs	VP Sales	Website	marketing qualified	USA	2025-08-12		3532544	97	Y
+CRM-5213	Noah Kim	noah.kim2@corp.example	(573) 717-1666	Vandelay Imports	Operations Director	Trade Show	lead	United Kingdom	2024-07-21	2024-07-28	$22,833,532	60	N
+CRM-5103	Ava Nguyen		+1 489 788 9788	Vandelay Imports		LinkedIn	lead	United Kingdom	14-Dec-2025	2026-06-11	$99,569	38	yes
+CRM-5135	Mia Silva	mia.silva98@corp.example	712-346-5332	Wayne Foods	Marketing Manager	Referral	opportunity	US	02/01/2024	2024-08-22	$1,103,987	23	N
+CRM-5818	  omar garcia 	omar.garcia60@corp.example	295-245-4827	Hooli	cto	Partner	sales qualified	United States	2024-03-02	2024-07-31	1600541	81	
+CRM-5131	Ethan Muller	ethan.muller92@corp.example	988.422.7222		Marketing Manager	Cold Email	marketing qualified	united states	06/05/2026	2026-10-13		146	1
+CRM-5510	Nina Silva	nina.silva66@corp.example	+1 773 534 1255	Umbrella Health	Analyst	Trade Show	lead	United Kingdom	30-Oct-2024	2025-03-21	974277	57	no
+CRM-5768	Sophia Muller	sophia.muller85@example.com	249.927.9719	Globex	Procurement Lead	Referral	sales qualified	USA	28-Apr-2026		2358159	121	0
+CRM-5862	Jon Nguyen	JON.NGUYEN96@INBOX.TEST	(533) 434-5455	Umbrella Health	CEO	Referral	marketing qualified	United Kingdom	2025-03-09		1376256	308	1
+CRM-5424	Emma Rossi		644.999.9750	Initech	Analyst	Trade Show	opportunity	US	04/01/2024	2024-12-31	$10,953,297	29	no
+CRM-5256	Amir Khan		(544) 647-5254	Wayne Foods	Operations Director	Trade Show	lead	US	2025-12-28			94	false
+CRM-5564	Emma Garcia	emma.garcia19@corp.example	+1 941 950 8524	Umbrella Health		LinkedIn	opportunity	UK	06/29/2024	2024-11-17	1469695	124	1
+CRM-5886	Lucas Dubois	LUCAS.DUBOIS97@MAIL.TEST	+1 975 674 2408	Soylent Labs	Founder	Webinar	sales qualified	USA	17-Sep-2026	2027-06-22	2020608	84	N
+CRM-5454	Ava Carter	ava.carter34@inbox.test	(569) 391-1957	Globex	VP Sales	Trade Show	customer	Germany	05-Apr-2026	2026-06-12	1732291	59	Y
+CRM-5063	Sara Kim	sara.kim77 at inbox.test	(398) 260-1280	Soylent Labs	Operations Director	Webinar	churned	United Kingdom	2025-03-29		8701684	108	TRUE
+CRM-5410	Nina Carter	nina.carter36@example.com	(687) 260-7064	Umbrella Health	Marketing Manager	Referral	churned	US	2025-01-23		$5,619,445	73	N
+CRM-5539	Ethan Smith	ethan.smith54@mail.test	+1 539 258 3396	Initech		Trade Show	lead	USA	02-Apr-2025	2025-12-10	$20,643,540	116	TRUE
+CRM-5709	Amir Silva	amir.silva59@example.com	+1 576 955 6950	Acme Corp	Operations Director	Cold Email	customer	France	2024-11-27	2025-06-24		35	false
+CRM-5332	Nina Khan	nina.khan12@corp.example	573.242.1970	Initech	Operations Director	Website	customer	UK	14-Aug-2024	2025-02-12	$4,397,262	119	TRUE
+CRM-5143	Noah Haddad	noah.haddad64@inbox.test	+1 775 240 2469	Hooli	VP Sales	Referral	marketing qualified	United Kingdom	2026-09-27	2026-11-08	$1,351,586	119	N
+CRM-5520	Leila Smith	leila.smith64@corp.example	(388) 956-1801	Initech	CEO	Partner	customer	Canada	15-Feb-2025	2025-09-21	32025623	44	Y
+CRM-5352	Mason Nguyen	mason.nguyen18@inbox.test	347-810-6809	Globex	Procurement Lead	Cold Email	churned	United States	2025-05-18	2025-07-11	$1,747,428	132	0
+CRM-5235	Amir Kim	amir.kim24@corp.example	+1 333 413 1106	Hooli		Trade Show	sales qualified	Germany	03/19/2024		351831	73	0
+CRM-5106	Leila Carter	leila.carter53@corp.example	+1 832 501 7421	Northwind Traders	Analyst	Trade Show	customer	USA	2025-04-18	2025-08-01			no
+CRM-5020	Sara Garcia	sara.garcia18@mail.test	(454) 781-2653	Northwind Traders		Website	churned	France	2024-11-07	2024-11-19	$1,098,670	159	false
+CRM-5364	Jon Khan	jon.khan37 at mail.test	+1 493 667 9490	Soylent Labs	CEO	Website	opportunity	France	2024-07-24		7389664	46	false
+CRM-5002	Ava Dubois	ava.dubois3@mail.test	(714) 759-1808	Initech	Operations Director	Cold Email	sales qualified	France	2024-03-09	2024-03-16	3978917	34	yes
+CRM-5659	Emma Brown	emma.brown71@corp.example	(924) 397-5876	Northwind Traders	Founder	Partner	customer	Germany	2026-02-11		7033960	29	N
+CRM-5678	Mason Carter	mason.carter75@mail.test	752-299-3197	Northwind Traders	CEO	Trade Show	customer	US	2025-03-28		819377	22	false
+CRM-5847	Sara Dubois	sara.dubois26@example.com	+1 960 544 7868	Umbrella Health	cto	Website	churned	united states	2024-01-03	2024-09-20	31577793	39	yes
+CRM-5003	Olivia Silva	olivia.silva95@inbox.test	+1 740 641 4684	Initech	Procurement Lead	Cold Email	opportunity		2025-08-16	2025-11-09		170	0
+CRM-5064	Mason Nguyen	mason.nguyen1@corp.example	803.535.3922	Stark Logistics	Operations Director	Website	churned	US	03/07/2025	2025-10-08	$808,356		yes
+CRM-5617	Sara Carter	sara.carter98@mail.test	652-241-1292	Stark Logistics	Marketing Manager	LinkedIn	churned	United States	23-May-2026	2026-08-18	774698	9	1
+CRM-5555	Sara Khan		710.663.4821	Northwind Traders	Marketing Manager	Partner	sales qualified	USA	2025-03-11	2025-10-08	4982378	35	0
+CRM-5147	Sara Muller	sara.muller27@example.com	unknown	Northwind Traders	Analyst	Trade Show	churned	United States	10-May-2025			74	no
+CRM-5229	Mia Dubois	mia.dubois35@mail.test	unknown	Globex	Founder	Referral	sales qualified		10-Jul-2024			509	1
+CRM-5000	Mia Kim	mia.kim3@corp.example	+1 646 986 8996	Vandelay Imports	Analyst	Partner	churned	US	2024-10-13		$8,421,748	102	no
+CRM-5616	Sophia Garcia	sophia.garcia41@mail.test	(554) 520-4798	Umbrella Health	Analyst	Referral	opportunity	united states	2025-03-14		1895181	181	no
+CRM-5431	Ethan Kim	ethan.kim78@example.com	+1 919 506 9138	Stark Logistics	Founder	Partner	marketing qualified	USA	20-Jun-2024		1234005		false
+CRM-5740	Ethan Silva	ethan.silva1@example.com	788.771.3192	Umbrella Health	Marketing Manager	Partner	opportunity	united states	2024-10-12	2025-07-19	$1,840,480	33	false
+CRM-5772	  omar silva 		377.794.2357	Globex	cto	Webinar	sales qualified	US	11/07/2025	2026-08-05	8681111	142	1
+CRM-5247	Emma Kim	emma.kim48@mail.test	345.869.7197	Acme Corp	cto	LinkedIn	sales qualified	USA	2024-07-09		$3,005,130	37	0
+CRM-5624	Noah Kim	noah.kim61@inbox.test	295-202-6645	Vandelay Imports	Analyst	Website	marketing qualified	USA	03/19/2024		3050895	15	N
+CRM-5007	Emma Muller	emma.muller33@mail.test	417-716-7992	Wayne Foods	Operations Director	Website	churned	France	2026-09-22	2027-07-01	$3,363,357	3	N
+CRM-5323	Sara Muller	sara.muller50@mail.test	(749) 915-1717	Umbrella Health	VP Sales	Trade Show	customer	US	2026-03-23	2026-09-20	$2,396,545	7	TRUE
+CRM-5050	Lucas Patel	lucas.patel99@example.com	(269) 839-8858	Stark Logistics	CEO	Webinar	customer		02/24/2024		428053	25	no
+CRM-5665	Olivia Patel	olivia.patel9@inbox.test	884.454.2599	Vandelay Imports	Procurement Lead	Webinar	sales qualified	UK	2025-01-18	2025-07-31	874774		N
+CRM-5133	Mia Silva	mia.silva14@inbox.test	566.521.3686		Operations Director	Trade Show	sales qualified	United Kingdom	2026-06-16		3140268	28	no
+CRM-5027	Ava Garcia	ava.garcia76@mail.test	unknown	Hooli	cto	Webinar	sales qualified	US	09/09/2024		5726843	22	false
+CRM-5416	Sophia Brown	sophia.brown22@mail.test	+1 221 974 6011	Northwind Traders	VP Sales	Webinar	opportunity		24-Jan-2025	2025-11-17		56	Y
+CRM-5586	Sophia Kim	sophia.kim63@inbox.test	653-824-4651	Northwind Traders	Operations Director	LinkedIn	sales qualified	United Kingdom	02/08/2025	2025-08-08	1537095	230	yes
+CRM-5354	Ava Haddad	ava.haddad97@inbox.test	+1 708 975 6910	Initech	Analyst	Cold Email	sales qualified	France	08/05/2026	2027-02-20	1616211	108	false
+CRM-5831	Ethan Carter	ethan.carter43@corp.example	236.720.4982	Stark Logistics	CEO	Partner	marketing qualified	France	04-Feb-2025	2025-03-11	$1,100,361	99	
+CRM-5471	Mia Rossi	mia.rossi30@mail.test	(978) 266-8480	Globex	Founder	LinkedIn	marketing qualified	United States	2025-06-10	2025-11-27	867477	133	0
+CRM-5300	Ava Nguyen	ava.nguyen67 at mail.test	unknown	Soylent Labs	Analyst	Webinar	marketing qualified	United Kingdom	2025-06-29	2025-07-18			1
+CRM-5652	Amir Haddad	amir.haddad37@inbox.test	(515) 954-6649	Acme Corp		LinkedIn	sales qualified	Germany	01/24/2026		1815709	1216	1
+CRM-5547	Sophia Kim	sophia.kim91@corp.example	+1 840 536 8093	Stark Logistics		Cold Email	sales qualified	united states	2026-01-15	2026-02-04	$13,645,909	116	no
+CRM-5465	Olivia Nguyen	olivia.nguyen35@example.com	611.877.8325		Marketing Manager	Referral	marketing qualified	USA	10-Mar-2024	2024-06-14	$798,539	49	
+CRM-5042	Ethan Dubois	ethan.dubois82@corp.example	272.279.3202	Vandelay Imports		Trade Show	lead	United Kingdom	09/17/2024	2024-11-14		20	N
+CRM-5821	Sara Khan	sara.khan41@corp.example	410.418.2745	Stark Logistics	CEO	Website	churned	UK	02/23/2026		$2,476,595	558	yes
+CRM-5606	Ethan Nguyen	ethan.nguyen86@mail.test	575-570-9832	Northwind Traders	VP Sales	LinkedIn	customer	United Kingdom	2024-05-02	2024-05-29		16	Y
+CRM-5755	Leila Nguyen	leila.nguyen98@mail.test	671-633-6154	Globex	Operations Director	Trade Show	lead	United Kingdom	2024-03-29	2024-07-23	410952		0
+CRM-5128	Olivia Carter	olivia.carter43@example.com	842.626.6883	Vandelay Imports	CEO	Partner	lead	United Kingdom	02-Jul-2024		$1,762,297	46	TRUE
+CRM-5649	Omar Muller	omar.muller88@inbox.test	662.928.3210	Stark Logistics		LinkedIn	churned	Canada	2026-02-28	2026-09-13	11294993	132	0
+CRM-5567	  jon khan 	jon.khan76@example.com	(499) 833-1518	Vandelay Imports	Procurement Lead	Referral	sales qualified	united states	05/23/2026		3324865	12	0
+CRM-5870	  ethan haddad 		700-905-3863	Stark Logistics	Operations Director	Website	opportunity		2025-03-08	2025-11-22	7297861	197	Y
+CRM-5729	Mason Nguyen	mason.nguyen88@example.com	unknown	Wayne Foods	Founder	Referral	lead	United Kingdom	08-Feb-2026	2026-05-07		240	N
+CRM-5458	Leila Rossi	leila.rossi27@inbox.test	500.981.6942	Globex	Procurement Lead	LinkedIn	lead	France	2025-03-21	2025-11-21	2741987	287	1
+CRM-5132	Amir Rossi	amir.rossi39@inbox.test	+1 769 215 6689	Acme Corp	CEO	Referral	customer	United States	2025-06-26		695367	16	
+CRM-9571	Lucas Garcia	lucas.garcia96 at corp.example	405-548-1532	Hooli	Procurement Lead	Website	sales qualified	united states	07/06/2026	2027-03-08			no
+CRM-5494	Sophia Carter	sophia.carter1@inbox.test	492.366.1870	Vandelay Imports	Procurement Lead	Website	sales qualified	UK	2025-02-23			11	Y
+CRM-5341	Emma Khan	emma.khan58@example.com	782.304.8383	Soylent Labs		Referral	customer	Germany	2025-06-12	2025-08-24	1146301	20	
+CRM-5684	Mia Brown	mia.brown55@corp.example	(690) 844-2036	Globex	Marketing Manager	Partner	churned	United States	06/25/2025	2025-10-18	6584656	4	0
+CRM-5387	Liam Brown	liam.brown90 at example.com	+1 301 371 1679	Hooli	Analyst	Website	sales qualified	Germany	29-Oct-2025	2025-11-18	3315194		TRUE
+CRM-5062	Nina Nguyen	nina.nguyen40@example.com	218-281-7671	Umbrella Health	VP Sales	Website	sales qualified	Germany	11/21/2024		2337860	8	Y
+CRM-5716	Nina Nguyen		+1 658 417 6533	Stark Logistics	Analyst	Webinar	marketing qualified	Canada	18-Feb-2024	2024-02-19	3338381	116	no
+CRM-5683	Noah Smith	noah.smith80@inbox.test	+1 961 887 6544	Stark Logistics	Operations Director	Cold Email	churned	US	2026-01-31	2026-09-03	4439047	15	Y
+CRM-5485	Lucas Garcia	lucas.garcia30@inbox.test	(919) 468-3964	Wayne Foods	Founder	Webinar	sales qualified	Canada	2025-10-02	2026-07-29		44	yes
+CRM-5046	Liam Patel		298.891.6692	Stark Logistics	Marketing Manager	Trade Show	churned	Germany	2024-10-01	2025-01-03	234318	45	0
+CRM-5056	Emma Muller	emma.muller5@mail.test	700.831.4514		Operations Director	Trade Show	churned	United Kingdom	2024-07-27	2024-10-04	648554	43	yes
+CRM-5541	Liam Carter	liam.carter37@mail.test	449-953-9318	Hooli	Operations Director	Partner	sales qualified	united states	15-Jun-2026	2027-03-09	761347	203	1
+CRM-5059	Ava Haddad	ava.haddad12@inbox.test	unknown	Soylent Labs	Founder	LinkedIn	opportunity	Canada	2024-09-24	2025-03-06	$1,601,891	29	
+CRM-5412	Lucas Khan	LUCAS.KHAN76@CORP.EXAMPLE	203-907-8589	Northwind Traders	Analyst	Cold Email	customer	US	2024-11-30	2025-07-06	2184256	273	yes
+CRM-5773	Mia Dubois	mia.dubois18@example.com	+1 629 786 2206	Globex	Founder	Webinar	marketing qualified	UK	2024-11-15		$261,377	976	N
+CRM-5816	Olivia Patel		(621) 270-4638	Initech	Marketing Manager	Cold Email	customer	United States	2025-06-23	2026-02-22	436444	171	false
+CRM-5523	Ava Brown		207-602-9727		Founder	Website	lead		2026-06-17	2026-11-16		19	no
+CRM-9724	Nina Kim	nina.kim74 at mail.test	270-784-6237	Soylent Labs	cto	Trade Show	churned	France	2025-03-15		1306451	19	0
+CRM-5896	Ava Dubois	ava.dubois16@inbox.test	368-629-5087	Wayne Foods	Marketing Manager	Cold Email	lead	Germany	2025-04-20	2025-06-11	939933	22	Y
+CRM-5819	Leila Carter	leila.carter95 at inbox.test	(241) 850-9386	Wayne Foods	cto	Referral	churned	United Kingdom	2025-07-18	2025-09-08	28695652	283	
+CRM-5600	Noah Carter	noah.carter46@corp.example	314-360-4907	Vandelay Imports	CEO	Trade Show	marketing qualified	UK	2025-03-21		$3,960,278	486	1
+CRM-5398	Mia Khan	mia.khan7@corp.example	+1 695 416 9122	Stark Logistics	VP Sales	Website	sales qualified	Canada	04/10/2024	2024-09-13	4836898	41	yes
+CRM-5626	Sara Brown	sara.brown32@mail.test	(972) 754-5847			LinkedIn	opportunity		2025-03-18			33	0
+CRM-5867	Ethan Haddad	ethan.haddad28 at corp.example	450.417.5514	Northwind Traders	Procurement Lead	Webinar	lead	US	01/20/2026	2026-06-19	1563421	30	false
+CRM-5037	Olivia Brown		(538) 873-5321	Initech	CEO	Partner	customer	UK	2026-05-24		$4,038,391	44	TRUE
+CRM-5384	Ava Silva	ava.silva88@mail.test	unknown	Stark Logistics	Marketing Manager	Cold Email	lead	United States	2026-01-15		1568780	15	1
+CRM-5243	Leila Rossi	leila.rossi92@mail.test	669-749-4517	Soylent Labs		Referral	marketing qualified	UK	30-Sep-2025	2026-07-15	$915,516	61	false
+CRM-5330	Sara Kim	sara.kim87@example.com	(279) 543-7128	Acme Corp	Founder	Trade Show	opportunity	UK	05-Aug-2024	2024-10-17	30104	227	N
+CRM-5080	Lucas Muller	lucas.muller61@example.com	987.306.3486	Soylent Labs	Analyst	Website	opportunity	USA	2024-01-06	2024-09-11	3202239	114	0
+CRM-5313	Ava Haddad	ava.haddad90@inbox.test	(270) 775-8533	Wayne Foods	Operations Director	Cold Email	sales qualified	UK	15-Jun-2026	2026-09-09		166	TRUE
+CRM-5631	  ava patel 	ava.patel87@example.com	338-928-7657	Wayne Foods	CEO	Cold Email	marketing qualified	US	01/16/2025	2025-05-04	846605	22	TRUE
+CRM-5714	Noah Haddad	noah.haddad99@mail.test	426-648-7808	Northwind Traders	Procurement Lead	Website	lead		2025-06-13			87	false
+CRM-5233	Ava Rossi	ava.rossi7@corp.example	(519) 892-8737	Globex	Marketing Manager	Webinar	sales qualified	US	02/13/2024	2024-03-05	277997	7	N
+CRM-5004	Liam Kim	liam.kim69@example.com	240-851-7326	Hooli	VP Sales	Webinar	marketing qualified	US	27-Dec-2025	2026-05-12	6528917	7	0
+CRM-5543	Mia Nguyen	mia.nguyen35@inbox.test	(742) 536-4525	Soylent Labs	Founder	Partner	lead	United States	2024-08-29		5582542	9	yes
+CRM-5464	Ava Rossi		(810) 535-9763	Umbrella Health	Founder	Partner	customer	UK	15-Apr-2026		$2,104,119	8	N
+CRM-5810	Lucas Brown	lucas.brown67@mail.test	(285) 598-4345	Soylent Labs	Procurement Lead	Trade Show	customer	USA	03-Feb-2024		$2,051,938	7	TRUE
+CRM-5748	Sara Muller	sara.muller68@example.com	+1 445 746 5693	Initech	Procurement Lead	Cold Email	marketing qualified	united states	2025-06-01	2025-09-07	10906681	14	yes
+CRM-5493	Ava Muller	ava.muller4@mail.test	+1 755 816 2017	Globex	CEO	LinkedIn	customer	United Kingdom	2024-11-03	2025-01-19	$3,129,460	48	Y
+CRM-5657	Mason Silva	mason.silva10@mail.test	628-703-9569		CEO	Website	customer	UK	01-Jun-2026	2027-01-01	14865104	8	yes
+CRM-5771	Lucas Smith	lucas.smith90@example.com	257-895-3794	Hooli	Analyst	Trade Show	churned	UK	2024-03-15	2024-07-10	$6,865,477		Y
+CRM-5379	Lucas Carter	lucas.carter11@inbox.test	645-424-1118	Umbrella Health		Website	marketing qualified	UK	19-Feb-2024	2024-11-18	$894,390	12	TRUE
+CRM-5136	Olivia Khan	olivia.khan87@example.com	unknown		Analyst	Trade Show	marketing qualified	UK	2026-01-12	2026-06-08	$284,129	211	0
+CRM-5699	Mia Carter	mia.carter59@corp.example	(973) 349-6086	Soylent Labs	Operations Director	LinkedIn	churned	Canada	13-Sep-2024		$1,641,571	19	no
+CRM-5472	Leila Smith	leila.smith48@corp.example	+1 374 990 3740	Northwind Traders	Founder	Referral	customer	United States	2025-04-17	2025-09-26	6401348	107	no
+CRM-5644	Jon Smith	jon.smith98@mail.test	971.363.1823	Globex	Founder	Webinar	sales qualified	Germany	2024-07-12	2025-03-26	$5,447,203	49	
+CRM-5400	Leila Garcia		429-579-2166	Umbrella Health	Founder	Website	lead	Germany	2025-01-13	2025-04-07		9	TRUE
+CRM-5623	Sara Dubois	sara.dubois6@inbox.test	+1 684 916 9788	Soylent Labs	Founder	Referral	opportunity	United Kingdom	2026-08-30	2027-05-28	1233660	18	0
+CRM-5443	Lucas Brown	lucas.brown47@inbox.test	(522) 231-8009	Initech		Webinar	marketing qualified	Canada	06/12/2025	2025-10-19	$38,270,967	21	0
+CRM-5168	Sara Rossi	SARA.ROSSI75@EXAMPLE.COM	533.878.5199	Vandelay Imports	CEO	Partner	sales qualified	united states	07/22/2026	2026-09-20	$1,082,997	4	Y
+CRM-5868	Olivia Smith	olivia.smith83@example.com	255.775.6016	Initech	cto	Partner	sales qualified	France	11-Jun-2024	2024-07-26	20007734	129	TRUE
+CRM-5292	Amir Smith	amir.smith83@mail.test	(627) 999-1013		Analyst	Trade Show	sales qualified		2025-03-04	2025-12-14	2657457	29	Y
+CRM-5419	Sophia Nguyen		unknown	Vandelay Imports	Analyst	Webinar	sales qualified	United States	09/01/2026	2027-04-26	1780899	8	no
+CRM-5377	Ava Silva	ava.silva6@corp.example	(429) 620-4630	Globex	Operations Director	Trade Show	opportunity		03/27/2025		1007487		yes
+CRM-5807	Ethan Silva	ethan.silva59@example.com	908.315.3079	Northwind Traders	VP Sales	LinkedIn	lead	USA	01/06/2025		698800	20	TRUE
+CRM-5685	Noah Haddad	noah.haddad45@inbox.test	722-853-2052	Globex	CEO	LinkedIn	lead	US	2024-01-09	2024-07-29	$1,850,760	91	Y
+CRM-5815	Amir Patel	amir.patel41@inbox.test	867-759-8282	Stark Logistics		Referral	customer		02/21/2024	2024-09-16			no
+CRM-5258	Sophia Haddad	sophia.haddad83@example.com	509-500-3707	Umbrella Health	VP Sales	Website	customer	US	2024-02-01		$2,267,441	40	TRUE
+CRM-5065	Liam Khan	liam.khan13@inbox.test	621.503.4581	Stark Logistics		LinkedIn	sales qualified	Germany	2026-04-27	2026-07-15	$23,365,779	148	yes
+CRM-5656	Lucas Garcia	lucas.garcia86@example.com	(857) 763-3945		Operations Director	Cold Email	opportunity	US	11-Sep-2026		$1,883,297		yes
+CRM-5739	Olivia Carter	olivia.carter21@example.com	456-391-9493	Globex	VP Sales	Website	churned	France	2025-10-10	2026-03-24	1416233	30	0
+CRM-5603	Omar Khan	omar.khan62@corp.example	469.361.1626		Procurement Lead	Website	customer	UK	2026-06-05	2026-06-30	21448534	60	
+CRM-5832	Amir Khan	amir.khan29@corp.example	498-870-5668	Soylent Labs	VP Sales	Website	lead		2025-03-03		103925	104	Y
+CRM-5291	Sara Nguyen	sara.nguyen21@mail.test	932-912-6917	Umbrella Health	CEO	Partner	opportunity	France	2024-03-16	2024-08-11	$1,350,071	72	N
+CRM-9729	Mason Nguyen	mason.nguyen88@example.com	unknown	Wayne Foods	Founder	Referral	lead	United Kingdom	08-Feb-2026	2026-05-07		240	N
+CRM-5725	Emma Carter	emma.carter44@example.com	524-293-2371	Umbrella Health	Founder	Trade Show	opportunity	USA	02/22/2026	2026-06-22	3836281	15	N
+CRM-5187	Amir Muller	AMIR.MULLER87@INBOX.TEST	(816) 633-7937			Webinar	lead	Germany	27-Sep-2024	2024-10-07		290	false
+CRM-5894	Ethan Carter	ethan.carter76@inbox.test	+1 330 274 5877	Umbrella Health	Marketing Manager	LinkedIn	churned	United States	2025-11-22	2025-11-30		104	N
+CRM-5249	Mason Garcia	mason.garcia74@example.com	406.663.2506	Umbrella Health	Procurement Lead	Webinar	customer	Canada	09-Dec-2024	2025-02-06	$456,109	364	0
+CRM-5465	Olivia Nguyen	olivia.nguyen35@example.com	611.877.8325		Marketing Manager	Referral	marketing qualified	USA	10-Mar-2024	2024-06-14	$798,539	49	
+CRM-5681	Noah Haddad	noah.haddad8@inbox.test	+1 712 957 3141	Globex	Founder	Webinar	opportunity		21-Nov-2024	2025-04-09	$862,922	23	TRUE
+CRM-5017	Omar Smith	omar.smith57@example.com	391-560-3003	Initech	Operations Director	Webinar	customer	Canada	11-May-2026	2026-11-05	$1,366,845	208	0
+CRM-9501	Emma Dubois	EMMA.DUBOIS12@EXAMPLE.COM	922.293.7107	Wayne Foods	Operations Director	Website	sales qualified	US	2025-09-25	2026-02-17	1607148	41	1
+CRM-5322	Lucas Silva	lucas.silva18@example.com	648.250.2775	Initech	cto	Referral	sales qualified	Canada	2024-07-27		336587		yes
+CRM-5470	Sophia Patel	sophia.patel6@example.com	unknown	Globex	Analyst	Partner	marketing qualified	UK	05/12/2025	2025-12-29	7618756	13	1
+CRM-5146	Omar Smith	omar.smith94@mail.test	841.739.5532	Initech	Analyst	Trade Show	marketing qualified		2025-10-30	2026-02-05		33	1
+CRM-5711	Mason Kim	mason.kim3@example.com	(730) 263-3967	Globex	cto	LinkedIn	lead	United States	2025-11-18	2026-07-05	701017	24	1
+CRM-5602	Sara Carter	sara.carter57@mail.test	283.355.4884	Initech	Operations Director	Partner	sales qualified	Germany	26-Apr-2025		6024923	20	no
+CRM-5486	Jon Haddad	jon.haddad6@mail.test	984-262-4587	Initech	cto	Webinar	customer	USA	03/06/2024		$6,599,995	5	0
+CRM-5078	Ethan Haddad	ethan.haddad11@mail.test	541.587.6649	Hooli	VP Sales	Cold Email	sales qualified	UK	12/30/2024	2025-08-12	1173614	53	yes
+CRM-5309	Liam Smith	liam.smith30@inbox.test	503.640.2456	Hooli		Webinar	customer	France	09-May-2026		4222729	12	0
+CRM-5079	Omar Patel	omar.patel94@corp.example	+1 937 601 1837	Northwind Traders	Founder	Website	customer	UK	06/05/2026	2026-09-06	654772	459	N
+CRM-5501	Emma Dubois	EMMA.DUBOIS12@EXAMPLE.COM	922.293.7107	Wayne Foods	Operations Director	Website	sales qualified	US	2025-09-25	2026-02-17	1607148	41	1
+CRM-5360	Nina Garcia	nina.garcia38@mail.test	966.758.6131	Initech	Marketing Manager	Webinar	marketing qualified	France	05/14/2025	2025-06-20	2542567	3	N
+CRM-5227	Mia Rossi	mia.rossi65@corp.example	unknown	Initech	Analyst	Trade Show	sales qualified	France	2025-01-04	2025-01-31	3957483	13	1
+CRM-5102	Emma Khan	emma.khan62@corp.example	535-439-2989	Hooli	Operations Director	Cold Email	marketing qualified	US	2025-05-24	2025-06-13		140	Y
+CRM-5703	Lucas Carter	lucas.carter55@mail.test	+1 322 213 7003	Vandelay Imports	CEO	Cold Email	opportunity	Canada	2024-06-29	2025-03-22	4692381		yes
+CRM-5447	Jon Khan	jon.khan22@mail.test	(225) 648-3175	Northwind Traders	Marketing Manager	Referral	marketing qualified	Germany	08/10/2026	2027-02-15	830354		1
+CRM-5848	Emma Garcia	emma.garcia74@corp.example	(657) 831-8767	Vandelay Imports		LinkedIn	opportunity	Germany	2024-08-12	2025-04-05	541971	86	TRUE
+CRM-5749	Mia Brown	mia.brown1@example.com	(224) 453-6422	Globex	Analyst	Cold Email	customer		10-Apr-2026	2027-01-27	523512		yes
+CRM-5105	Mia Brown	mia.brown70@inbox.test	(311) 609-9967	Globex	VP Sales	LinkedIn	customer	united states	2024-06-28	2025-03-31	374769	155	0
+CRM-5531	Ava Smith	ava.smith15@inbox.test	484.953.9930	Soylent Labs	cto	LinkedIn	churned	Germany	10/14/2024	2025-01-11	9830695	415	TRUE
+CRM-5333	Liam Haddad	LIAM.HADDAD79@EXAMPLE.COM	(411) 228-2709	Stark Logistics		Website	customer	united states	2026-03-17	2026-04-03	2081836	22	false
+CRM-5746	Mia Patel		(886) 495-4091	Initech	Founder	Webinar	opportunity	UK	2024-04-15		845460	82	0
+CRM-5761	Mia Brown	mia.brown38@corp.example	910.869.6980	Soylent Labs	Founder	Webinar	churned	USA	2025-04-27		1461271		
+CRM-5864	Ethan Muller	ethan.muller71@mail.test	223.594.3621		Analyst	Webinar	customer	France	2024-02-17		$2,417,254	686	0
+CRM-5475	Nina Rossi	nina.rossi74@inbox.test	+1 885 377 5358	Umbrella Health	Marketing Manager	Webinar	opportunity		05/01/2025			112	N
+CRM-5034	Leila Smith	leila.smith9@mail.test	+1 795 272 8938	Initech	cto	Partner	sales qualified	UK	2025-11-01	2026-06-10		33	
+CRM-5660	Nina Nguyen	nina.nguyen69@mail.test	+1 737 659 9963	Northwind Traders	CEO	Website	sales qualified	United States	2024-06-15		1651010	41	N
+CRM-5481	Amir Dubois	amir.dubois1@inbox.test	513-961-8315	Northwind Traders	CEO	Partner	marketing qualified	Canada	2025-12-06	2025-12-17	2431113	29	TRUE
+CRM-5155	Ethan Dubois	ethan.dubois50@corp.example	+1 884 787 2731	Stark Logistics		Referral	opportunity	Canada	04/01/2024	2024-07-25		112	no
+CRM-5786	Leila Khan	leila.khan17@mail.test	+1 442 858 8507	Northwind Traders	cto	LinkedIn	marketing qualified		29-Jan-2025	2025-05-09	103009	87	false
+CRM-5569	Amir Dubois	amir.dubois47@corp.example	(358) 494-8189	Hooli	VP Sales	Cold Email	opportunity	UK	2025-03-20	2025-09-02	1123680	684	N
+CRM-5753	Olivia Carter	olivia.carter16@example.com	399.279.8457		CEO	Cold Email	churned		2024-12-18			56	Y
+CRM-5176	Emma Brown	emma.brown6@example.com	814-358-8891	Vandelay Imports	VP Sales	LinkedIn	churned	France	01-Feb-2024		13753759	43	TRUE
+CRM-5340	Omar Muller	omar.muller80@inbox.test	unknown	Initech		Website	lead	UK	07/13/2024		4029323	15	1
+CRM-5554	Omar Dubois	omar.dubois25@mail.test	+1 976 437 6772	Acme Corp	CEO	Referral	opportunity	united states	2026-09-27	2026-12-26		53	1
+CRM-5824	Noah Brown	noah.brown64@inbox.test	(596) 887-9615	Soylent Labs	Analyst	LinkedIn	sales qualified	UK	07/13/2024		5654279	44	no
+CRM-5883	Olivia Dubois	olivia.dubois59@inbox.test	(470) 645-6135	Umbrella Health	Founder	Webinar	churned		07/02/2025	2026-04-28		240	
+CRM-5577	Mason Nguyen	mason.nguyen6@inbox.test	379.382.5161	Acme Corp	Operations Director	Partner	lead	united states	2025-07-06	2025-12-11	$9,782,178	180	Y
+CRM-5701	Liam Brown	liam.brown53@corp.example	817-318-7923	Vandelay Imports	cto	Referral	churned	Canada	2026-07-30		$1,999,026	16	false
+CRM-5199	Noah Patel	noah.patel77@example.com	+1 475 833 9158	Wayne Foods	Procurement Lead	Trade Show	marketing qualified	Canada	2024-03-19		$480,149	16	yes
+CRM-5152	Ethan Nguyen	ethan.nguyen1@mail.test	(833) 462-2196	Soylent Labs	Analyst	Partner	lead	United Kingdom	2025-07-26	2026-03-06	1129350		
+CRM-5799	Emma Khan	emma.khan85@corp.example	+1 203 889 9661	Initech	Marketing Manager	LinkedIn	lead	United States	2025-04-06		6015162	233	false
+CRM-5218	Emma Rossi	emma.rossi22@inbox.test	(602) 345-9297	Vandelay Imports	Operations Director	Trade Show	churned	USA	28-Aug-2026	2027-02-23		29	0
+CRM-5386	Amir Dubois	amir.dubois30@example.com	824.605.3279	Stark Logistics	CEO	Cold Email	marketing qualified	USA	24-Sep-2024		$3,902,208	25	1
+CRM-5067	Liam Garcia	liam.garcia33 at inbox.test	(480) 822-5761	Hooli	VP Sales	Website	sales qualified	USA	16-Aug-2025	2025-12-13	7177478		Y
+CRM-5737	Olivia Patel	olivia.patel38@corp.example	399-713-9891	Soylent Labs	Procurement Lead	Cold Email	opportunity		2025-04-21				false
+CRM-9428	Lucas Smith	lucas.smith51@example.com	unknown	Hooli		Cold Email	customer	Canada	2025-06-30	2025-08-04		135	yes
+CRM-5084	Olivia Patel	olivia.patel84@corp.example	778.625.9713	Hooli	cto	LinkedIn	customer	US	2024-10-07		$988,818	129	1
+CRM-5186	  sophia garcia 	sophia.garcia1@mail.test	290-837-6681	Umbrella Health	Analyst	Referral	sales qualified	US	2025-10-23	2026-08-18		52	TRUE
+CRM-5438	Mia Dubois	mia.dubois34@example.com	315-760-5615	Vandelay Imports	Procurement Lead	Website	customer	United States	2026-09-22	2026-10-26	6444791	6	N
+CRM-5344	Nina Haddad	nina.haddad44@inbox.test	+1 510 803 1477	Umbrella Health	Marketing Manager	Partner	opportunity	United States	2024-08-16	2024-10-10	1035285	69	TRUE
+CRM-5767	Sara Silva	sara.silva86@mail.test	483.241.3173	Umbrella Health	Founder	Cold Email	lead	Germany	08/04/2024	2025-05-13	2993871	395	N
+CRM-5206	Noah Silva	noah.silva24@example.com	+1 626 842 9805	Globex	Marketing Manager	Referral	churned	United States	12-Jan-2025	2025-04-19	1618341	200	no
+CRM-5638	Mason Khan	mason.khan66@inbox.test	527-788-6522		cto	Referral	churned	France	2024-01-22	2024-07-29	6695228	46	N
+CRM-5075	  jon khan 	jon.khan40@corp.example	942.621.4235	Soylent Labs	Procurement Lead	Trade Show	customer	USA	09/04/2024	2025-01-31	2793618	284	1
+CRM-5576	Amir Garcia		470.701.3093	Hooli		Webinar	lead	Germany	24-Jul-2026				TRUE
+CRM-5407	Jon Brown	jon.brown92@example.com	+1 262 689 2515	Globex	Operations Director	Trade Show	sales qualified	UK	2026-07-01	2026-12-21	$8,980,310	70	TRUE
+CRM-5353	Mason Muller	mason.muller62@corp.example	+1 747 399 2112	Globex		Webinar	customer	France	22-Jul-2024	2024-08-30	1395363	4	false
+CRM-5457	Leila Garcia	leila.garcia99@inbox.test	(863) 879-1989	Initech	VP Sales	Referral	opportunity	US	2026-09-24			8	1
+CRM-5370	Jon Rossi	jon.rossi92@example.com	(778) 764-6448	Umbrella Health	cto	Cold Email	marketing qualified	US	2025-05-29		10297730	87	false
+CRM-5791	Lucas Haddad	lucas.haddad24@corp.example	(817) 806-2874	Umbrella Health	cto	Cold Email	churned	United Kingdom	03/12/2024	2024-04-05	734229	189	yes
+CRM-5469	Noah Haddad	noah.haddad18@inbox.test	+1 801 931 5002	Wayne Foods	cto	Cold Email	opportunity	USA	2024-04-13	2024-05-18	1155212	19	Y
+CRM-5858	Mia Smith	mia.smith26@mail.test	667.598.2493	Acme Corp	Marketing Manager	Cold Email	opportunity		12/06/2024	2024-12-29	105688	200	
+CRM-9714	Noah Haddad	noah.haddad99@mail.test	426-648-7808	Northwind Traders	Procurement Lead	Website	lead		2025-06-13			87	false
+CRM-5181	Emma Silva	emma.silva97@mail.test	451.946.4068	Vandelay Imports	Founder	Partner	customer	US	2024-02-15	2024-08-30	1494883	33	false
+CRM-5813	Noah Dubois	noah.dubois69@example.com	205-699-1643	Soylent Labs	Founder	Webinar	churned	USA	2026-07-25	2027-01-10	$18,714,564	59	Y
+CRM-5006	Jon Garcia	jon.garcia22@corp.example	unknown	Umbrella Health	Marketing Manager	Trade Show	marketing qualified	United Kingdom	2024-11-17		7450869	379	0
+CRM-5750	Mason Smith	mason.smith99@inbox.test	+1 321 298 1058	Hooli	Analyst	Webinar	sales qualified	United Kingdom	2026-06-03	2027-03-07	4558635	1026	false
+CRM-5477	Sara Haddad	sara.haddad82@mail.test	392.771.5556	Stark Logistics	Analyst	Trade Show	lead	Canada	2026-09-25		1371813		yes
+CRM-5718	Noah Smith	noah.smith53@mail.test	(594) 454-7371	Northwind Traders	cto	Cold Email	customer		2026-04-29	2026-11-28		583	N
+CRM-5784	Nina Nguyen	nina.nguyen78 at inbox.test	+1 723 392 4349	Northwind Traders	Analyst	Webinar	customer	Canada	2025-10-17			12	yes
+CRM-5873	Olivia Brown		(880) 249-3704	Stark Logistics	Operations Director	LinkedIn	lead	Germany	2024-10-07		1651081		1
+CRM-5224	Omar Khan	omar.khan75@example.com	509.996.3442		Operations Director	Trade Show	customer	USA	02/12/2025		$1,736,934		yes
+CRM-5473	Emma Garcia	emma.garcia93@corp.example	488.498.1441	Soylent Labs	VP Sales	Partner	churned	USA	2025-09-21	2026-03-05	3008723	4	false
+CRM-5290	Jon Muller	jon.muller42@inbox.test	711.474.5633	Umbrella Health	Analyst	Partner	opportunity	UK	2025-09-06			38	yes
+CRM-5516	Omar Haddad	omar.haddad70@inbox.test	851.898.9410	Initech	Founder	Website	lead	United States	2025-01-28	2025-04-13	$1,135,260	617	
+CRM-5212	Mia Smith	mia.smith15@mail.test	(934) 955-7098	Wayne Foods	cto	LinkedIn	lead	USA	24-Jan-2024			81	yes
+CRM-5222	Liam Khan	liam.khan27@mail.test	(290) 314-4395	Hooli	Operations Director	Partner	opportunity	US	04/29/2026	2026-09-01	1205111	9	TRUE
+CRM-5052	Mason Smith	mason.smith9@example.com	407.729.9033	Northwind Traders	Operations Director	Website	sales qualified	UK	2026-01-08			13	false
+CRM-5276	Liam Muller		887.688.3173	Acme Corp	Operations Director	Website	churned		27-Apr-2024	2024-08-24	734587	9	Y
+CRM-5083	Nina Garcia	nina.garcia85@example.com	(264) 321-1553	Stark Logistics	VP Sales	Trade Show	lead	Canada	2025-04-16		165793	40	no
+CRM-5557	Leila Haddad	leila.haddad1 at example.com	729-543-5142	Vandelay Imports	Analyst	Cold Email	churned	United States	2025-12-24	2026-09-01	4391609		
+CRM-5024	Noah Muller	noah.muller37@example.com	611.566.8823		VP Sales	Partner	marketing qualified	Germany	06/30/2026		12502595	38	
+CRM-5453	Ethan Brown	ethan.brown52@inbox.test	(940) 245-6354	Initech	Marketing Manager	LinkedIn	churned	United States	2025-02-19			33	TRUE
+CRM-5798	  jon silva 	jon.silva21@mail.test	+1 651 270 6902	Stark Logistics	Procurement Lead	Webinar	marketing qualified	United Kingdom	2025-06-15	2026-04-03	15200967	83	false
+CRM-5682	Mason Brown	mason.brown31@corp.example	527-792-1418	Acme Corp	VP Sales	Webinar	marketing qualified	Germany	07-Jan-2025	2025-06-18	$5,476,129	137	1
+CRM-5022	Olivia Carter	olivia.carter23@mail.test	(273) 610-1580	Vandelay Imports	cto	LinkedIn	opportunity	United Kingdom	09/18/2025	2026-01-31	532446	61	Y
+CRM-5702	Mia Carter	mia.carter65@inbox.test	908.272.8459	Umbrella Health	Analyst	Partner	churned	France	08/19/2024			84	yes
+CRM-5794	Olivia Nguyen	olivia.nguyen17@inbox.test	+1 663 996 8576	Initech	cto	Webinar	lead		2025-09-17	2025-12-16	3972941	24	
+CRM-5677	Sophia Rossi	sophia.rossi4@example.com	628-400-1253	Hooli	Procurement Lead	Website	customer		2026-01-19	2026-10-18		108	no
+CRM-5122	Ava Rossi	ava.rossi88@corp.example	329.214.9406	Soylent Labs	Founder	Partner	opportunity	USA	03/22/2026	2026-12-21	$2,145,126	3	no
+CRM-5345	Leila Haddad	leila.haddad45@corp.example	(287) 648-7334	Vandelay Imports	Marketing Manager	Referral	opportunity	Canada	07/05/2024	2024-11-22	5371046	112	Y
+CRM-5048	Emma Smith	emma.smith18@mail.test	500.478.9779	Initech	CEO	Referral	sales qualified	Canada	2024-02-21	2024-11-12	$5,373,346		TRUE
+CRM-9827	  jon garcia 	jon.garcia41@inbox.test	+1 618 895 1844	Wayne Foods	Marketing Manager	Partner	customer	united states	2024-04-02		1122034	37	TRUE
+CRM-5625	Omar Smith	omar.smith60@inbox.test	446-812-8035	Hooli		Partner	marketing qualified	United Kingdom	01/12/2024	2024-05-19	615339	147	Y
+CRM-5179	Sara Nguyen	sara.nguyen45@inbox.test	(212) 358-9525	Acme Corp		Cold Email	churned		02/27/2025	2025-08-18	$1,328,071	12	Y
+CRM-5636	Lucas Rossi	lucas.rossi24@inbox.test	428-771-8616	Initech	Marketing Manager	Cold Email	marketing qualified	united states	02/16/2026	2026-06-04	1302733	21	false
+CRM-5697	Nina Kim	nina.kim85@mail.test	508.733.6185	Vandelay Imports	CEO	LinkedIn	opportunity	Germany	2025-02-18	2025-04-11	410517	154	1
+CRM-5545	  nina rossi 	nina.rossi48@inbox.test	463-451-3881		Marketing Manager	Webinar	opportunity	UK	11/05/2024	2025-08-02	$15,942,524	27	0
+CRM-5726	Nina Rossi	nina.rossi23@inbox.test	+1 452 470 9922		Operations Director	Cold Email	lead	Germany	15-May-2026	2026-11-20	$2,145,451	58	Y
+CRM-5192	Amir Silva	amir.silva37@inbox.test	430.719.7628		Procurement Lead	Partner	opportunity	France	04-Aug-2024	2025-05-30	4383363		
+CRM-5070	Mia Garcia	mia.garcia26@example.com	702.439.2044	Globex	Marketing Manager	Referral	sales qualified	United States	04/22/2024	2024-08-13	490117	4	0
+CRM-5107	Leila Brown	leila.brown55@example.com	784-670-8991	Soylent Labs	Marketing Manager	Website	opportunity	US	04/09/2025	2025-10-29	852439	22	N
+CRM-5544	Liam Brown	liam.brown4@example.com	(935) 801-6592	Northwind Traders		Referral	lead	United Kingdom	18-Aug-2025		$1,447,149	26	TRUE
+CRM-5141	Jon Garcia	jon.garcia52@inbox.test	883-634-1468	Globex	Founder	Trade Show	opportunity	US	07-Jun-2026	2026-07-17		113	0
+CRM-5030	Amir Silva	amir.silva11 at corp.example	941.213.4337	Acme Corp	Analyst	Trade Show	marketing qualified	France	01/01/2024		5107485	4	Y
+CRM-5559	Ava Brown	ava.brown14@corp.example	(576) 512-1439	Wayne Foods	Marketing Manager	Webinar	sales qualified	united states	2025-12-02	2026-06-23	3804235	3	yes
+CRM-5309	Liam Smith	liam.smith30@inbox.test	503.640.2456	Hooli		Webinar	customer	France	09-May-2026		4222729	12	0
+CRM-5841	Leila Rossi		(544) 608-7383	Vandelay Imports	CEO	Cold Email	sales qualified	US	11-May-2026	2026-07-18	5526528	118	TRUE
+CRM-5619	Lucas Dubois	lucas.dubois16@example.com	483.295.6607	Acme Corp	Marketing Manager	Referral	marketing qualified	France	2025-10-16	2026-05-31	$2,796,113	31	
+CRM-9875	Sophia Brown	sophia.brown23@corp.example	+1 848 623 2369	Hooli	Marketing Manager	Cold Email	customer	United Kingdom	12/12/2025		4493560	17	
+CRM-5562	Ava Carter	ava.carter56@corp.example	(594) 347-6304	Initech	Marketing Manager	Webinar	sales qualified	Germany	2025-01-29	2025-04-29	1356110	62	TRUE
+CRM-5462	Emma Garcia	emma.garcia5@corp.example	unknown	Initech	CEO	Trade Show	churned	Canada	2025-07-12	2025-09-17	3574687		Y
+CRM-5368	Emma Carter	emma.carter63 at corp.example	729-976-7000	Globex	Founder	Website	lead	USA	30-May-2025	2025-12-24	770551	28	1
+CRM-5855	Sara Nguyen	sara.nguyen9@example.com	931-638-9196	Initech	Founder	Cold Email	customer	USA	26-Apr-2026	2026-08-13	3927439	89	1
+CRM-5010	  liam smith 	liam.smith18@example.com	269-511-3913	Wayne Foods	VP Sales	Cold Email	lead		2024-03-01	2024-03-27	3551455	52	Y
+CRM-5361	Liam Nguyen	liam.nguyen76@corp.example	unknown	Vandelay Imports	Analyst	Webinar	sales qualified	united states	2025-09-21	2026-05-24	974829	9	1
+CRM-5805	Sophia Patel	sophia.patel75@example.com	702.643.1526	Hooli	cto	Webinar	churned	France	01/19/2024	2024-06-23	$3,818,207	26	
+CRM-5263	Nina Carter	nina.carter68@corp.example	639-207-4757	Initech	Marketing Manager	Referral	sales qualified	Canada	2026-01-16	2026-09-12	7065634	46	
+CRM-5521	Jon Silva	jon.silva32@mail.test	916.754.4121	Wayne Foods	VP Sales	Website	opportunity	USA	01/10/2026			188	false
+CRM-5031	Olivia Garcia	olivia.garcia90@inbox.test	234-676-1255	Acme Corp	CEO	Referral	lead	United States	2025-07-08	2026-04-06		90	N
+CRM-5346	Omar Dubois	omar.dubois70@mail.test	+1 794 380 3239	Stark Logistics	VP Sales	Referral	opportunity	United States	2024-08-03		726469	25	
+CRM-5121	Sophia Patel	sophia.patel21@mail.test	515-413-3419		VP Sales	Website	marketing qualified	US	12/16/2024	2025-01-16	1226911		N
+CRM-5694	Noah Kim	NOAH.KIM54@CORP.EXAMPLE	+1 947 514 4431	Stark Logistics	cto	Referral	marketing qualified	USA	2024-12-01			37	Y
+CRM-5667	Olivia Nguyen	olivia.nguyen98@mail.test	272.341.6060	Vandelay Imports	Operations Director	Trade Show	lead	United Kingdom	06-Aug-2024			317	yes
+CRM-5584	Olivia Khan	olivia.khan40@mail.test	+1 733 261 1680		Analyst	Trade Show	customer		2026-02-21	2026-07-01	2850327	93	
+CRM-5857	Jon Haddad	jon.haddad36@inbox.test	+1 915 648 7301	Soylent Labs	Procurement Lead	Website	churned	United Kingdom	08/06/2024	2025-03-30	5245735	18	false
+CRM-5830	Olivia Kim	olivia.kim93@corp.example	534-666-8592	Wayne Foods		Website	sales qualified	United States	04-Feb-2026	2026-11-10	$422,380	74	false
+CRM-5738	Liam Carter	liam.carter39@corp.example	+1 227 771 4394	Initech	Analyst	Cold Email	lead	United States	09/16/2026	2027-04-10	4462815	221	yes
+CRM-5518	Mia Khan	mia.khan38@corp.example	917-697-7287	Soylent Labs	Procurement Lead	Cold Email	opportunity	United States	16-Jan-2025	2025-07-23	$529,865	35	N
+CRM-5116	Leila Carter	leila.carter78@corp.example	(307) 401-4246		Operations Director	Cold Email	customer		2026-04-21		365651	231	0
+CRM-5311	Mia Silva	mia.silva88@corp.example	(462) 309-8850	Globex	VP Sales	Partner	customer	US	2025-08-29	2026-05-29	2594052		
+CRM-5888	Sophia Nguyen		495.464.5790	Hooli	Procurement Lead	Partner	customer	Canada	2024-06-09	2024-10-12	11153843	11	false
+CRM-5505	Sophia Rossi	sophia.rossi90@mail.test	489-841-7378	Globex	Founder	LinkedIn	opportunity	Germany	2024-03-14	2024-05-19	$2,279,495	462	false
+CRM-5542	Mia Silva	mia.silva2@corp.example	794.613.3562	Hooli	Analyst	Partner	sales qualified	UK	03-Oct-2025	2025-12-18	$16,253,575	52	yes
+CRM-5351	Omar Silva	omar.silva35@corp.example	437-724-6371	Acme Corp	Procurement Lead	Referral	marketing qualified	United Kingdom	2025-02-22				N
+CRM-5348	Mason Smith	mason.smith7@example.com	+1 647 287 8850	Stark Logistics		Webinar	marketing qualified	Germany	2026-07-15	2027-01-02	1773925	6	1
+CRM-5838	Sophia Khan	sophia.khan96@mail.test	622.395.9174	Soylent Labs	CEO	Webinar	lead		2024-10-30			28	false
+CRM-5417	Nina Brown	nina.brown51@example.com	911-957-4234		CEO	Referral	churned	France	01-May-2024	2024-05-19	$9,776,391	4	1
+CRM-5255	Sophia Rossi	sophia.rossi53@corp.example	+1 889 243 1828	Acme Corp	Procurement Lead	Webinar	sales qualified	united states	2025-08-04	2026-02-22	3180680	17	
+CRM-5676	Olivia Brown	olivia.brown2@inbox.test	(860) 852-8321	Soylent Labs	cto	Cold Email	churned	Germany	23-Jul-2025		5251993	225	no
+CRM-5374	Omar Carter	omar.carter31@corp.example	(761) 543-2159	Wayne Foods	VP Sales	Cold Email	opportunity	France	13-Sep-2026	2026-09-14	$2,906,574	38	yes
+CRM-5696	Liam Brown	liam.brown98@example.com	(968) 351-2404	Stark Logistics	Procurement Lead	Trade Show	customer	UK	2025-05-01	2025-08-20		31	N

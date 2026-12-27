@@ -1,0 +1,2 @@
+# Parquet support for the command-line profiler (CSV, TSV and JSON Lines need only the standard library)
+pyarrow>=14

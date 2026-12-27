@@ -1,0 +1,22 @@
+{
+  "name": "csv-parquet-profiler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data quality profiler for CSV, TSV, JSON Lines and Parquet files: column statistics, missing values, outliers, duplicates, schema drift comparison, and SQL and Python cleaning scripts.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://clayfolks.github.io/csv-parquet-profiler/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClayFolks/csv-parquet-profiler.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p web/tsconfig.json",
+    "start": "node scripts/serve.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "test:python": "python3 -m unittest discover -s tests -p 'test_*.py'"
+  }
+}
