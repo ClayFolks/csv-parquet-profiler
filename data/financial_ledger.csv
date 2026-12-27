@@ -1,0 +1,1508 @@
+entry_id,posting_date,account_code,account_name,department,description,debit,credit,currency,fx_rate,amount_usd,reconciled
+JE-20260268,2026-01-01,1000,Cash,Operations,Monthly accrual,544.16,0.00,EUR,1.0800,587.69,true
+JE-20260279,2026-01-01,4100,Service Revenue,HR,Refund,0.00,336.93,USD,1.0000,336.93,true
+JE-20261125,2026-01-01,5000,Cost of Goods Sold,Marketing,Vendor bill,796.34,0.00,USD,1.0000,796.34,false
+JE-20260419,2026-01-02,1100,Accounts Receivable,Marketing,Expense report,645.61,0.00,CAD,0.7300,471.30,true
+JE-20261237,2026-01-02,6300,Software Subscriptions,Finance,Invoice payment,194.20,0.00,CAD,0.7300,141.77,false
+JE-20261269,2026-01-02,1500,Equipment,Marketing,Vendor bill,0.00,325.15,USD,1.0000,325.15,true
+JE-20260274,2026-01-03,1100,Accounts Receivable,Marketing,Vendor bill,929.29,0.00,USD,1.0000,929.29,true
+JE-20260676,2026-01-03,5000,Cost of Goods Sold,Marketing,Monthly accrual,1739.23,0.00,CAD,0.7300,1269.64,true
+JE-20260897,2026-01-03,6300,Software Subscriptions,Marketing,Monthly accrual,1170.79,0.00,USD,1.0000,1170.79,true
+JE-20261312,2026-01-03,6300,Software Subscriptions,Finance,Vendor bill,454.72,0.00,USD,1.0000,454.72,false
+JE-20260098,2026-01-04,2000,Accounts Payable,Sales,Refund,0.00,300.55,USD,1.0000,300.55,false
+JE-20260316,2026-01-04,2000,Accounts Payable,Marketing,Monthly accrual,0.00,886.97,GBP,1.2700,1126.45,false
+JE-20260434,2026-01-04,6400,Travel Expense,Operations,Payroll run,680.28,0.00,GBP,1.2700,863.96,false
+JE-20260511,2026-01-04,1000,Cash,HR,Refund,1342.05,0.00,GBP,1.2700,1704.40,true
+JE-20261321,2026-01-04,1000,Cash,Finance,Asset purchase,193.83,0.00,GBP,1.2700,246.16,true
+JE-20261426,2026-01-04,6200,Rent Expense,Engineering,Vendor bill,222.34,0.00,EUR,1.0800,240.13,true
+JE-20260010,2026-01-05,6100,Payroll Expense,Operations,Payroll run,1305.13,0.00,USD,1.0000,1305.13,false
+JE-20260777,2026-01-05,5000,Cost of Goods Sold,HR,Refund,216.30,0.00,EUR,1.0800,233.60,true
+JE-20261085,2026-01-05,4100,Service Revenue,HR,Invoice payment,0.00,570.15,CAD,0.7300,416.21,true
+JE-20260596,2026-01-06,6300,Software Subscriptions,Operations,Payroll run,638.51,0.00,GBP,1.2700,810.91,true
+JE-20261097,2026-01-06,6400,Travel Expense,HR,Expense report,400.80,0.00,CAD,0.7300,292.58,true
+JE-20261348,2026-01-06,4100,Service Revenue,Sales,Monthly accrual,0.00,1062.16,GBP,1.2700,1348.94,false
+JE-20261389,2026-01-06,4100,Service Revenue,Operations,Payroll run,0.00,826.63,USD,1.0000,826.63,false
+JE-20260015,2026-01-07,6200,Rent Expense,Marketing,Invoice payment,886.48,0.00,USD,1.0000,886.48,false
+JE-20260244,2026-01-07,1000,Cash,Operations,Refund,0.00,549.85,USD,1.0000,549.85,true
+JE-20260804,2026-01-07,5000,Cost of Goods Sold,Marketing,Invoice payment,1455.15,0.00,USD,1.0000,1455.15,true
+JE-20260855,2026-01-07,4100,Service Revenue,Operations,Asset purchase,0.00,368.32,USD,1.0000,368.32,false
+JE-20261356,2026-01-07,4000,Product Revenue,Operations,Payroll run,0.00,357.14,USD,1.0000,357.14,true
+JE-20261499,2026-01-07,4000,Product Revenue,Finance,Payroll run,0.00,514.82,CAD,0.7300,375.82,true
+JE-20260002,2026-01-08,6100,Payroll Expense,Marketing,Vendor bill,2085.40,0.00,GBP,1.2700,2648.46,true
+JE-20260013,2026-01-10,1100,Accounts Receivable,HR,Expense report,750.05,0.00,USD,1.0000,750.05,true
+JE-20260088,2026-01-10,6300,Software Subscriptions,Marketing,Subscription renewal,0.00,872.49,USD,1.0000,872.49,false
+JE-20260157,2026-01-10,1500,Equipment,Operations,Subscription renewal,227.57,0.00,GBP,1.2700,289.01,true
+JE-20260642,2026-01-10,6200,Rent Expense,HR,Subscription renewal,0.00,746.72,EUR,1.0800,806.46,true
+JE-20261038,2026-01-10,4100,Service Revenue,Operations,Invoice payment,0.00,749.05,USD,1.0000,749.05,true
+JE-20261136,2026-01-10,5000,Cost of Goods Sold,Finance,Expense report,868.05,0.00,CAD,0.7300,633.68,true
+JE-20260836,2026-01-11,2000,Accounts Payable,Sales,Payroll run,0.00,375.86,EUR,1.0800,405.93,true
+JE-20260974,2026-01-11,1100,Accounts Receivable,Finance,Invoice payment,0.00,792.33,USD,1.0000,792.33,true
+JE-20261048,2026-01-11,4100,Service Revenue,Marketing,Monthly accrual,0.00,233.59,CAD,0.7300,170.52,true
+JE-20261246,2026-01-11,6100,Payroll Expense,Engineering,Vendor bill,988.12,0.00,CAD,0.7300,721.33,true
+JE-20261489,2026-01-11,6300,Software Subscriptions,HR,Expense report,1190.15,0.00,USD,1.0000,1190.15,true
+JE-20260072,2026-01-12,6200,Rent Expense,Operations,Asset purchase,334.62,0.00,USD,1.0000,334.62,true
+JE-20260214,2026-01-12,4100,Service Revenue,Sales,Subscription renewal,0.00,550.54,CAD,0.7300,401.89,false
+JE-20260423,2026-01-12,4000,Product Revenue,HR,Vendor bill,0.00,261.05,USD,1.0000,261.05,true
+JE-20260675,2026-01-12,6300,Software Subscriptions,Finance,Invoice payment,927.42,0.00,USD,1.0000,927.42,true
+JE-20260757,2026-01-12,6300,Software Subscriptions,Sales,Asset purchase,128.17,0.00,USD,1.0000,128.17,false
+JE-20260770,2026-01-12,4000,Product Revenue,Sales,Invoice payment,0.00,885.23,EUR,1.0800,956.05,true
+JE-20260793,2026-01-12,1500,Equipment,Marketing,Refund,3492.12,0.00,EUR,1.0800,3771.49,true
+JE-20261212,2026-01-12,2000,Accounts Payable,Finance,Subscription renewal,0.00,563.91,GBP,1.2700,716.17,false
+JE-20261428,2026-01-12,6100,Payroll Expense,Engineering,Refund,681.63,0.00,USD,1.0000,681.63,true
+JE-20260599,2026-01-13,6200,Rent Expense,Finance,Subscription renewal,1233.61,0.00,CAD,0.7300,900.54,true
+JE-20260914,2026-01-13,4000,Product Revenue,Finance,Asset purchase,0.00,1256.39,EUR,1.0800,1356.90,true
+JE-20261052,2026-01-13,5000,Cost of Goods Sold,Operations,Vendor bill,1645.57,0.00,GBP,1.2700,2089.87,true
+JE-20261152,2026-01-13,4000,Product Revenue,HR,Refund,0.00,2211.33,USD,1.0000,2211.33,true
+JE-20261277,2026-01-14,5000,Cost of Goods Sold,HR,Monthly accrual,3371.27,0.00,USD,1.0000,3371.27,true
+JE-20260315,2026-01-16,1000,Cash,HR,Refund,2287.59,0.00,CAD,0.7300,1669.94,false
+JE-20261046,2026-01-16,1500,Equipment,Sales,Payroll run,128.74,0.00,USD,1.0000,128.74,true
+JE-20261177,2026-01-16,1100,Accounts Receivable,Operations,Refund,780.63,0.00,USD,1.0000,780.63,true
+JE-20261208,2026-01-16,4000,Product Revenue,Marketing,Asset purchase,4178.74,0.00,GBP,1.2700,5307.00,false
+JE-20261227,2026-01-16,6200,Rent Expense,Operations,Expense report,1278.96,0.00,EUR,1.0800,1381.28,false
+JE-20261230,2026-01-16,4100,Service Revenue,HR,Subscription renewal,1575.18,0.00,GBP,1.2700,2000.48,true
+JE-20261210,2026-01-17,2000,Accounts Payable,HR,Expense report,0.00,233.28,USD,1.0000,233.28,true
+JE-20261242,2026-01-17,6400,Travel Expense,Finance,Payroll run,1751.31,0.00,GBP,1.2700,2224.16,true
+JE-20261449,2026-01-17,1100,Accounts Receivable,Sales,Monthly accrual,1237.84,0.00,GBP,1.2700,1572.06,true
+JE-20260258,2026-01-18,6200,Rent Expense,HR,Subscription renewal,523.55,0.00,CAD,0.7300,382.19,false
+JE-20260388,2026-01-18,4000,Product Revenue,Marketing,Expense report,0.00,13818.62,USD,1.0000,13818.62,false
+JE-20261021,2026-01-18,1000,Cash,Sales,Asset purchase,692.60,0.00,USD,1.0000,692.60,true
+JE-20261006,2026-01-19,4000,Product Revenue,Finance,Invoice payment,695.27,0.00,USD,1.0000,695.27,true
+JE-20261051,2026-01-19,1500,Equipment,Finance,Monthly accrual,0.00,775.05,USD,1.0000,775.05,true
+JE-20261279,2026-01-19,1100,Accounts Receivable,Engineering,Monthly accrual,969.12,0.00,GBP,1.2700,1230.78,true
+JE-20261383,2026-01-19,6400,Travel Expense,,Invoice payment,436.63,0.00,USD,1.0000,436.63,true
+JE-20261470,2026-01-19,1000,Cash,Marketing,Invoice payment,721.18,0.00,USD,1.0000,721.18,false
+JE-20260175,2026-01-20,6100,Payroll Expense,Engineering,Subscription renewal,1124.57,0.00,GBP,1.2700,1428.20,true
+JE-20260237,2026-01-20,2000,Accounts Payable,Finance,Monthly accrual,451.33,0.00,USD,1.0000,451.33,false
+JE-20260689,2026-01-20,6100,Payroll Expense,Marketing,Subscription renewal,241.23,0.00,EUR,1.0800,260.53,false
+JE-20260824,2026-01-20,1000,Cash,HR,Vendor bill,470.06,0.00,USD,1.0000,470.06,false
+JE-20260982,2026-01-20,6100,Payroll Expense,HR,Invoice payment,49.32,0.00,CAD,0.7300,36.00,true
+JE-20261171,2026-01-20,1100,Accounts Receivable,Operations,Vendor bill,147.96,0.00,USD,1.0000,147.96,true
+JE-20261289,2026-01-20,6100,Payroll Expense,Operations,Expense report,6060.49,0.00,CAD,0.7300,4424.16,false
+JE-20261291,2026-01-20,1000,Cash,HR,Payroll run,242.66,0.00,CAD,0.7300,177.14,false
+JE-20260837,2026-01-21,4100,Service Revenue,Operations,Invoice payment,0.00,150.51,USD,1.0000,150.51,false
+JE-20261019,2026-01-21,2000,Accounts Payable,Finance,Subscription renewal,884.88,0.00,USD,1.0000,884.88,true
+JE-20260322,2026-01-22,1100,Accounts Receivable,Marketing,Asset purchase,222.63,0.00,EUR,1.0800,240.44,false
+JE-20260329,2026-01-22,4100,Service Revenue,Engineering,Subscription renewal,0.00,136.96,GBP,1.2700,173.94,true
+JE-20261030,2026-01-22,6200,Rent Expense,Engineering,Payroll run,3764.97,0.00,CAD,0.7300,2748.43,true
+JE-20260614,2026-01-23,6400,Travel Expense,Finance,Expense report,573.41,0.00,USD,1.0000,573.41,false
+JE-20260851,2026-01-23,1100,Accounts Receivable,Finance,Vendor bill,1177.59,0.00,USD,1.0000,1177.59,true
+JE-20260203,2026-01-24,6100,Payroll Expense,Finance,Expense report,686.30,0.00,USD,1.0000,686.30,true
+JE-20260251,2026-01-24,4000,Product Revenue,Operations,Refund,0.00,111.91,EUR,1.0800,120.86,true
+JE-20260447,2026-01-24,6400,Travel Expense,Marketing,Subscription renewal,0.00,3427.33,USD,1.0000,3427.33,true
+JE-20260847,2026-01-25,6200,Rent Expense,Operations,Monthly accrual,433.64,0.00,CAD,0.7300,316.56,true
+JE-20261204,2026-01-25,6400,Travel Expense,HR,Monthly accrual,562.79,0.00,EUR,1.0800,607.81,true
+JE-20260287,2026-01-26,5000,Cost of Goods Sold,HR,Payroll run,320.24,0.00,GBP,1.2700,406.70,true
+JE-20260505,2026-01-26,6300,Software Subscriptions,Marketing,Monthly accrual,1541.04,0.00,USD,1.0000,1541.04,true
+JE-20260546,2026-01-26,1000,Cash,Operations,Payroll run,1194.56,0.00,USD,1.0000,1194.56,true
+JE-20260792,2026-01-26,6300,Software Subscriptions,Engineering,Payroll run,141.98,0.00,USD,1.0000,141.98,false
+JE-20260953,2026-01-26,2000,Accounts Payable,Marketing,Monthly accrual,239.61,0.00,USD,1.0000,239.61,true
+JE-20261114,2026-01-26,6200,Rent Expense,Marketing,Expense report,376.73,0.00,USD,1.0000,376.73,true
+JE-20261343,2026-01-26,1500,Equipment,Operations,Monthly accrual,11650.35,0.00,USD,1.0000,11650.35,true
+JE-20261286,2026-01-27,5000,Cost of Goods Sold,Finance,Expense report,1031.28,0.00,USD,1.0000,1031.28,false
+JE-20261468,2026-01-27,2000,Accounts Payable,Engineering,Subscription renewal,0.00,329.36,GBP,1.2700,418.29,true
+JE-20260498,2026-01-28,2000,Accounts Payable,Operations,Monthly accrual,0.00,927.73,USD,1.0000,927.73,false
+JE-20261099,2026-01-28,4100,Service Revenue,Operations,Asset purchase,0.00,221.66,USD,1.0000,221.66,false
+JE-20261175,2026-01-28,6100,Payroll Expense,Operations,Vendor bill,1054.79,0.00,USD,1.0000,1054.79,true
+JE-20260058,2026-01-29,1500,Equipment,Operations,Refund,0.00,7666.68,CAD,0.7300,5596.68,true
+JE-20260069,2026-01-29,6100,Payroll Expense,Operations,Monthly accrual,0.00,1978.79,CAD,0.7300,1444.52,true
+JE-20260382,2026-01-29,6100,Payroll Expense,Operations,Invoice payment,411.25,0.00,GBP,1.2700,522.29,true
+JE-20260817,2026-01-29,1100,Accounts Receivable,Sales,Payroll run,1036.62,0.00,GBP,1.2700,1316.51,true
+JE-20260984,2026-01-29,6100,Payroll Expense,Marketing,Refund,451.04,0.00,GBP,1.2700,572.82,true
+JE-20261239,2026-01-29,1500,Equipment,Operations,Asset purchase,416.42,0.00,USD,1.0000,416.42,true
+JE-20261473,2026-01-29,5000,Cost of Goods Sold,Finance,Asset purchase,1419.12,0.00,USD,1.0000,1419.12,false
+JE-20260099,2026-01-30,4000,Product Revenue,Engineering,Monthly accrual,0.00,702.04,USD,1.0000,702.04,false
+JE-20261172,2026-01-30,1000,Cash,Engineering,Invoice payment,249.52,0.00,EUR,1.0800,269.48,false
+JE-20260091,2026-01-31,4100,Service Revenue,Engineering,Refund,0.00,1470.70,USD,1.0000,1470.70,true
+JE-20260344,2026-01-31,6200,Rent Expense,Marketing,Vendor bill,575.06,0.00,USD,1.0000,575.06,false
+JE-20260648,2026-01-31,4100,Service Revenue,Marketing,Payroll run,0.00,275.99,CAD,0.7300,201.47,false
+JE-20260902,2026-01-31,2000,Accounts Payable,Marketing,Monthly accrual,0.00,301.95,USD,1.0000,301.95,true
+JE-20261160,2026-01-31,4000,Product Revenue,Marketing,Refund,0.00,1533.61,USD,1.0000,1533.61,true
+JE-20261396,2026-01-31,6100,Payroll Expense,Marketing,Payroll run,0.00,345.71,EUR,1.0800,373.37,true
+JE-20261427,2026-01-31,6400,Travel Expense,Operations,Expense report,157.61,0.00,USD,1.0000,157.61,true
+JE-20261471,2026-01-31,1500,Equipment,HR,Vendor bill,735.48,0.00,USD,1.0000,735.48,true
+JE-20260206,2026-02-01,4100,Service Revenue,Finance,Vendor bill,0.00,8719.35,EUR,1.0800,9416.90,false
+JE-20260775,2026-02-01,6200,Rent Expense,Finance,Expense report,0.00,929.81,USD,1.0000,929.81,false
+JE-20260960,2026-02-01,2000,Accounts Payable,Engineering,Payroll run,0.00,2004.64,USD,1.0000,2004.64,true
+JE-20261128,2026-02-01,4100,Service Revenue,Marketing,Invoice payment,0.00,769.39,USD,1.0000,769.39,false
+JE-20261440,2026-02-01,6300,Software Subscriptions,HR,Payroll run,377.31,0.00,USD,1.0000,377.31,true
+JE-20260248,2026-02-02,6100,Payroll Expense,Engineering,Monthly accrual,2148.54,0.00,CAD,0.7300,1568.43,true
+JE-20260284,2026-02-02,2000,Accounts Payable,HR,Invoice payment,0.00,317.26,USD,1.0000,317.26,false
+JE-20260300,2026-02-02,6200,Rent Expense,HR,Vendor bill,2650.95,0.00,USD,1.0000,2650.95,true
+JE-20261093,2026-02-02,1500,Equipment,HR,Invoice payment,3488.27,0.00,USD,1.0000,3488.27,false
+JE-20261157,2026-02-02,6100,Payroll Expense,Marketing,Expense report,0.00,786.58,GBP,1.2700,998.96,true
+JE-20261309,2026-02-02,6400,Travel Expense,Engineering,Subscription renewal,1188.27,0.00,USD,1.0000,1188.27,true
+JE-20261331,2026-02-02,6100,Payroll Expense,Finance,Expense report,114.67,0.00,USD,1.0000,114.67,true
+JE-20260211,2026-02-03,2000,Accounts Payable,HR,Vendor bill,1165.08,0.00,EUR,1.0800,1258.29,true
+JE-20260877,2026-02-03,1100,Accounts Receivable,Marketing,Subscription renewal,0.00,3192.99,CAD,0.7300,2330.88,true
+JE-20260937,2026-02-03,1500,Equipment,Finance,Invoice payment,2614.22,0.00,CAD,0.7300,1908.38,true
+JE-20260049,2026-02-04,2000,Accounts Payable,Finance,Vendor bill,0.00,920.05,GBP,1.2700,1168.46,true
+JE-20260969,2026-02-04,6200,Rent Expense,Engineering,Invoice payment,2177.78,0.00,CAD,0.7300,1589.78,true
+JE-20260259,2026-02-05,6300,Software Subscriptions,Sales,Payroll run,3142.34,0.00,USD,1.0000,3142.34,true
+JE-20260390,2026-02-05,6300,Software Subscriptions,HR,Asset purchase,193.26,0.00,GBP,1.2700,245.44,true
+JE-20260547,2026-02-05,1500,Equipment,Sales,Subscription renewal,483.06,0.00,GBP,1.2700,613.49,true
+JE-20260280,2026-02-06,6200,Rent Expense,Engineering,Subscription renewal,2918.30,0.00,USD,1.0000,2918.30,true
+JE-20260339,2026-02-06,1100,Accounts Receivable,Marketing,Invoice payment,1514.08,0.00,CAD,0.7300,1105.28,true
+JE-20260751,2026-02-06,1100,Accounts Receivable,HR,Asset purchase,0.00,957.20,CAD,0.7300,698.76,true
+JE-20260808,2026-02-06,1100,Accounts Receivable,HR,Monthly accrual,1132.12,0.00,EUR,1.0800,1222.69,true
+JE-20260932,2026-02-06,5000,Cost of Goods Sold,Engineering,Asset purchase,0.00,747.38,USD,1.0000,747.38,false
+JE-20260119,2026-02-07,6300,Software Subscriptions,Finance,Monthly accrual,0.00,400.53,USD,1.0000,400.53,true
+JE-20260626,2026-02-07,2000,Accounts Payable,Engineering,Payroll run,0.00,6076.31,CAD,0.7300,4435.71,true
+JE-20260763,2026-02-07,6200,Rent Expense,Sales,Invoice payment,1621.41,0.00,USD,1.0000,1621.41,true
+JE-20260956,2026-02-07,4100,Service Revenue,Finance,Subscription renewal,0.00,282.78,USD,1.0000,282.78,false
+JE-20261325,2026-02-07,1500,Equipment,Sales,Refund,0.00,766.69,USD,1.0000,766.69,true
+JE-20260317,2026-02-08,6200,Rent Expense,Sales,Invoice payment,508.19,0.00,GBP,1.2700,645.40,false
+JE-20261385,2026-02-08,6300,Software Subscriptions,Marketing,Invoice payment,1050.99,0.00,USD,1.0000,1050.99,true
+JE-20260569,2026-02-09,5000,Cost of Goods Sold,Finance,Expense report,1655.99,0.00,USD,1.0000,1655.99,false
+JE-20260703,2026-02-09,6400,Travel Expense,Operations,Invoice payment,853.28,0.00,USD,1.0000,853.28,true
+JE-20260066,2026-02-10,1500,Equipment,Operations,Vendor bill,0.00,6093.50,USD,1.0000,6093.50,true
+JE-20260263,2026-02-10,1100,Accounts Receivable,HR,Refund,3607.17,0.00,USD,1.0000,3607.17,false
+JE-20260310,2026-02-10,6400,Travel Expense,Operations,Payroll run,1440.23,0.00,CAD,0.7300,1051.37,false
+JE-20260618,2026-02-10,6200,Rent Expense,Engineering,Payroll run,609.72,0.00,CAD,0.7300,445.10,true
+JE-20260714,2026-02-10,2000,Accounts Payable,Engineering,Invoice payment,0.00,1392.00,USD,1.0000,1392.00,true
+JE-20260739,2026-02-10,1500,Equipment,HR,Expense report,293.16,0.00,USD,1.0000,293.16,false
+JE-20260913,2026-02-10,1000,Cash,Marketing,Monthly accrual,227.51,0.00,CAD,0.7300,166.08,true
+JE-20260973,2026-02-10,1100,Accounts Receivable,Operations,Monthly accrual,0.00,2925.20,CAD,0.7300,2135.40,false
+JE-20260996,2026-02-10,2000,Accounts Payable,Operations,Refund,0.00,556.70,USD,1.0000,556.70,true
+JE-20261004,2026-02-10,2000,Accounts Payable,Sales,Expense report,0.00,749.95,USD,1.0000,749.95,true
+JE-20261018,2026-02-10,5000,Cost of Goods Sold,Marketing,Invoice payment,364.16,0.00,GBP,1.2700,462.48,true
+JE-20260558,2026-02-11,1100,Accounts Receivable,Finance,Subscription renewal,876.25,0.00,EUR,1.0800,946.35,true
+JE-20261001,2026-02-11,6400,Travel Expense,HR,Vendor bill,0.00,2339.87,USD,1.0000,2339.87,true
+JE-20261153,2026-02-11,1500,Equipment,Marketing,Vendor bill,0.00,4198.99,USD,1.0000,4198.99,true
+JE-20261416,2026-02-11,6200,Rent Expense,Sales,Vendor bill,0.00,2847.34,USD,1.0000,2847.34,true
+JE-20260109,2026-02-12,2000,Accounts Payable,Sales,Invoice payment,9444.03,0.00,CAD,0.7300,6894.14,true
+JE-20260218,2026-02-12,6400,Travel Expense,Finance,Payroll run,408.54,0.00,USD,1.0000,408.54,true
+JE-20261142,2026-02-12,1100,Accounts Receivable,Finance,Refund,0.00,973.94,EUR,1.0800,1051.86,true
+JE-20260080,2026-02-13,6200,Rent Expense,Operations,Invoice payment,1650.39,0.00,CAD,0.7300,1204.78,true
+JE-20260130,2026-02-13,1100,Accounts Receivable,Marketing,Vendor bill,333.16,0.00,USD,1.0000,333.16,true
+JE-20260312,2026-02-13,6100,Payroll Expense,Operations,Refund,3979.29,0.00,EUR,1.0800,4297.63,true
+JE-20260507,2026-02-13,1500,Equipment,Sales,Refund,714.70,0.00,EUR,1.0800,771.88,true
+JE-20261045,2026-02-13,1100,Accounts Receivable,Marketing,Subscription renewal,1531.24,0.00,USD,1.0000,1531.24,true
+JE-20261355,2026-02-13,2000,Accounts Payable,Operations,Invoice payment,0.00,728.60,USD,1.0000,728.60,true
+JE-20260327,2026-02-14,1100,Accounts Receivable,HR,Payroll run,3136.47,0.00,USD,1.0000,3136.47,true
+JE-20260054,2026-02-15,5000,Cost of Goods Sold,Marketing,Monthly accrual,0.00,796.55,USD,1.0000,796.55,true
+JE-20260296,2026-02-15,5000,Cost of Goods Sold,Finance,Subscription renewal,219.24,0.00,CAD,0.7300,160.05,true
+JE-20260720,2026-02-15,1000,Cash,Sales,Payroll run,234.69,0.00,USD,1.0000,234.69,true
+JE-20260839,2026-02-15,5000,Cost of Goods Sold,HR,Asset purchase,335.14,0.00,USD,1.0000,335.14,false
+JE-20261253,2026-02-15,1100,Accounts Receivable,Engineering,Refund,286.39,0.00,USD,1.0000,286.39,false
+JE-20260500,2026-02-16,1100,Accounts Receivable,Marketing,Subscription renewal,2472.04,0.00,EUR,1.0800,2669.80,true
+JE-20260640,2026-02-16,1000,Cash,Engineering,Refund,177.57,0.00,GBP,1.2700,225.51,true
+JE-20260767,2026-02-16,6200,Rent Expense,HR,Invoice payment,337.30,0.00,USD,1.0000,337.30,true
+JE-20261143,2026-02-16,6300,Software Subscriptions,HR,Asset purchase,0.00,697.10,CAD,0.7300,508.88,false
+JE-20261259,2026-02-16,6200,Rent Expense,Engineering,Subscription renewal,448.37,0.00,CAD,0.7300,327.31,true
+JE-20261498,2026-02-16,6100,Payroll Expense,HR,Refund,306.06,0.00,CAD,0.7300,223.42,false
+JE-20260579,2026-02-17,6200,Rent Expense,Operations,Vendor bill,143.91,0.00,EUR,1.0800,155.42,false
+JE-20260613,2026-02-17,1100,Accounts Receivable,Marketing,Asset purchase,1290.17,0.00,USD,1.0000,1290.17,false
+JE-20261120,2026-02-17,6200,Rent Expense,HR,Refund,583.85,0.00,USD,1.0000,583.85,false
+JE-20261200,2026-02-17,6200,Rent Expense,Finance,Vendor bill,279.38,0.00,GBP,1.2700,354.81,true
+JE-20261462,2026-02-17,4100,Service Revenue,Finance,Expense report,0.00,1420.20,USD,1.0000,1420.20,false
+JE-20260407,2026-02-18,1100,Accounts Receivable,Marketing,Payroll run,588.66,0.00,USD,1.0000,588.66,true
+JE-20260584,2026-02-18,2000,Accounts Payable,Finance,Monthly accrual,411.20,0.00,USD,1.0000,411.20,true
+JE-20260696,2026-02-18,6200,Rent Expense,Finance,Refund,6601.67,0.00,EUR,1.0800,7129.80,false
+JE-20261250,2026-02-18,1000,Cash,Sales,Asset purchase,1720.78,0.00,USD,1.0000,1720.78,false
+JE-20261154,2026-02-19,6100,Payroll Expense,Operations,Refund,1190.20,0.00,GBP,1.2700,1511.55,true
+JE-20260595,2026-02-20,1100,Accounts Receivable,Engineering,Asset purchase,0.00,345.10,EUR,1.0800,372.71,true
+JE-20260784,2026-02-20,1000,Cash,Finance,Monthly accrual,2523.59,0.00,USD,1.0000,2523.59,true
+JE-20260783,2026-02-21,1100,Accounts Receivable,Engineering,Payroll run,1351.30,0.00,EUR,1.0800,1459.40,false
+JE-20260892,2026-02-21,6300,Software Subscriptions,Engineering,Payroll run,0.00,707.51,USD,1.0000,707.51,false
+JE-20261374,2026-02-21,1500,Equipment,Sales,Expense report,0.00,939.80,EUR,1.0800,1014.98,false
+JE-20260687,2026-02-22,2000,Accounts Payable,Sales,Refund,0.00,557.75,EUR,1.0800,602.37,true
+JE-20261082,2026-02-22,6400,Travel Expense,Marketing,Expense report,484.57,0.00,USD,1.0000,484.57,false
+JE-20261306,2026-02-22,2000,Accounts Payable,Sales,Subscription renewal,0.00,188.37,USD,1.0000,188.37,true
+JE-20261328,2026-02-22,1500,Equipment,Marketing,Expense report,0.00,619.07,USD,1.0000,619.07,true
+JE-20261384,2026-02-22,2000,Accounts Payable,HR,Monthly accrual,0.00,1535.40,GBP,1.2700,1949.96,true
+JE-20260513,2026-02-23,6300,Software Subscriptions,HR,Expense report,2788.87,0.00,CAD,0.7300,2035.88,false
+JE-20260737,2026-02-23,6100,Payroll Expense,Sales,Refund,347.62,0.00,GBP,1.2700,441.48,true
+JE-20260941,2026-02-23,5000,Cost of Goods Sold,Engineering,Subscription renewal,871.82,0.00,USD,1.0000,871.82,true
+JE-20261173,2026-02-23,4000,Product Revenue,Finance,Payroll run,0.00,1855.18,GBP,1.2700,2356.08,true
+JE-20261282,2026-02-23,1100,Accounts Receivable,Sales,Payroll run,800.21,0.00,USD,1.0000,800.21,false
+JE-20260619,2026-02-24,6200,Rent Expense,Marketing,Invoice payment,1269.39,0.00,EUR,1.0800,1370.94,true
+JE-20261077,2026-02-24,4100,Service Revenue,Finance,Asset purchase,1749.51,0.00,EUR,1.0800,1889.47,true
+JE-20260227,2026-02-25,6300,Software Subscriptions,Sales,Monthly accrual,311.02,0.00,USD,1.0000,311.02,false
+JE-20260952,2026-02-25,5000,Cost of Goods Sold,HR,Payroll run,897.01,0.00,EUR,1.0800,968.77,false
+JE-20260979,2026-02-25,2000,Accounts Payable,Finance,Expense report,146.36,0.00,GBP,1.2700,185.88,true
+JE-20261191,2026-02-25,6200,Rent Expense,Marketing,Asset purchase,1421.33,0.00,USD,1.0000,1421.33,true
+JE-20261445,2026-02-25,1100,Accounts Receivable,Engineering,Subscription renewal,96.67,0.00,USD,1.0000,96.67,true
+JE-20260952,2026-02-25,5000,Cost of Goods Sold,HR,Payroll run,897.01,0.00,EUR,1.0800,968.77,false
+JE-20261492,2026-02-26,6400,Travel Expense,Finance,Payroll run,0.00,1328.77,EUR,1.0800,1435.07,false
+JE-20260169,2026-02-27,1500,Equipment,Operations,Asset purchase,2104.21,0.00,USD,1.0000,2104.21,true
+JE-20260587,2026-02-27,4000,Product Revenue,Operations,Monthly accrual,156.02,0.00,USD,1.0000,156.02,true
+JE-20260772,2026-02-27,4100,Service Revenue,Sales,Subscription renewal,0.00,1638.08,GBP,1.2700,2080.36,true
+JE-20260849,2026-02-27,5000,Cost of Goods Sold,Marketing,Invoice payment,120.78,0.00,USD,1.0000,120.78,false
+JE-20261380,2026-02-27,6300,Software Subscriptions,Engineering,Monthly accrual,53.31,0.00,CAD,0.7300,38.92,true
+JE-20260660,2026-02-28,1100,Accounts Receivable,Engineering,Payroll run,1445.60,0.00,CAD,0.7300,1055.29,true
+JE-20260930,2026-02-28,1500,Equipment,Finance,Subscription renewal,283.89,0.00,CAD,0.7300,207.24,true
+JE-20261174,2026-02-28,1000,Cash,Sales,Refund,0.00,161.66,USD,1.0000,161.66,true
+JE-20261196,2026-02-28,6400,Travel Expense,Operations,Asset purchase,641.56,0.00,CAD,0.7300,468.34,true
+JE-20261330,2026-02-28,1500,Equipment,Finance,Expense report,7605.21,0.00,EUR,1.0800,8213.63,true
+JE-20260403,2026-03-01,6300,Software Subscriptions,HR,Payroll run,345.56,0.00,EUR,1.0800,373.20,true
+JE-20260567,2026-03-01,6300,Software Subscriptions,Finance,Subscription renewal,1070.63,0.00,USD,1.0000,1070.63,true
+JE-20261314,2026-03-01,2000,Accounts Payable,Operations,Refund,0.00,546.00,GBP,1.2700,693.42,true
+JE-20260081,2026-03-02,4100,Service Revenue,Engineering,Asset purchase,0.00,276.47,USD,1.0000,276.47,true
+JE-20260873,2026-03-02,6200,Rent Expense,Marketing,Vendor bill,3296.14,0.00,USD,1.0000,3296.14,false
+JE-20260957,2026-03-02,1000,Cash,Marketing,Payroll run,171.01,0.00,CAD,0.7300,124.84,true
+JE-20261494,2026-03-02,1000,Cash,Marketing,Payroll run,368.06,0.00,USD,1.0000,368.06,true
+JE-20260230,2026-03-03,5000,Cost of Goods Sold,Engineering,Invoice payment,0.00,179.25,USD,1.0000,179.25,true
+JE-20260441,2026-03-03,6300,Software Subscriptions,Sales,Vendor bill,400.26,0.00,EUR,1.0800,432.28,true
+JE-20261302,2026-03-03,1000,Cash,Finance,Invoice payment,1373.06,0.00,USD,1.0000,1373.06,true
+JE-20261322,2026-03-03,6300,Software Subscriptions,Engineering,Vendor bill,1232.82,0.00,USD,1.0000,1232.82,true
+JE-20260297,2026-03-04,1500,Equipment,Sales,Payroll run,1911.20,0.00,EUR,1.0800,2064.10,true
+JE-20261011,2026-03-04,1500,Equipment,HR,Expense report,266.05,0.00,USD,1.0000,266.05,true
+JE-20261111,2026-03-04,6100,Payroll Expense,,Payroll run,223.06,0.00,USD,1.0000,223.06,true
+JE-20261327,2026-03-04,1000,Cash,Engineering,Asset purchase,0.00,992.94,USD,1.0000,992.94,false
+JE-20260041,2026-03-05,1000,Cash,Marketing,Payroll run,2200.49,0.00,GBP,1.2700,2794.62,true
+JE-20260085,2026-03-05,4000,Product Revenue,Engineering,Asset purchase,0.00,737.32,USD,1.0000,737.32,true
+JE-20261080,2026-03-05,5000,Cost of Goods Sold,Engineering,Payroll run,1543.34,0.00,GBP,1.2700,1960.04,true
+JE-20261373,2026-03-05,6400,Travel Expense,Marketing,Vendor bill,583.61,0.00,USD,1.0000,583.61,true
+JE-20260045,2026-03-06,4000,Product Revenue,Sales,Invoice payment,0.00,771.32,EUR,1.0800,833.03,true
+JE-20260068,2026-03-06,6300,Software Subscriptions,Finance,Payroll run,0.00,475.28,GBP,1.2700,603.61,true
+JE-20260330,2026-03-06,6100,Payroll Expense,Sales,Payroll run,638.68,0.00,GBP,1.2700,811.12,true
+JE-20261261,2026-03-06,1000,Cash,Finance,Asset purchase,0.00,2006.84,EUR,1.0800,2167.39,true
+JE-20261488,2026-03-06,6300,Software Subscriptions,Marketing,Monthly accrual,0.00,367.30,GBP,1.2700,466.47,true
+JE-20260005,2026-03-07,6100,Payroll Expense,Operations,Expense report,1292.26,0.00,USD,1.0000,1292.26,true
+JE-20260466,2026-03-07,6400,Travel Expense,Sales,Subscription renewal,1200.90,0.00,USD,1.0000,1200.90,true
+JE-20260450,2026-03-08,6100,Payroll Expense,HR,Refund,307.72,0.00,CAD,0.7300,224.64,true
+JE-20260704,2026-03-08,1100,Accounts Receivable,Engineering,Refund,306.09,0.00,USD,1.0000,306.09,true
+JE-20260756,2026-03-08,1100,Accounts Receivable,Sales,Subscription renewal,364.23,0.00,GBP,1.2700,462.57,true
+JE-20260759,2026-03-08,6200,Rent Expense,Sales,Monthly accrual,853.71,0.00,EUR,1.0800,922.01,true
+JE-20260885,2026-03-08,6400,Travel Expense,Engineering,Invoice payment,0.00,1580.21,CAD,0.7300,1153.55,true
+JE-20260987,2026-03-08,5000,Cost of Goods Sold,HR,Asset purchase,403.66,0.00,EUR,1.0800,435.95,true
+JE-20261190,2026-03-08,4000,Product Revenue,Engineering,Invoice payment,0.00,1231.47,EUR,1.0800,1329.99,true
+JE-20261390,2026-03-08,2000,Accounts Payable,Sales,Subscription renewal,0.00,286.97,GBP,1.2700,364.45,true
+JE-20261394,2026-03-08,1000,Cash,Operations,Monthly accrual,488.57,0.00,USD,1.0000,488.57,true
+JE-20260024,2026-03-09,2000,Accounts Payable,Engineering,Invoice payment,0.00,197.81,USD,1.0000,197.81,false
+JE-20260262,2026-03-09,1000,Cash,Finance,Monthly accrual,1814.82,0.00,GBP,1.2700,2304.82,false
+JE-20260531,2026-03-09,1100,Accounts Receivable,Engineering,Subscription renewal,427.81,0.00,USD,1.0000,427.81,true
+JE-20260537,2026-03-09,4000,Product Revenue,Engineering,Expense report,0.00,526.99,EUR,1.0800,569.15,true
+JE-20260884,2026-03-09,6100,Payroll Expense,HR,Invoice payment,2553.15,0.00,EUR,1.0800,2757.40,true
+JE-20261240,2026-03-09,2000,Accounts Payable,Finance,Invoice payment,0.00,6178.40,USD,1.0000,6178.40,false
+JE-20260305,2026-03-10,5000,Cost of Goods Sold,Operations,Refund,1837.03,0.00,GBP,1.2700,2333.03,true
+JE-20260853,2026-03-10,1500,Equipment,Sales,Expense report,338.71,0.00,CAD,0.7300,247.26,true
+JE-20260891,2026-03-10,1000,Cash,HR,Payroll run,0.00,43.06,USD,1.0000,43.06,true
+JE-20261056,2026-03-10,1100,Accounts Receivable,Engineering,Expense report,236.58,0.00,USD,1.0000,236.58,true
+JE-20260192,2026-03-11,6200,Rent Expense,Engineering,Asset purchase,1279.75,0.00,USD,1.0000,1279.75,false
+JE-20260394,2026-03-11,6300,Software Subscriptions,Marketing,Asset purchase,5313.12,0.00,CAD,0.7300,3878.58,true
+JE-20260559,2026-03-11,6200,Rent Expense,Sales,Monthly accrual,805.82,0.00,USD,1.0000,805.82,true
+JE-20260566,2026-03-11,4000,Product Revenue,Engineering,Payroll run,0.00,336.60,CAD,0.7300,245.72,true
+JE-20261214,2026-03-11,4100,Service Revenue,HR,Vendor bill,1578.46,0.00,USD,1.0000,1578.46,true
+JE-20260042,2026-03-12,1100,Accounts Receivable,Sales,Invoice payment,543.01,0.00,GBP,1.2700,689.62,true
+JE-20261069,2026-03-12,6100,Payroll Expense,Operations,Monthly accrual,291.06,0.00,EUR,1.0800,314.34,true
+JE-20261333,2026-03-12,6400,Travel Expense,Sales,Vendor bill,0.00,1235.68,USD,1.0000,1235.68,true
+JE-20261344,2026-03-12,1100,Accounts Receivable,Finance,Expense report,1357.80,0.00,USD,1.0000,1357.80,true
+JE-20261395,2026-03-12,6100,Payroll Expense,Sales,Invoice payment,1387.58,0.00,USD,1.0000,1387.58,false
+JE-20260033,2026-03-13,6100,Payroll Expense,HR,Expense report,1101.78,0.00,GBP,1.2700,1399.26,true
+JE-20260402,2026-03-13,2000,Accounts Payable,Sales,Refund,0.00,629.62,EUR,1.0800,679.99,false
+JE-20260476,2026-03-13,1000,Cash,Marketing,Payroll run,2963.54,0.00,CAD,0.7300,2163.38,true
+JE-20260515,2026-03-13,4000,Product Revenue,Operations,Payroll run,0.00,813.21,USD,1.0000,813.21,true
+JE-20260778,2026-03-13,6100,Payroll Expense,Operations,Expense report,4000.11,0.00,CAD,0.7300,2920.08,true
+JE-20260806,2026-03-13,6100,Payroll Expense,Engineering,Invoice payment,1518.79,0.00,USD,1.0000,1518.79,true
+JE-20261008,2026-03-13,4000,Product Revenue,Engineering,Invoice payment,0.00,468.04,USD,1.0000,468.04,true
+JE-20260406,2026-03-14,4100,Service Revenue,Operations,Monthly accrual,1916.63,0.00,USD,1.0000,1916.63,true
+JE-20260611,2026-03-14,6300,Software Subscriptions,Operations,Payroll run,306.97,0.00,USD,1.0000,306.97,false
+JE-20260592,2026-03-15,6200,Rent Expense,Marketing,Asset purchase,260.08,0.00,USD,1.0000,260.08,false
+JE-20260701,2026-03-15,2000,Accounts Payable,Finance,Invoice payment,0.00,856.22,CAD,0.7300,625.04,true
+JE-20261126,2026-03-15,6300,Software Subscriptions,Sales,Vendor bill,873.23,0.00,USD,1.0000,873.23,true
+JE-20260205,2026-03-16,6200,Rent Expense,Finance,Payroll run,2057.34,0.00,GBP,1.2700,2612.82,true
+JE-20260620,2026-03-16,5000,Cost of Goods Sold,Finance,Payroll run,280.82,0.00,USD,1.0000,280.82,true
+JE-20260801,2026-03-16,1100,Accounts Receivable,Engineering,Monthly accrual,0.00,1441.00,USD,1.0000,1441.00,true
+JE-20261109,2026-03-16,5000,Cost of Goods Sold,Marketing,Invoice payment,267.62,0.00,USD,1.0000,267.62,true
+JE-20260226,2026-03-17,1000,Cash,Finance,Asset purchase,1384.08,0.00,USD,1.0000,1384.08,false
+JE-20260503,2026-03-17,6300,Software Subscriptions,Engineering,Vendor bill,0.00,319.73,USD,1.0000,319.73,false
+JE-20260903,2026-03-17,4100,Service Revenue,Engineering,Vendor bill,0.00,206.00,GBP,1.2700,261.62,true
+JE-20261039,2026-03-17,4100,Service Revenue,Marketing,Subscription renewal,0.00,465.65,EUR,1.0800,502.90,true
+JE-20261234,2026-03-17,1000,Cash,Operations,Payroll run,448.39,0.00,CAD,0.7300,327.32,true
+JE-20260479,2026-03-18,6100,Payroll Expense,,Subscription renewal,445.46,0.00,GBP,1.2700,565.73,true
+JE-20260931,2026-03-18,6400,Travel Expense,Operations,Monthly accrual,449.26,0.00,USD,1.0000,449.26,false
+JE-20260944,2026-03-18,1500,Equipment,Finance,Asset purchase,878.88,0.00,EUR,1.0800,949.19,true
+JE-20260978,2026-03-18,6100,Payroll Expense,Sales,Invoice payment,282.35,0.00,USD,1.0000,282.35,true
+JE-20261057,2026-03-18,2000,Accounts Payable,Sales,Monthly accrual,83.86,0.00,USD,1.0000,83.86,false
+JE-20261106,2026-03-18,6400,Travel Expense,Engineering,Refund,1525.24,0.00,GBP,1.2700,1937.05,true
+JE-20260076,2026-03-19,1500,Equipment,Sales,Subscription renewal,458.21,0.00,USD,1.0000,458.21,false
+JE-20260439,2026-03-19,4000,Product Revenue,Marketing,Asset purchase,0.00,1186.12,EUR,1.0800,1281.01,false
+JE-20260370,2026-03-20,6400,Travel Expense,Finance,Invoice payment,1444.97,0.00,USD,1.0000,1444.97,true
+JE-20260572,2026-03-20,4000,Product Revenue,HR,Payroll run,276.38,0.00,USD,1.0000,276.38,true
+JE-20260615,2026-03-20,1500,Equipment,Finance,Vendor bill,0.00,1015.37,CAD,0.7300,741.22,true
+JE-20260779,2026-03-20,4000,Product Revenue,Sales,Refund,0.00,282.10,USD,1.0000,282.10,false
+JE-20260908,2026-03-20,1000,Cash,Sales,Asset purchase,694.87,0.00,EUR,1.0800,750.46,true
+JE-20261429,2026-03-20,6300,Software Subscriptions,Engineering,Asset purchase,0.00,469.63,EUR,1.0800,507.20,true
+JE-20260272,2026-03-21,6400,Travel Expense,HR,Monthly accrual,0.00,325.57,USD,1.0000,325.57,true
+JE-20260412,2026-03-21,6300,Software Subscriptions,Sales,Payroll run,547.10,0.00,EUR,1.0800,590.87,true
+JE-20260519,2026-03-21,5000,Cost of Goods Sold,Marketing,Subscription renewal,307.69,0.00,USD,1.0000,307.69,true
+JE-20260534,2026-03-21,6200,Rent Expense,Engineering,Expense report,456.06,0.00,GBP,1.2700,579.20,false
+JE-20260741,2026-03-21,6300,Software Subscriptions,Finance,Vendor bill,210.58,0.00,EUR,1.0800,227.43,true
+JE-20260761,2026-03-21,6400,Travel Expense,Marketing,Expense report,332.79,0.00,USD,1.0000,332.79,false
+JE-20261100,2026-03-21,5000,Cost of Goods Sold,Operations,Subscription renewal,511.81,0.00,CAD,0.7300,373.62,false
+JE-20261103,2026-03-21,6200,Rent Expense,Marketing,Subscription renewal,569.88,0.00,USD,1.0000,569.88,false
+JE-20260303,2026-03-22,5000,Cost of Goods Sold,HR,Asset purchase,2352.29,0.00,GBP,1.2700,2987.41,false
+JE-20260532,2026-03-22,4000,Product Revenue,Operations,Vendor bill,5861.30,0.00,EUR,1.0800,6330.20,true
+JE-20260724,2026-03-22,2000,Accounts Payable,Engineering,Payroll run,264.25,0.00,EUR,1.0800,285.39,true
+JE-20260807,2026-03-22,6100,Payroll Expense,Engineering,Invoice payment,534.76,0.00,USD,1.0000,534.76,true
+JE-20261183,2026-03-22,6400,Travel Expense,Marketing,Monthly accrual,910.81,0.00,USD,1.0000,910.81,true
+JE-20261223,2026-03-22,1500,Equipment,Engineering,Refund,220.06,0.00,CAD,0.7300,160.64,true
+JE-20260487,2026-03-23,5000,Cost of Goods Sold,Finance,Refund,559.85,0.00,USD,1.0000,559.85,true
+JE-20261323,2026-03-23,4000,Product Revenue,Engineering,Vendor bill,0.00,133.32,USD,1.0000,133.32,true
+JE-20261398,2026-03-23,1000,Cash,Sales,Subscription renewal,1294.39,0.00,EUR,1.0800,1397.94,false
+JE-20261412,2026-03-23,4000,Product Revenue,HR,Expense report,0.00,155.43,EUR,1.0800,167.86,true
+JE-20260122,2026-03-24,5000,Cost of Goods Sold,Engineering,Invoice payment,144.52,0.00,CAD,0.7300,105.50,true
+JE-20260744,2026-03-24,1000,Cash,Finance,Payroll run,1999.75,0.00,GBP,1.2700,2539.68,true
+JE-20261132,2026-03-24,6400,Travel Expense,Operations,Refund,1078.08,0.00,USD,1.0000,1078.08,true
+JE-20261075,2026-03-25,1000,Cash,Finance,Subscription renewal,2915.74,0.00,CAD,0.7300,2128.49,true
+JE-20261287,2026-03-25,4000,Product Revenue,Engineering,Payroll run,278.37,0.00,USD,1.0000,278.37,true
+JE-20260217,2026-03-26,1000,Cash,Marketing,Subscription renewal,945.03,0.00,USD,1.0000,945.03,true
+JE-20260333,2026-03-26,6200,Rent Expense,Operations,Invoice payment,726.65,0.00,CAD,0.7300,530.45,true
+JE-20260522,2026-03-26,1100,Accounts Receivable,HR,Refund,1567.98,0.00,CAD,0.7300,1144.63,true
+JE-20260637,2026-03-26,4000,Product Revenue,Engineering,Subscription renewal,0.00,275.56,GBP,1.2700,349.96,true
+JE-20260668,2026-03-26,4000,Product Revenue,Engineering,Payroll run,233.90,0.00,GBP,1.2700,297.05,false
+JE-20261035,2026-03-26,6100,Payroll Expense,,Vendor bill,0.00,5401.62,USD,1.0000,5401.62,false
+JE-20260094,2026-03-27,6200,Rent Expense,HR,Payroll run,1826.11,0.00,EUR,1.0800,1972.20,true
+JE-20260260,2026-03-27,2000,Accounts Payable,Operations,Refund,0.00,569.25,CAD,0.7300,415.55,false
+JE-20260655,2026-03-27,4100,Service Revenue,Finance,Invoice payment,0.00,1368.74,USD,1.0000,1368.74,true
+JE-20261463,2026-03-28,4000,Product Revenue,Sales,Refund,0.00,1248.07,USD,1.0000,1248.07,true
+JE-20260070,2026-03-29,2000,Accounts Payable,Marketing,Vendor bill,0.00,1301.97,USD,1.0000,1301.97,true
+JE-20260427,2026-03-29,6200,Rent Expense,HR,Refund,0.00,1224.26,USD,1.0000,1224.26,false
+JE-20260661,2026-03-29,1100,Accounts Receivable,Marketing,Subscription renewal,120.64,0.00,USD,1.0000,120.64,true
+JE-20260731,2026-03-29,1500,Equipment,Sales,Invoice payment,325.67,0.00,EUR,1.0800,351.72,false
+JE-20261102,2026-03-29,2000,Accounts Payable,HR,Monthly accrual,0.00,1282.76,EUR,1.0800,1385.38,false
+JE-20261294,2026-03-29,4000,Product Revenue,Sales,Subscription renewal,0.00,391.44,CAD,0.7300,285.75,false
+JE-20260650,2026-03-30,1500,Equipment,Sales,Refund,456.64,0.00,USD,1.0000,456.64,false
+JE-20260972,2026-03-30,6300,Software Subscriptions,HR,Expense report,3583.07,0.00,CAD,0.7300,2615.64,false
+JE-20261123,2026-03-30,2000,Accounts Payable,Operations,Payroll run,0.00,1679.68,USD,1.0000,1679.68,true
+JE-20261332,2026-03-30,6400,Travel Expense,HR,Refund,6035.73,0.00,EUR,1.0800,6518.59,true
+JE-20260116,2026-04-01,2000,Accounts Payable,Sales,Payroll run,0.00,1891.45,CAD,0.7300,1380.76,false
+JE-20260542,2026-04-01,6100,Payroll Expense,Marketing,Invoice payment,258.20,0.00,EUR,1.0800,278.86,true
+JE-20260560,2026-04-01,6100,Payroll Expense,Marketing,Expense report,232.51,0.00,EUR,1.0800,251.11,true
+JE-20260992,2026-04-01,6300,Software Subscriptions,Finance,Subscription renewal,1086.99,0.00,USD,1.0000,1086.99,false
+JE-20261086,2026-04-01,6100,Payroll Expense,Marketing,Refund,561.29,0.00,GBP,1.2700,712.84,true
+JE-20260495,2026-04-02,1100,Accounts Receivable,Finance,Asset purchase,2316.45,0.00,CAD,0.7300,1691.01,true
+JE-20260609,2026-04-02,6200,Rent Expense,Engineering,Asset purchase,10570.49,0.00,USD,1.0000,10570.49,false
+JE-20261496,2026-04-02,1500,Equipment,Operations,Vendor bill,482.82,0.00,CAD,0.7300,352.46,false
+JE-20260185,2026-04-03,6300,Software Subscriptions,Operations,Invoice payment,341.05,0.00,GBP,1.2700,433.13,true
+JE-20260249,2026-04-04,6200,Rent Expense,Marketing,Refund,962.36,0.00,USD,1.0000,962.36,true
+JE-20260634,2026-04-04,1500,Equipment,HR,Vendor bill,1854.80,0.00,USD,1.0000,1854.80,true
+JE-20260870,2026-04-04,4100,Service Revenue,Sales,Expense report,0.00,616.04,USD,1.0000,616.04,true
+JE-20261092,2026-04-04,6100,Payroll Expense,Operations,Asset purchase,341.95,0.00,USD,1.0000,341.95,false
+JE-20261422,2026-04-04,1000,Cash,Operations,Refund,593.14,0.00,USD,1.0000,593.14,false
+JE-20260337,2026-04-05,1000,Cash,Finance,Payroll run,461.58,0.00,EUR,1.0800,498.51,true
+JE-20261079,2026-04-05,1500,Equipment,Finance,Monthly accrual,771.43,0.00,USD,1.0000,771.43,true
+JE-20260602,2026-04-06,6200,Rent Expense,Finance,Vendor bill,293.47,0.00,USD,1.0000,293.47,true
+JE-20260776,2026-04-06,4000,Product Revenue,Finance,Invoice payment,0.00,2835.59,CAD,0.7300,2069.98,true
+JE-20261066,2026-04-06,5000,Cost of Goods Sold,Operations,Monthly accrual,469.13,0.00,CAD,0.7300,342.46,false
+JE-20261392,2026-04-06,1500,Equipment,Engineering,Invoice payment,1465.61,0.00,EUR,1.0800,1582.86,true
+JE-20260204,2026-04-07,5000,Cost of Goods Sold,Sales,Expense report,838.68,0.00,USD,1.0000,838.68,true
+JE-20260216,2026-04-07,5000,Cost of Goods Sold,Operations,Payroll run,404.13,0.00,CAD,0.7300,295.01,true
+JE-20260492,2026-04-07,4000,Product Revenue,Finance,Monthly accrual,0.00,760.90,USD,1.0000,760.90,true
+JE-20260545,2026-04-07,1500,Equipment,Marketing,Asset purchase,0.00,159.43,USD,1.0000,159.43,true
+JE-20260796,2026-04-07,2000,Accounts Payable,Operations,Invoice payment,0.00,4903.53,CAD,0.7300,3579.58,false
+JE-20261095,2026-04-07,4000,Product Revenue,Finance,Payroll run,0.00,1313.89,USD,1.0000,1313.89,true
+JE-20261197,2026-04-07,6200,Rent Expense,HR,Asset purchase,2537.44,0.00,USD,1.0000,2537.44,true
+JE-20261448,2026-04-07,1000,Cash,HR,Refund,2767.73,0.00,USD,1.0000,2767.73,true
+JE-20260071,2026-04-08,2000,Accounts Payable,Operations,Invoice payment,0.00,2319.27,USD,1.0000,2319.27,false
+JE-20260554,2026-04-08,6400,Travel Expense,Finance,Refund,2132.04,0.00,USD,1.0000,2132.04,false
+JE-20261249,2026-04-08,6300,Software Subscriptions,Finance,Vendor bill,3892.35,0.00,CAD,0.7300,2841.42,true
+JE-20260270,2026-04-09,1000,Cash,Finance,Asset purchase,221.45,0.00,CAD,0.7300,161.66,true
+JE-20260408,2026-04-09,4000,Product Revenue,HR,Payroll run,290.35,0.00,GBP,1.2700,368.74,true
+JE-20260865,2026-04-09,2000,Accounts Payable,Sales,Monthly accrual,0.00,466.69,EUR,1.0800,504.03,true
+JE-20261059,2026-04-09,6400,Travel Expense,Marketing,Subscription renewal,779.04,0.00,USD,1.0000,779.04,false
+JE-20261295,2026-04-09,4000,Product Revenue,Finance,Payroll run,0.00,274.53,USD,1.0000,274.53,false
+JE-20261329,2026-04-09,2000,Accounts Payable,Sales,Invoice payment,0.00,2155.31,CAD,0.7300,1573.38,true
+JE-20261402,2026-04-09,1100,Accounts Receivable,Engineering,Subscription renewal,1486.98,0.00,CAD,0.7300,1085.50,true
+JE-20260086,2026-04-10,6100,Payroll Expense,Sales,Refund,1037.19,0.00,USD,1.0000,1037.19,true
+JE-20260168,2026-04-10,1500,Equipment,Engineering,Payroll run,1594.04,0.00,USD,1.0000,1594.04,false
+JE-20260749,2026-04-10,6300,Software Subscriptions,Finance,Monthly accrual,421.26,0.00,USD,1.0000,421.26,false
+JE-20260925,2026-04-10,1000,Cash,Finance,Refund,456.31,0.00,USD,1.0000,456.31,true
+JE-20261319,2026-04-10,1500,Equipment,HR,Subscription renewal,2168.29,0.00,USD,1.0000,2168.29,true
+JE-20260077,2026-04-11,4100,Service Revenue,Sales,Refund,0.00,1069.61,GBP,1.2700,1358.40,true
+JE-20260252,2026-04-11,4100,Service Revenue,Finance,Refund,516.96,0.00,CAD,0.7300,377.38,true
+JE-20260276,2026-04-11,6100,Payroll Expense,Operations,Subscription renewal,191.74,0.00,USD,1.0000,191.74,false
+JE-20260523,2026-04-11,1500,Equipment,Sales,Payroll run,191.91,0.00,USD,1.0000,191.91,false
+JE-20261027,2026-04-11,6300,Software Subscriptions,Finance,Subscription renewal,756.57,0.00,USD,1.0000,756.57,false
+JE-20261284,2026-04-11,1100,Accounts Receivable,Operations,Refund,345.32,0.00,USD,1.0000,345.32,false
+JE-20261310,2026-04-11,1100,Accounts Receivable,Sales,Expense report,1233.52,0.00,USD,1.0000,1233.52,true
+JE-20260082,2026-04-12,1500,Equipment,Engineering,Payroll run,6385.70,0.00,GBP,1.2700,8109.84,true
+JE-20260552,2026-04-12,4000,Product Revenue,Sales,Invoice payment,0.00,798.21,EUR,1.0800,862.07,false
+JE-20260628,2026-04-12,6400,Travel Expense,Operations,Invoice payment,232.13,0.00,USD,1.0000,232.13,false
+JE-20260728,2026-04-12,1500,Equipment,Operations,Refund,334.37,0.00,GBP,1.2700,424.65,true
+JE-20260389,2026-04-13,1100,Accounts Receivable,Engineering,Payroll run,100.55,0.00,CAD,0.7300,73.40,true
+JE-20260722,2026-04-13,6300,Software Subscriptions,Marketing,Vendor bill,532.44,0.00,USD,1.0000,532.44,false
+JE-20260743,2026-04-13,2000,Accounts Payable,Sales,Vendor bill,0.00,1111.55,GBP,1.2700,1411.67,true
+JE-20261094,2026-04-13,6300,Software Subscriptions,Sales,Monthly accrual,642.58,0.00,EUR,1.0800,693.99,false
+JE-20261168,2026-04-13,6400,Travel Expense,Engineering,Refund,1348.31,0.00,USD,1.0000,1348.31,true
+JE-20261493,2026-04-13,4000,Product Revenue,Finance,Monthly accrual,0.00,448.44,USD,1.0000,448.44,true
+JE-20260539,2026-04-14,4000,Product Revenue,Finance,Asset purchase,0.00,2597.77,EUR,1.0800,2805.59,true
+JE-20261031,2026-04-14,5000,Cost of Goods Sold,Finance,Subscription renewal,834.15,0.00,USD,1.0000,834.15,false
+JE-20261144,2026-04-14,2000,Accounts Payable,HR,Invoice payment,0.00,4978.33,USD,1.0000,4978.33,true
+JE-20260976,2026-04-15,4000,Product Revenue,Sales,Vendor bill,0.00,3468.81,GBP,1.2700,4405.39,false
+JE-20261216,2026-04-15,4100,Service Revenue,Sales,Expense report,0.00,1180.03,GBP,1.2700,1498.64,true
+JE-20261364,2026-04-15,1100,Accounts Receivable,HR,Subscription renewal,6066.34,0.00,GBP,1.2700,7704.25,true
+JE-20261391,2026-04-15,1100,Accounts Receivable,Sales,Subscription renewal,827.42,0.00,USD,1.0000,827.42,false
+JE-20261364,2026-04-15,1100,Accounts Receivable,HR,Subscription renewal,6066.34,0.00,GBP,1.2700,7704.25,true
+JE-20260589,2026-04-16,6300,Software Subscriptions,Operations,Expense report,450.84,0.00,USD,1.0000,450.84,true
+JE-20261365,2026-04-17,2000,Accounts Payable,Engineering,Monthly accrual,0.00,680.57,GBP,1.2700,864.32,true
+JE-20260019,2026-04-18,1100,Accounts Receivable,Marketing,Payroll run,1504.76,0.00,USD,1.0000,1504.76,true
+JE-20260353,2026-04-18,6100,Payroll Expense,HR,Refund,277.72,0.00,CAD,0.7300,202.74,true
+JE-20260454,2026-04-18,6100,Payroll Expense,Engineering,Subscription renewal,648.13,0.00,CAD,0.7300,473.13,false
+JE-20261162,2026-04-18,1100,Accounts Receivable,Sales,Invoice payment,490.05,0.00,GBP,1.2700,622.36,false
+JE-20261434,2026-04-18,6200,Rent Expense,Marketing,Asset purchase,0.00,2923.75,GBP,1.2700,3713.16,false
+JE-20260234,2026-04-19,4100,Service Revenue,Finance,Monthly accrual,0.00,2051.88,USD,1.0000,2051.88,true
+JE-20260574,2026-04-19,1100,Accounts Receivable,Sales,Subscription renewal,292.40,0.00,USD,1.0000,292.40,false
+JE-20260528,2026-04-20,6200,Rent Expense,Operations,Payroll run,458.93,0.00,USD,1.0000,458.93,true
+JE-20260639,2026-04-20,6400,Travel Expense,Marketing,Asset purchase,953.27,0.00,GBP,1.2700,1210.65,false
+JE-20260758,2026-04-20,1000,Cash,HR,Asset purchase,1910.82,0.00,EUR,1.0800,2063.69,false
+JE-20260918,2026-04-21,1100,Accounts Receivable,Finance,Invoice payment,48.18,0.00,CAD,0.7300,35.17,true
+JE-20261205,2026-04-21,2000,Accounts Payable,Operations,Subscription renewal,0.00,416.40,GBP,1.2700,528.83,true
+JE-20260165,2026-04-22,6300,Software Subscriptions,Operations,Payroll run,212.26,0.00,USD,1.0000,212.26,true
+JE-20260421,2026-04-22,5000,Cost of Goods Sold,Sales,Payroll run,159.33,0.00,USD,1.0000,159.33,true
+JE-20260656,2026-04-22,4100,Service Revenue,HR,Payroll run,0.00,486.87,GBP,1.2700,618.32,false
+JE-20260379,2026-04-23,2000,Accounts Payable,Finance,Expense report,1024.91,0.00,EUR,1.0800,1106.90,true
+JE-20260355,2026-04-24,1100,Accounts Receivable,Marketing,Subscription renewal,3591.34,0.00,GBP,1.2700,4561.00,false
+JE-20260672,2026-04-24,1000,Cash,Engineering,Refund,353.07,0.00,GBP,1.2700,448.40,true
+JE-20260707,2026-04-24,4100,Service Revenue,HR,Payroll run,0.00,516.30,EUR,1.0800,557.60,true
+JE-20261022,2026-04-24,4000,Product Revenue,Engineering,Monthly accrual,171.94,0.00,CAD,0.7300,125.52,true
+JE-20261116,2026-04-24,6200,Rent Expense,Engineering,Refund,3668.24,0.00,USD,1.0000,3668.24,true
+JE-20260386,2026-04-25,4100,Service Revenue,Operations,Subscription renewal,0.00,320.86,GBP,1.2700,407.49,false
+JE-20260436,2026-04-25,6200,Rent Expense,Operations,Subscription renewal,0.00,525.73,USD,1.0000,525.73,true
+JE-20261278,2026-04-25,6100,Payroll Expense,HR,Asset purchase,983.20,0.00,USD,1.0000,983.20,true
+JE-20261308,2026-04-25,5000,Cost of Goods Sold,Sales,Payroll run,2492.08,0.00,CAD,0.7300,1819.22,true
+JE-20260647,2026-04-26,6200,Rent Expense,Operations,Invoice payment,269.57,0.00,CAD,0.7300,196.79,true
+JE-20260191,2026-04-27,4100,Service Revenue,Marketing,Subscription renewal,0.00,649.73,USD,1.0000,649.73,true
+JE-20260397,2026-04-27,1000,Cash,Sales,Refund,1587.53,0.00,USD,1.0000,1587.53,true
+JE-20260409,2026-04-27,1000,Cash,Engineering,Refund,789.64,0.00,USD,1.0000,789.64,true
+JE-20261397,2026-04-27,6300,Software Subscriptions,HR,Vendor bill,382.95,0.00,EUR,1.0800,413.59,true
+JE-20261439,2026-04-27,1500,Equipment,Sales,Vendor bill,1328.84,0.00,CAD,0.7300,970.05,false
+JE-20260420,2026-04-28,1500,Equipment,HR,Invoice payment,910.02,0.00,USD,1.0000,910.02,true
+JE-20260448,2026-04-28,2000,Accounts Payable,HR,Vendor bill,935.71,0.00,USD,1.0000,935.71,true
+JE-20261377,2026-04-28,5000,Cost of Goods Sold,Marketing,Refund,274.60,0.00,GBP,1.2700,348.74,false
+JE-20260231,2026-04-29,6400,Travel Expense,Marketing,Vendor bill,2699.24,0.00,USD,1.0000,2699.24,false
+JE-20260269,2026-04-29,5000,Cost of Goods Sold,Sales,Refund,1460.72,0.00,USD,1.0000,1460.72,false
+JE-20260983,2026-04-29,2000,Accounts Payable,Finance,Asset purchase,0.00,806.27,USD,1.0000,806.27,false
+JE-20260934,2026-04-30,6300,Software Subscriptions,HR,Subscription renewal,2129.14,0.00,EUR,1.0800,2299.47,false
+JE-20261003,2026-04-30,1500,Equipment,Finance,Monthly accrual,483.15,0.00,GBP,1.2700,613.60,true
+JE-20261040,2026-04-30,4000,Product Revenue,Operations,Payroll run,0.00,411.88,USD,1.0000,411.88,true
+JE-20261485,2026-04-30,6200,Rent Expense,Sales,Expense report,1248.55,0.00,USD,1.0000,1248.55,true
+JE-20260052,2026-05-01,4000,Product Revenue,Marketing,Vendor bill,0.00,328.95,USD,1.0000,328.95,true
+JE-20260067,2026-05-01,4100,Service Revenue,Engineering,Monthly accrual,0.00,20.84,GBP,1.2700,26.47,false
+JE-20260401,2026-05-01,4000,Product Revenue,Marketing,Asset purchase,0.00,2689.56,USD,1.0000,2689.56,false
+JE-20261112,2026-05-01,5000,Cost of Goods Sold,Marketing,Payroll run,0.00,469.82,GBP,1.2700,596.67,true
+JE-20261290,2026-05-01,4100,Service Revenue,Finance,Vendor bill,0.00,581.83,GBP,1.2700,738.92,true
+JE-20260907,2026-05-02,1100,Accounts Receivable,Finance,Asset purchase,6345.77,0.00,USD,1.0000,6345.77,true
+JE-20260590,2026-05-03,1100,Accounts Receivable,Engineering,Refund,207.96,0.00,USD,1.0000,207.96,true
+JE-20261311,2026-05-03,6300,Software Subscriptions,Sales,Vendor bill,208.89,0.00,GBP,1.2700,265.29,false
+JE-20260027,2026-05-04,2000,Accounts Payable,Engineering,Subscription renewal,0.00,591.30,USD,1.0000,591.30,true
+JE-20260293,2026-05-04,1100,Accounts Receivable,Finance,Refund,442.04,0.00,GBP,1.2700,561.39,false
+JE-20260374,2026-05-04,5000,Cost of Goods Sold,Engineering,Asset purchase,1034.97,0.00,USD,1.0000,1034.97,true
+JE-20260705,2026-05-04,1000,Cash,Engineering,Subscription renewal,3073.41,0.00,EUR,1.0800,3319.28,true
+JE-20261105,2026-05-04,1000,Cash,HR,Refund,4217.61,0.00,USD,1.0000,4217.61,true
+JE-20261372,2026-05-04,4000,Product Revenue,HR,Invoice payment,0.00,587.42,USD,1.0000,587.42,false
+JE-20260184,2026-05-05,1500,Equipment,HR,Vendor bill,2161.23,0.00,CAD,0.7300,1577.70,false
+JE-20260740,2026-05-05,1500,Equipment,Marketing,Payroll run,177.30,0.00,GBP,1.2700,225.17,true
+JE-20260037,2026-05-06,5000,Cost of Goods Sold,Sales,Expense report,1797.72,0.00,EUR,1.0800,1941.54,true
+JE-20260345,2026-05-06,4100,Service Revenue,HR,Subscription renewal,0.00,160.66,USD,1.0000,160.66,true
+JE-20260685,2026-05-06,6200,Rent Expense,Marketing,Vendor bill,511.78,0.00,USD,1.0000,511.78,true
+JE-20260859,2026-05-06,6300,Software Subscriptions,Sales,Monthly accrual,5121.54,0.00,CAD,0.7300,3738.72,true
+JE-20260173,2026-05-07,2000,Accounts Payable,Engineering,Monthly accrual,0.00,1804.47,USD,1.0000,1804.47,false
+JE-20260246,2026-05-07,6400,Travel Expense,Engineering,Vendor bill,643.43,0.00,EUR,1.0800,694.90,false
+JE-20260399,2026-05-07,6100,Payroll Expense,Marketing,Invoice payment,391.42,0.00,USD,1.0000,391.42,true
+JE-20260887,2026-05-07,5000,Cost of Goods Sold,Operations,Asset purchase,379.76,0.00,USD,1.0000,379.76,true
+JE-20261017,2026-05-07,4100,Service Revenue,Operations,Payroll run,94.30,0.00,GBP,1.2700,119.76,true
+JE-20261156,2026-05-07,6300,Software Subscriptions,Engineering,Payroll run,1064.80,0.00,CAD,0.7300,777.30,true
+JE-20260065,2026-05-08,1100,Accounts Receivable,Sales,Subscription renewal,591.14,0.00,EUR,1.0800,638.43,true
+JE-20260623,2026-05-08,2000,Accounts Payable,Sales,Refund,0.00,2758.50,USD,1.0000,2758.50,true
+JE-20260860,2026-05-08,1500,Equipment,Operations,Expense report,3887.16,0.00,USD,1.0000,3887.16,true
+JE-20260980,2026-05-08,1100,Accounts Receivable,Finance,Invoice payment,369.02,0.00,GBP,1.2700,468.66,true
+JE-20261131,2026-05-08,4000,Product Revenue,Finance,Monthly accrual,59.25,0.00,CAD,0.7300,43.25,true
+JE-20261134,2026-05-08,1000,Cash,Operations,Invoice payment,0.00,89.20,USD,1.0000,89.20,true
+JE-20260107,2026-05-09,6200,Rent Expense,Marketing,Refund,0.00,128.52,USD,1.0000,128.52,true
+JE-20260762,2026-05-09,6100,Payroll Expense,Sales,Expense report,0.00,2795.67,CAD,0.7300,2040.84,true
+JE-20261025,2026-05-09,5000,Cost of Goods Sold,HR,Invoice payment,351.67,0.00,EUR,1.0800,379.80,true
+JE-20261320,2026-05-09,1000,Cash,HR,Refund,1195.60,0.00,USD,1.0000,1195.60,true
+JE-20261495,2026-05-09,6200,Rent Expense,Marketing,Expense report,852.14,0.00,USD,1.0000,852.14,true
+JE-20260224,2026-05-10,1100,Accounts Receivable,HR,Monthly accrual,1066.04,0.00,CAD,0.7300,778.21,true
+JE-20260361,2026-05-10,1500,Equipment,Marketing,Refund,0.00,2330.77,GBP,1.2700,2960.08,true
+JE-20260603,2026-05-10,4100,Service Revenue,Operations,Asset purchase,0.00,883.46,USD,1.0000,883.46,true
+JE-20260723,2026-05-10,1100,Accounts Receivable,Sales,Refund,407.02,0.00,USD,1.0000,407.02,false
+JE-20260927,2026-05-10,4100,Service Revenue,Engineering,Payroll run,116.03,0.00,EUR,1.0800,125.31,true
+JE-20261041,2026-05-10,4000,Product Revenue,Sales,Invoice payment,339.16,0.00,USD,1.0000,339.16,true
+JE-20261159,2026-05-10,6300,Software Subscriptions,Finance,Vendor bill,587.66,0.00,USD,1.0000,587.66,true
+JE-20261199,2026-05-10,1100,Accounts Receivable,HR,Asset purchase,1265.81,0.00,USD,1.0000,1265.81,true
+JE-20261231,2026-05-10,1500,Equipment,Finance,Asset purchase,100.78,0.00,USD,1.0000,100.78,false
+JE-20261226,2026-05-11,4100,Service Revenue,Operations,Monthly accrual,0.00,154.15,CAD,0.7300,112.53,true
+JE-20260548,2026-05-12,1500,Equipment,Engineering,Payroll run,0.00,942.39,USD,1.0000,942.39,false
+JE-20260605,2026-05-12,4100,Service Revenue,Sales,Monthly accrual,0.00,1501.90,GBP,1.2700,1907.41,true
+JE-20260641,2026-05-12,6300,Software Subscriptions,HR,Expense report,552.03,0.00,CAD,0.7300,402.98,true
+JE-20260774,2026-05-12,1500,Equipment,Finance,Expense report,1270.60,0.00,USD,1.0000,1270.60,false
+JE-20260834,2026-05-12,1100,Accounts Receivable,Operations,Monthly accrual,4184.50,0.00,USD,1.0000,4184.50,true
+JE-20261305,2026-05-12,6400,Travel Expense,,Subscription renewal,1102.86,0.00,CAD,0.7300,805.09,true
+JE-20260416,2026-05-13,1100,Accounts Receivable,Engineering,Refund,497.29,0.00,USD,1.0000,497.29,true
+JE-20260490,2026-05-13,6100,Payroll Expense,Operations,Expense report,2308.38,0.00,GBP,1.2700,2931.64,true
+JE-20260842,2026-05-13,4100,Service Revenue,Engineering,Subscription renewal,0.00,1197.40,USD,1.0000,1197.40,true
+JE-20260349,2026-05-14,6200,Rent Expense,Operations,Monthly accrual,520.73,0.00,GBP,1.2700,661.33,false
+JE-20260022,2026-05-15,6400,Travel Expense,Finance,Subscription renewal,126.51,0.00,CAD,0.7300,92.35,false
+JE-20260222,2026-05-15,4100,Service Revenue,HR,Payroll run,0.00,197.51,CAD,0.7300,144.18,true
+JE-20260281,2026-05-15,6300,Software Subscriptions,Marketing,Asset purchase,657.72,0.00,GBP,1.2700,835.30,true
+JE-20260372,2026-05-15,6100,Payroll Expense,Engineering,Expense report,825.29,0.00,USD,1.0000,825.29,true
+JE-20260440,2026-05-15,1000,Cash,Engineering,Expense report,6913.62,0.00,USD,1.0000,6913.62,false
+JE-20260048,2026-05-16,6200,Rent Expense,Engineering,Asset purchase,2137.79,0.00,CAD,0.7300,1560.59,true
+JE-20260102,2026-05-16,4100,Service Revenue,Sales,Subscription renewal,0.00,2014.98,USD,1.0000,2014.98,true
+JE-20260895,2026-05-16,1500,Equipment,Sales,Monthly accrual,130.88,0.00,CAD,0.7300,95.54,false
+JE-20261217,2026-05-16,6100,Payroll Expense,Finance,Monthly accrual,180.61,0.00,EUR,1.0800,195.06,true
+JE-20261274,2026-05-16,1100,Accounts Receivable,Marketing,Invoice payment,460.87,0.00,USD,1.0000,460.87,true
+JE-20261354,2026-05-16,2000,Accounts Payable,HR,Refund,0.00,3459.61,USD,1.0000,3459.61,false
+JE-20260909,2026-05-17,6100,Payroll Expense,Operations,Payroll run,3071.64,0.00,USD,1.0000,3071.64,true
+JE-20261221,2026-05-17,6200,Rent Expense,Finance,Payroll run,284.25,0.00,EUR,1.0800,306.99,false
+JE-20261490,2026-05-17,1500,Equipment,Sales,Asset purchase,313.32,0.00,USD,1.0000,313.32,false
+JE-20260718,2026-05-18,1000,Cash,Marketing,Invoice payment,0.00,151.28,USD,1.0000,151.28,true
+JE-20260822,2026-05-18,4100,Service Revenue,Finance,Refund,0.00,578.80,USD,1.0000,578.80,true
+JE-20260235,2026-05-19,4000,Product Revenue,Engineering,Asset purchase,0.00,1137.48,GBP,1.2700,1444.60,true
+JE-20261101,2026-05-19,4000,Product Revenue,Operations,Refund,0.00,150.87,USD,1.0000,150.87,true
+JE-20260142,2026-05-20,6300,Software Subscriptions,Sales,Invoice payment,439.49,0.00,USD,1.0000,439.49,true
+JE-20260253,2026-05-20,1500,Equipment,Operations,Subscription renewal,1315.15,0.00,CAD,0.7300,960.06,false
+JE-20260346,2026-05-20,4100,Service Revenue,Sales,Expense report,0.00,2220.24,USD,1.0000,2220.24,true
+JE-20260485,2026-05-20,4100,Service Revenue,Marketing,Vendor bill,0.00,2506.83,USD,1.0000,2506.83,true
+JE-20260754,2026-05-21,1500,Equipment,Sales,Asset purchase,80.21,0.00,USD,1.0000,80.21,true
+JE-20260785,2026-05-21,5000,Cost of Goods Sold,Marketing,Subscription renewal,0.00,3088.27,USD,1.0000,3088.27,false
+JE-20261431,2026-05-21,6400,Travel Expense,Operations,Refund,215.94,0.00,GBP,1.2700,274.24,true
+JE-20260092,2026-05-22,6100,Payroll Expense,HR,Invoice payment,865.88,0.00,USD,1.0000,865.88,false
+JE-20260514,2026-05-22,1000,Cash,Engineering,Monthly accrual,0.00,340.68,EUR,1.0800,367.93,true
+JE-20260923,2026-05-22,4000,Product Revenue,Engineering,Invoice payment,0.00,1003.66,USD,1.0000,1003.66,false
+JE-20261238,2026-05-22,1100,Accounts Receivable,HR,Asset purchase,1544.38,0.00,GBP,1.2700,1961.36,true
+JE-20261304,2026-05-22,6400,Travel Expense,HR,Expense report,211.80,0.00,USD,1.0000,211.80,true
+JE-20260654,2026-05-23,6200,Rent Expense,Marketing,Monthly accrual,775.10,0.00,USD,1.0000,775.10,true
+JE-20260825,2026-05-23,5000,Cost of Goods Sold,Operations,Invoice payment,284.86,0.00,USD,1.0000,284.86,false
+JE-20261179,2026-05-23,5000,Cost of Goods Sold,Engineering,Invoice payment,463.96,0.00,USD,1.0000,463.96,true
+JE-20261469,2026-05-23,6200,Rent Expense,Sales,Refund,327.04,0.00,CAD,0.7300,238.74,true
+JE-20260212,2026-05-24,6100,Payroll Expense,Operations,Vendor bill,469.16,0.00,CAD,0.7300,342.49,false
+JE-20260264,2026-05-24,4100,Service Revenue,Marketing,Asset purchase,0.00,268.38,EUR,1.0800,289.85,false
+JE-20260564,2026-05-24,2000,Accounts Payable,Engineering,Monthly accrual,700.06,0.00,GBP,1.2700,889.08,false
+JE-20261076,2026-05-24,4100,Service Revenue,Marketing,Payroll run,0.00,959.65,USD,1.0000,959.65,false
+JE-20261272,2026-05-24,5000,Cost of Goods Sold,Finance,Vendor bill,0.00,321.52,USD,1.0000,321.52,true
+JE-20260429,2026-05-25,2000,Accounts Payable,Marketing,Monthly accrual,1335.13,0.00,USD,1.0000,1335.13,true
+JE-20261113,2026-05-25,1500,Equipment,HR,Monthly accrual,1405.38,0.00,USD,1.0000,1405.38,true
+JE-20261252,2026-05-25,4100,Service Revenue,Sales,Asset purchase,0.00,502.71,USD,1.0000,502.71,true
+JE-20260095,2026-05-26,6300,Software Subscriptions,Engineering,Subscription renewal,270.07,0.00,USD,1.0000,270.07,true
+JE-20260621,2026-05-26,6400,Travel Expense,Marketing,Refund,759.17,0.00,CAD,0.7300,554.19,true
+JE-20260844,2026-05-26,5000,Cost of Goods Sold,Engineering,Monthly accrual,451.08,0.00,GBP,1.2700,572.87,false
+JE-20260981,2026-05-26,6400,Travel Expense,Operations,Refund,0.00,225.44,CAD,0.7300,164.57,true
+JE-20261334,2026-05-26,6100,Payroll Expense,Sales,Monthly accrual,787.15,0.00,CAD,0.7300,574.62,false
+JE-20260000,2026-05-27,1500,Equipment,Operations,Vendor bill,1103.43,0.00,CAD,0.7300,805.50,false
+JE-20260308,2026-05-27,2000,Accounts Payable,Sales,Payroll run,0.00,4477.74,GBP,1.2700,5686.73,true
+JE-20261127,2026-05-27,1500,Equipment,Engineering,Asset purchase,507.59,0.00,USD,1.0000,507.59,false
+JE-20261257,2026-05-27,1500,Equipment,Engineering,Refund,2000.84,0.00,GBP,1.2700,2541.07,false
+JE-20261270,2026-05-27,4000,Product Revenue,Finance,Refund,0.00,4807.27,USD,1.0000,4807.27,true
+JE-20260004,2026-05-28,4000,Product Revenue,Finance,Subscription renewal,0.00,271.83,USD,1.0000,271.83,false
+JE-20260032,2026-05-28,1000,Cash,HR,Vendor bill,3358.21,0.00,USD,1.0000,3358.21,false
+JE-20260134,2026-05-28,4100,Service Revenue,Sales,Payroll run,0.00,1430.82,USD,1.0000,1430.82,true
+JE-20260208,2026-05-28,1500,Equipment,HR,Expense report,2158.79,0.00,CAD,0.7300,1575.92,true
+JE-20260896,2026-05-28,1500,Equipment,HR,Vendor bill,951.05,0.00,USD,1.0000,951.05,false
+JE-20260954,2026-05-28,4100,Service Revenue,Finance,Refund,0.00,1612.19,CAD,0.7300,1176.90,false
+JE-20261053,2026-05-28,6100,Payroll Expense,HR,Asset purchase,177.32,0.00,EUR,1.0800,191.51,false
+JE-20260841,2026-05-29,1100,Accounts Receivable,HR,Refund,0.00,330.74,EUR,1.0800,357.20,true
+JE-20261297,2026-05-29,2000,Accounts Payable,Marketing,Monthly accrual,0.00,392.55,USD,1.0000,392.55,true
+JE-20260177,2026-05-30,4000,Product Revenue,Finance,Invoice payment,652.33,0.00,USD,1.0000,652.33,true
+JE-20260250,2026-05-30,2000,Accounts Payable,Finance,Vendor bill,0.00,570.46,EUR,1.0800,616.10,true
+JE-20260378,2026-05-30,6200,Rent Expense,Operations,Monthly accrual,642.76,0.00,EUR,1.0800,694.18,true
+JE-20260670,2026-05-30,6300,Software Subscriptions,Sales,Invoice payment,256.37,0.00,GBP,1.2700,325.59,false
+JE-20260975,2026-05-30,2000,Accounts Payable,HR,Expense report,0.00,2142.70,CAD,0.7300,1564.17,true
+JE-20261034,2026-05-30,6100,Payroll Expense,Sales,Payroll run,196.35,0.00,EUR,1.0800,212.06,true
+JE-20260581,2026-05-31,4000,Product Revenue,Engineering,Payroll run,0.00,383.82,GBP,1.2700,487.45,true
+JE-20260693,2026-05-31,6400,Travel Expense,Sales,Payroll run,137.87,0.00,CAD,0.7300,100.65,false
+JE-20260986,2026-05-31,4000,Product Revenue,Operations,Monthly accrual,0.00,283.80,CAD,0.7300,207.17,false
+JE-20261300,2026-05-31,1100,Accounts Receivable,HR,Invoice payment,243.67,0.00,EUR,1.0800,263.16,true
+JE-20261457,2026-05-31,4100,Service Revenue,Marketing,Refund,0.00,1036.30,USD,1.0000,1036.30,true
+JE-20261475,2026-05-31,6300,Software Subscriptions,Marketing,Invoice payment,1424.08,0.00,USD,1.0000,1424.08,false
+JE-20260462,2026-06-01,1100,Accounts Receivable,Operations,Expense report,3349.89,0.00,USD,1.0000,3349.89,true
+JE-20261186,2026-06-01,6200,Rent Expense,Marketing,Asset purchase,89.99,0.00,CAD,0.7300,65.69,true
+JE-20260332,2026-06-02,6400,Travel Expense,Sales,Asset purchase,231.97,0.00,GBP,1.2700,294.60,false
+JE-20260277,2026-06-03,4100,Service Revenue,Sales,Asset purchase,0.00,50.39,EUR,1.0800,54.42,true
+JE-20260298,2026-06-03,2000,Accounts Payable,Marketing,Invoice payment,379.40,0.00,USD,1.0000,379.40,false
+JE-20260968,2026-06-03,6300,Software Subscriptions,Marketing,Asset purchase,1295.77,0.00,USD,1.0000,1295.77,false
+JE-20260233,2026-06-04,6300,Software Subscriptions,HR,Payroll run,80.80,0.00,USD,1.0000,80.80,true
+JE-20261225,2026-06-04,4100,Service Revenue,Sales,Asset purchase,0.00,1922.86,USD,1.0000,1922.86,true
+JE-20261235,2026-06-04,2000,Accounts Payable,Marketing,Vendor bill,0.00,955.06,EUR,1.0800,1031.46,true
+JE-20261369,2026-06-04,6200,Rent Expense,HR,Vendor bill,2977.71,0.00,EUR,1.0800,3215.93,false
+JE-20261436,2026-06-04,1000,Cash,HR,Subscription renewal,3589.43,0.00,USD,1.0000,3589.43,false
+JE-20261452,2026-06-04,1100,Accounts Receivable,Engineering,Monthly accrual,0.00,980.93,CAD,0.7300,716.08,true
+JE-20260020,2026-06-05,4000,Product Revenue,Engineering,Refund,269.02,0.00,USD,1.0000,269.02,true
+JE-20260410,2026-06-05,1000,Cash,Operations,Asset purchase,299.44,0.00,CAD,0.7300,218.59,false
+JE-20260905,2026-06-05,6100,Payroll Expense,HR,Subscription renewal,3780.50,0.00,USD,1.0000,3780.50,true
+JE-20260922,2026-06-05,4000,Product Revenue,Marketing,Invoice payment,0.00,972.29,USD,1.0000,972.29,true
+JE-20260970,2026-06-05,6400,Travel Expense,HR,Vendor bill,695.60,0.00,EUR,1.0800,751.25,true
+JE-20260480,2026-06-06,1000,Cash,Finance,Monthly accrual,364.69,0.00,GBP,1.2700,463.16,true
+JE-20260128,2026-06-07,4100,Service Revenue,Operations,Asset purchase,0.00,617.27,USD,1.0000,617.27,true
+JE-20260453,2026-06-07,6400,Travel Expense,Marketing,Payroll run,933.42,0.00,EUR,1.0800,1008.09,false
+JE-20260509,2026-06-07,6400,Travel Expense,Marketing,Invoice payment,1531.30,0.00,GBP,1.2700,1944.75,true
+JE-20260702,2026-06-08,4000,Product Revenue,Sales,Asset purchase,0.00,613.93,GBP,1.2700,779.69,true
+JE-20260857,2026-06-08,1500,Equipment,Sales,Expense report,59.56,0.00,GBP,1.2700,75.64,true
+JE-20260357,2026-06-09,4000,Product Revenue,Engineering,Monthly accrual,0.00,1334.84,USD,1.0000,1334.84,false
+JE-20260520,2026-06-09,4000,Product Revenue,Finance,Vendor bill,0.00,638.18,GBP,1.2700,810.49,true
+JE-20260683,2026-06-09,4000,Product Revenue,Marketing,Monthly accrual,0.00,238.46,EUR,1.0800,257.54,true
+JE-20260830,2026-06-09,1000,Cash,Finance,Invoice payment,278.62,0.00,USD,1.0000,278.62,true
+JE-20260850,2026-06-09,4000,Product Revenue,Sales,Subscription renewal,946.79,0.00,CAD,0.7300,691.16,true
+JE-20260215,2026-06-11,1000,Cash,Operations,Subscription renewal,99.03,0.00,CAD,0.7300,72.29,true
+JE-20260695,2026-06-11,1100,Accounts Receivable,Marketing,Asset purchase,373.72,0.00,CAD,0.7300,272.82,true
+JE-20261248,2026-06-11,4000,Product Revenue,Marketing,Subscription renewal,0.00,698.66,CAD,0.7300,510.02,true
+JE-20260138,2026-06-12,4100,Service Revenue,Engineering,Payroll run,0.00,800.43,GBP,1.2700,1016.55,false
+JE-20260444,2026-06-12,6100,Payroll Expense,Sales,Expense report,0.00,552.80,CAD,0.7300,403.54,true
+JE-20260470,2026-06-12,6100,Payroll Expense,Marketing,Monthly accrual,574.36,0.00,USD,1.0000,574.36,true
+JE-20260866,2026-06-12,6400,Travel Expense,Engineering,Subscription renewal,1820.21,0.00,GBP,1.2700,2311.67,true
+JE-20260872,2026-06-12,6400,Travel Expense,Engineering,Monthly accrual,802.65,0.00,USD,1.0000,802.65,true
+JE-20261353,2026-06-12,1500,Equipment,Finance,Monthly accrual,176.48,0.00,USD,1.0000,176.48,true
+JE-20261472,2026-06-12,4100,Service Revenue,Sales,Monthly accrual,0.00,599.35,CAD,0.7300,437.53,false
+JE-20260489,2026-06-13,1100,Accounts Receivable,Finance,Payroll run,0.00,1857.69,GBP,1.2700,2359.27,false
+JE-20260517,2026-06-13,1500,Equipment,Marketing,Subscription renewal,245.61,0.00,USD,1.0000,245.61,true
+JE-20260879,2026-06-13,6100,Payroll Expense,HR,Payroll run,1260.16,0.00,USD,1.0000,1260.16,false
+JE-20260943,2026-06-13,6400,Travel Expense,Sales,Payroll run,4293.92,0.00,EUR,1.0800,4637.43,true
+JE-20261386,2026-06-13,1500,Equipment,Operations,Payroll run,0.00,3295.06,EUR,1.0800,3558.66,true
+JE-20261387,2026-06-13,4000,Product Revenue,Operations,Payroll run,0.00,196.66,USD,1.0000,196.66,true
+JE-20260376,2026-06-14,6100,Payroll Expense,Operations,Invoice payment,856.99,0.00,GBP,1.2700,1088.38,false
+JE-20261232,2026-06-14,4000,Product Revenue,Operations,Expense report,0.00,397.27,USD,1.0000,397.27,true
+JE-20261258,2026-06-14,6400,Travel Expense,HR,Asset purchase,1129.64,0.00,EUR,1.0800,1220.01,true
+JE-20261335,2026-06-14,6300,Software Subscriptions,Sales,Payroll run,151.69,0.00,USD,1.0000,151.69,false
+JE-20261406,2026-06-14,2000,Accounts Payable,Operations,Invoice payment,0.00,278.47,USD,1.0000,278.47,true
+JE-20261084,2026-06-15,5000,Cost of Goods Sold,HR,Subscription renewal,328.56,0.00,USD,1.0000,328.56,false
+JE-20261138,2026-06-15,6200,Rent Expense,Operations,Refund,243.19,0.00,USD,1.0000,243.19,true
+JE-20260617,2026-06-16,6100,Payroll Expense,Engineering,Expense report,5724.95,0.00,CAD,0.7300,4179.21,false
+JE-20261026,2026-06-16,6100,Payroll Expense,Marketing,Monthly accrual,0.00,570.76,USD,1.0000,570.76,true
+JE-20261192,2026-06-16,1100,Accounts Receivable,HR,Asset purchase,193.21,0.00,CAD,0.7300,141.04,true
+JE-20260254,2026-06-17,4000,Product Revenue,Operations,Refund,0.00,633.48,USD,1.0000,633.48,false
+JE-20260745,2026-06-17,1500,Equipment,Engineering,Subscription renewal,641.61,0.00,USD,1.0000,641.61,false
+JE-20261000,2026-06-17,6400,Travel Expense,HR,Payroll run,1265.09,0.00,CAD,0.7300,923.52,true
+JE-20260036,2026-06-18,6300,Software Subscriptions,Sales,Subscription renewal,336.82,0.00,USD,1.0000,336.82,true
+JE-20260189,2026-06-18,4000,Product Revenue,Finance,Expense report,0.00,219.31,CAD,0.7300,160.10,true
+JE-20260198,2026-06-18,1500,Equipment,Finance,Subscription renewal,0.00,769.09,USD,1.0000,769.09,true
+JE-20260275,2026-06-18,2000,Accounts Payable,Engineering,Payroll run,7757.91,0.00,EUR,1.0800,8378.54,true
+JE-20260536,2026-06-18,1500,Equipment,HR,Expense report,895.11,0.00,USD,1.0000,895.11,true
+JE-20260025,2026-06-19,1500,Equipment,Finance,Vendor bill,585.66,0.00,USD,1.0000,585.66,true
+JE-20260040,2026-06-19,6400,Travel Expense,Marketing,Payroll run,0.00,1761.56,USD,1.0000,1761.56,true
+JE-20260999,2026-06-19,4100,Service Revenue,Operations,Subscription renewal,0.00,447.71,USD,1.0000,447.71,true
+JE-20261345,2026-06-19,1500,Equipment,Sales,Invoice payment,772.73,0.00,USD,1.0000,772.73,true
+JE-20260111,2026-06-20,6400,Travel Expense,Finance,Vendor bill,1384.66,0.00,EUR,1.0800,1495.43,true
+JE-20260229,2026-06-20,6300,Software Subscriptions,HR,Subscription renewal,481.38,0.00,USD,1.0000,481.38,true
+JE-20260425,2026-06-20,4100,Service Revenue,Engineering,Expense report,0.00,129.10,USD,1.0000,129.10,true
+JE-20260431,2026-06-20,2000,Accounts Payable,Finance,Subscription renewal,612.66,0.00,CAD,0.7300,447.24,true
+JE-20260874,2026-06-20,1500,Equipment,Engineering,Refund,330.13,0.00,USD,1.0000,330.13,false
+JE-20260893,2026-06-20,5000,Cost of Goods Sold,Operations,Refund,289.95,0.00,USD,1.0000,289.95,true
+JE-20261346,2026-06-20,2000,Accounts Payable,Engineering,Monthly accrual,0.00,260.34,CAD,0.7300,190.05,false
+JE-20260533,2026-06-21,1000,Cash,Operations,Asset purchase,1031.36,0.00,EUR,1.0800,1113.87,false
+JE-20260799,2026-06-21,4100,Service Revenue,Sales,Payroll run,0.00,4634.39,EUR,1.0800,5005.14,true
+JE-20260936,2026-06-21,1000,Cash,Finance,Monthly accrual,1296.74,0.00,USD,1.0000,1296.74,true
+JE-20261368,2026-06-21,4100,Service Revenue,Finance,Monthly accrual,4766.81,0.00,GBP,1.2700,6053.85,true
+JE-20260302,2026-06-22,6100,Payroll Expense,Operations,Payroll run,1526.92,0.00,USD,1.0000,1526.92,false
+JE-20260541,2026-06-22,2000,Accounts Payable,Marketing,Vendor bill,0.00,1832.64,USD,1.0000,1832.64,true
+JE-20261359,2026-06-22,6100,Payroll Expense,Engineering,Payroll run,923.94,0.00,GBP,1.2700,1173.40,true
+JE-20261363,2026-06-22,4100,Service Revenue,Marketing,Refund,0.00,34.59,USD,1.0000,34.59,true
+JE-20260073,2026-06-23,2000,Accounts Payable,Engineering,Subscription renewal,0.00,1407.09,USD,1.0000,1407.09,true
+JE-20260465,2026-06-23,4100,Service Revenue,Sales,Monthly accrual,0.00,767.52,USD,1.0000,767.52,true
+JE-20260798,2026-06-23,1000,Cash,Finance,Payroll run,663.87,0.00,CAD,0.7300,484.63,true
+JE-20261313,2026-06-24,1500,Equipment,Engineering,Payroll run,722.99,0.00,EUR,1.0800,780.83,false
+JE-20261464,2026-06-24,6100,Payroll Expense,Finance,Invoice payment,583.09,0.00,USD,1.0000,583.09,false
+JE-20260278,2026-06-25,6300,Software Subscriptions,Engineering,Subscription renewal,1137.56,0.00,USD,1.0000,1137.56,false
+JE-20260967,2026-06-25,6300,Software Subscriptions,Finance,Expense report,1529.89,0.00,USD,1.0000,1529.89,false
+JE-20261218,2026-06-25,1100,Accounts Receivable,Sales,Payroll run,1762.98,0.00,USD,1.0000,1762.98,true
+JE-20261262,2026-06-25,5000,Cost of Goods Sold,HR,Subscription renewal,124.92,0.00,CAD,0.7300,91.19,false
+JE-20261414,2026-06-25,4000,Product Revenue,Engineering,Asset purchase,1225.71,0.00,USD,1.0000,1225.71,false
+JE-20260009,2026-06-26,1500,Equipment,Engineering,Expense report,484.08,0.00,USD,1.0000,484.08,true
+JE-20260319,2026-06-26,2000,Accounts Payable,Operations,Refund,0.00,489.69,USD,1.0000,489.69,false
+JE-20260455,2026-06-26,2000,Accounts Payable,HR,Asset purchase,0.00,4551.59,GBP,1.2700,5780.52,true
+JE-20261403,2026-06-26,6400,Travel Expense,Sales,Monthly accrual,0.00,915.02,USD,1.0000,915.02,false
+JE-20261486,2026-06-26,6200,Rent Expense,Operations,Asset purchase,807.03,0.00,USD,1.0000,807.03,false
+JE-20260325,2026-06-27,1100,Accounts Receivable,Marketing,Expense report,525.25,0.00,GBP,1.2700,667.07,true
+JE-20260502,2026-06-27,1100,Accounts Receivable,HR,Refund,0.00,372.50,USD,1.0000,372.50,true
+JE-20260697,2026-06-27,6200,Rent Expense,Operations,Expense report,184.10,0.00,GBP,1.2700,233.81,false
+JE-20261456,2026-06-27,2000,Accounts Payable,Operations,Monthly accrual,0.00,2864.78,EUR,1.0800,3093.96,true
+JE-20260364,2026-06-28,6100,Payroll Expense,HR,Invoice payment,2268.84,0.00,USD,1.0000,2268.84,true
+JE-20260452,2026-06-28,6100,Payroll Expense,Marketing,Invoice payment,336.72,0.00,USD,1.0000,336.72,true
+JE-20261437,2026-06-28,1100,Accounts Receivable,Finance,Expense report,1303.63,0.00,USD,1.0000,1303.63,false
+JE-20260334,2026-06-29,1100,Accounts Receivable,Sales,Subscription renewal,214.39,0.00,EUR,1.0800,231.54,false
+JE-20260365,2026-06-29,6400,Travel Expense,Operations,Expense report,493.20,0.00,CAD,0.7300,360.04,false
+JE-20260385,2026-06-29,6200,Rent Expense,Sales,Refund,0.00,185.77,USD,1.0000,185.77,true
+JE-20260600,2026-06-29,6300,Software Subscriptions,HR,Vendor bill,542.78,0.00,EUR,1.0800,586.20,true
+JE-20260733,2026-06-29,5000,Cost of Goods Sold,Operations,Expense report,3125.40,0.00,EUR,1.0800,3375.43,false
+JE-20261063,2026-06-29,6100,Payroll Expense,Marketing,Asset purchase,368.52,0.00,USD,1.0000,368.52,true
+JE-20261317,2026-06-29,4100,Service Revenue,Marketing,Monthly accrual,0.00,692.21,USD,1.0000,692.21,false
+JE-20260153,2026-06-30,1500,Equipment,Marketing,Subscription renewal,2167.86,0.00,EUR,1.0800,2341.29,false
+JE-20260657,2026-06-30,5000,Cost of Goods Sold,Engineering,Invoice payment,750.00,0.00,EUR,1.0800,810.00,false
+JE-20260709,2026-06-30,6400,Travel Expense,Marketing,Invoice payment,854.24,0.00,USD,1.0000,854.24,true
+JE-20261247,2026-06-30,6300,Software Subscriptions,Engineering,Vendor bill,0.00,2716.71,CAD,0.7300,1983.20,true
+JE-20260141,2026-07-01,6300,Software Subscriptions,Engineering,Refund,2804.86,0.00,GBP,1.2700,3562.17,false
+JE-20260309,2026-07-01,6100,Payroll Expense,Operations,Monthly accrual,0.00,1211.28,USD,1.0000,1211.28,false
+JE-20261420,2026-07-01,1000,Cash,Finance,Invoice payment,4434.23,0.00,EUR,1.0800,4788.97,false
+JE-20260161,2026-07-02,6100,Payroll Expense,HR,Invoice payment,7562.88,0.00,EUR,1.0800,8167.91,true
+JE-20260363,2026-07-02,1000,Cash,Finance,Payroll run,361.26,0.00,USD,1.0000,361.26,true
+JE-20261049,2026-07-02,2000,Accounts Payable,Engineering,Invoice payment,1122.92,0.00,GBP,1.2700,1426.11,true
+JE-20261360,2026-07-02,6300,Software Subscriptions,Sales,Monthly accrual,1886.88,0.00,CAD,0.7300,1377.42,true
+JE-20260176,2026-07-03,6200,Rent Expense,Marketing,Payroll run,419.99,0.00,CAD,0.7300,306.59,true
+JE-20260571,2026-07-03,1500,Equipment,Sales,Refund,2020.23,0.00,GBP,1.2700,2565.69,true
+JE-20260959,2026-07-03,6100,Payroll Expense,HR,Monthly accrual,276.08,0.00,CAD,0.7300,201.54,true
+JE-20261010,2026-07-03,6100,Payroll Expense,Finance,Refund,687.93,0.00,USD,1.0000,687.93,true
+JE-20261037,2026-07-03,6100,Payroll Expense,HR,Subscription renewal,243.81,0.00,GBP,1.2700,309.64,false
+JE-20261167,2026-07-03,4100,Service Revenue,Engineering,Vendor bill,0.00,296.23,USD,1.0000,296.23,false
+JE-20261415,2026-07-03,6200,Rent Expense,Operations,Subscription renewal,386.14,0.00,USD,1.0000,386.14,true
+JE-20261465,2026-07-03,4000,Product Revenue,Marketing,Monthly accrual,0.00,215.02,USD,1.0000,215.02,true
+JE-20261480,2026-07-03,5000,Cost of Goods Sold,Sales,Refund,851.70,0.00,EUR,1.0800,919.84,true
+JE-20260108,2026-07-04,4100,Service Revenue,Engineering,Payroll run,0.00,4437.20,USD,1.0000,4437.20,false
+JE-20260223,2026-07-05,4000,Product Revenue,Engineering,Payroll run,0.00,791.33,EUR,1.0800,854.64,false
+JE-20260820,2026-07-05,4100,Service Revenue,Marketing,Monthly accrual,0.00,137.06,EUR,1.0800,148.02,false
+JE-20260136,2026-07-06,1100,Accounts Receivable,HR,Subscription renewal,783.58,0.00,USD,1.0000,783.58,true
+JE-20260368,2026-07-06,2000,Accounts Payable,HR,Asset purchase,0.00,402.53,CAD,0.7300,293.85,true
+JE-20260585,2026-07-06,6100,Payroll Expense,Marketing,Monthly accrual,124.10,0.00,GBP,1.2700,157.61,true
+JE-20261146,2026-07-06,5000,Cost of Goods Sold,Marketing,Vendor bill,962.30,0.00,GBP,1.2700,1222.12,true
+JE-20261349,2026-07-06,6100,Payroll Expense,Sales,Monthly accrual,562.87,0.00,USD,1.0000,562.87,true
+JE-20260044,2026-07-07,6300,Software Subscriptions,Sales,Invoice payment,2716.14,0.00,USD,1.0000,2716.14,false
+JE-20260690,2026-07-07,2000,Accounts Payable,Engineering,Subscription renewal,0.00,429.88,USD,1.0000,429.88,true
+JE-20260826,2026-07-07,6400,Travel Expense,Sales,Payroll run,1456.77,0.00,USD,1.0000,1456.77,false
+JE-20261241,2026-07-07,2000,Accounts Payable,Operations,Asset purchase,0.00,917.16,CAD,0.7300,669.53,true
+JE-20260538,2026-07-08,6200,Rent Expense,Sales,Monthly accrual,459.89,0.00,USD,1.0000,459.89,true
+JE-20260814,2026-07-08,1500,Equipment,HR,Expense report,916.98,0.00,EUR,1.0800,990.34,true
+JE-20260112,2026-07-09,6200,Rent Expense,HR,Monthly accrual,396.27,0.00,USD,1.0000,396.27,false
+JE-20260167,2026-07-09,1000,Cash,HR,Monthly accrual,140.05,0.00,USD,1.0000,140.05,true
+JE-20260633,2026-07-09,6300,Software Subscriptions,HR,Asset purchase,279.90,0.00,GBP,1.2700,355.47,true
+JE-20261078,2026-07-09,4100,Service Revenue,HR,Payroll run,0.00,579.57,USD,1.0000,579.57,false
+JE-20261281,2026-07-09,6400,Travel Expense,Engineering,Subscription renewal,0.00,287.66,USD,1.0000,287.66,true
+JE-20260508,2026-07-10,1500,Equipment,HR,Vendor bill,2140.02,0.00,USD,1.0000,2140.02,false
+JE-20260699,2026-07-10,6200,Rent Expense,Sales,Monthly accrual,0.00,1736.95,USD,1.0000,1736.95,false
+JE-20261267,2026-07-10,1000,Cash,Sales,Expense report,275.07,0.00,USD,1.0000,275.07,true
+JE-20261340,2026-07-10,1100,Accounts Receivable,Sales,Asset purchase,254.35,0.00,USD,1.0000,254.35,true
+JE-20261367,2026-07-10,6400,Travel Expense,Operations,Payroll run,0.00,795.21,GBP,1.2700,1009.92,true
+JE-20260056,2026-07-11,6300,Software Subscriptions,Sales,Payroll run,148.14,0.00,USD,1.0000,148.14,true
+JE-20260354,2026-07-11,4100,Service Revenue,Engineering,Vendor bill,0.00,2148.51,EUR,1.0800,2320.39,true
+JE-20260736,2026-07-11,2000,Accounts Payable,Sales,Payroll run,0.00,369.84,CAD,0.7300,269.98,true
+JE-20260123,2026-07-12,1500,Equipment,HR,Expense report,448.36,0.00,USD,1.0000,448.36,false
+JE-20260135,2026-07-12,1500,Equipment,HR,Vendor bill,1051.62,0.00,USD,1.0000,1051.62,true
+JE-20260174,2026-07-12,6100,Payroll Expense,Finance,Subscription renewal,1046.63,0.00,USD,1.0000,1046.63,false
+JE-20260491,2026-07-12,1000,Cash,Engineering,Invoice payment,0.00,862.69,EUR,1.0800,931.71,true
+JE-20260652,2026-07-12,6400,Travel Expense,Finance,Invoice payment,365.69,0.00,USD,1.0000,365.69,true
+JE-20260764,2026-07-12,6300,Software Subscriptions,Marketing,Expense report,546.02,0.00,CAD,0.7300,398.59,true
+JE-20261065,2026-07-12,4000,Product Revenue,Finance,Subscription renewal,0.00,758.52,CAD,0.7300,553.72,false
+JE-20261104,2026-07-12,2000,Accounts Payable,Engineering,Monthly accrual,0.00,3390.07,CAD,0.7300,2474.75,false
+JE-20261283,2026-07-12,4100,Service Revenue,Marketing,Asset purchase,0.00,107.08,USD,1.0000,107.08,true
+JE-20260155,2026-07-13,4100,Service Revenue,Finance,Invoice payment,936.93,0.00,CAD,0.7300,683.96,false
+JE-20260883,2026-07-13,1100,Accounts Receivable,HR,Vendor bill,322.93,0.00,USD,1.0000,322.93,true
+JE-20261002,2026-07-13,1500,Equipment,Marketing,Subscription renewal,585.66,0.00,USD,1.0000,585.66,false
+JE-20261013,2026-07-13,4100,Service Revenue,Engineering,Vendor bill,0.00,240.81,USD,1.0000,240.81,true
+JE-20261108,2026-07-13,4100,Service Revenue,Engineering,Vendor bill,0.00,148.07,GBP,1.2700,188.05,true
+JE-20261443,2026-07-13,2000,Accounts Payable,Sales,Subscription renewal,288.78,0.00,USD,1.0000,288.78,true
+JE-20261451,2026-07-13,4000,Product Revenue,Engineering,Asset purchase,0.00,5088.45,USD,1.0000,5088.45,true
+JE-20260993,2026-07-14,6100,Payroll Expense,Operations,Monthly accrual,155.70,0.00,USD,1.0000,155.70,true
+JE-20261285,2026-07-14,1000,Cash,Finance,Subscription renewal,697.95,0.00,USD,1.0000,697.95,true
+JE-20260271,2026-07-15,1500,Equipment,Operations,Asset purchase,812.07,0.00,USD,1.0000,812.07,true
+JE-20260381,2026-07-15,1000,Cash,HR,Vendor bill,2141.78,0.00,USD,1.0000,2141.78,true
+JE-20260625,2026-07-15,6100,Payroll Expense,Sales,Subscription renewal,305.76,0.00,USD,1.0000,305.76,true
+JE-20260738,2026-07-15,2000,Accounts Payable,HR,Subscription renewal,0.00,599.06,USD,1.0000,599.06,true
+JE-20260910,2026-07-15,6300,Software Subscriptions,HR,Vendor bill,2172.30,0.00,CAD,0.7300,1585.78,true
+JE-20261042,2026-07-15,1000,Cash,Marketing,Expense report,548.25,0.00,CAD,0.7300,400.22,true
+JE-20260289,2026-07-16,6400,Travel Expense,Operations,Invoice payment,488.72,0.00,USD,1.0000,488.72,true
+JE-20260671,2026-07-16,1100,Accounts Receivable,HR,Invoice payment,2259.69,0.00,GBP,1.2700,2869.81,false
+JE-20260719,2026-07-16,1000,Cash,Operations,Asset purchase,2078.81,0.00,USD,1.0000,2078.81,false
+JE-20261050,2026-07-16,1100,Accounts Receivable,Marketing,Asset purchase,2380.32,0.00,USD,1.0000,2380.32,false
+JE-20261477,2026-07-16,6100,Payroll Expense,Operations,Asset purchase,712.51,0.00,EUR,1.0800,769.51,false
+JE-20260289,2026-07-16,6400,Travel Expense,Operations,Invoice payment,488.72,0.00,USD,1.0000,488.72,true
+JE-20260265,2026-07-17,1500,Equipment,Marketing,Refund,375.09,0.00,CAD,0.7300,273.82,false
+JE-20260475,2026-07-17,4000,Product Revenue,Operations,Refund,1383.79,0.00,USD,1.0000,1383.79,true
+JE-20260563,2026-07-17,6300,Software Subscriptions,Engineering,Monthly accrual,35.42,0.00,USD,1.0000,35.42,true
+JE-20260295,2026-07-18,4000,Product Revenue,Sales,Invoice payment,0.00,1018.24,USD,1.0000,1018.24,true
+JE-20260359,2026-07-18,1000,Cash,Finance,Refund,2017.68,0.00,GBP,1.2700,2562.45,false
+JE-20260106,2026-07-19,6200,Rent Expense,Marketing,Vendor bill,720.59,0.00,CAD,0.7300,526.03,true
+JE-20260377,2026-07-19,6200,Rent Expense,Engineering,Refund,137.55,0.00,CAD,0.7300,100.41,true
+JE-20260666,2026-07-19,4000,Product Revenue,Marketing,Payroll run,0.00,1368.98,CAD,0.7300,999.36,true
+JE-20260700,2026-07-19,6200,Rent Expense,Sales,Expense report,642.80,0.00,EUR,1.0800,694.22,false
+JE-20260084,2026-07-20,6300,Software Subscriptions,Operations,Subscription renewal,446.07,0.00,GBP,1.2700,566.51,true
+JE-20261165,2026-07-20,6100,Payroll Expense,Sales,Asset purchase,838.28,0.00,CAD,0.7300,611.94,false
+JE-20260145,2026-07-21,5000,Cost of Goods Sold,HR,Subscription renewal,0.00,264.28,EUR,1.0800,285.42,true
+JE-20260288,2026-07-21,1000,Cash,HR,Invoice payment,879.43,0.00,USD,1.0000,879.43,true
+JE-20260428,2026-07-21,4100,Service Revenue,Sales,Invoice payment,0.00,3400.17,GBP,1.2700,4318.22,true
+JE-20260472,2026-07-21,5000,Cost of Goods Sold,Sales,Vendor bill,1187.48,0.00,USD,1.0000,1187.48,true
+JE-20260732,2026-07-21,6400,Travel Expense,Operations,Invoice payment,946.52,0.00,CAD,0.7300,690.96,true
+JE-20260789,2026-07-21,1000,Cash,Marketing,Payroll run,2973.25,0.00,USD,1.0000,2973.25,true
+JE-20260199,2026-07-22,6400,Travel Expense,Engineering,Vendor bill,0.00,1906.47,EUR,1.0800,2058.99,false
+JE-20260790,2026-07-22,6300,Software Subscriptions,Finance,Payroll run,1605.79,0.00,USD,1.0000,1605.79,false
+JE-20260239,2026-07-23,6100,Payroll Expense,Marketing,Refund,480.12,0.00,USD,1.0000,480.12,true
+JE-20260518,2026-07-23,6100,Payroll Expense,Marketing,Subscription renewal,319.34,0.00,USD,1.0000,319.34,true
+JE-20261382,2026-07-23,1000,Cash,Operations,Payroll run,845.17,0.00,EUR,1.0800,912.78,false
+JE-20260213,2026-07-24,4100,Service Revenue,Engineering,Subscription renewal,0.00,530.02,GBP,1.2700,673.13,false
+JE-20260367,2026-07-24,1100,Accounts Receivable,Finance,Payroll run,421.48,0.00,GBP,1.2700,535.28,true
+JE-20260659,2026-07-24,6400,Travel Expense,HR,Expense report,172.75,0.00,USD,1.0000,172.75,true
+JE-20260962,2026-07-24,1100,Accounts Receivable,Engineering,Refund,620.13,0.00,USD,1.0000,620.13,true
+JE-20261083,2026-07-24,4000,Product Revenue,HR,Subscription renewal,0.00,3884.65,CAD,0.7300,2835.79,true
+JE-20261400,2026-07-24,4100,Service Revenue,Finance,Payroll run,0.00,286.48,USD,1.0000,286.48,true
+JE-20260207,2026-07-25,1000,Cash,HR,Subscription renewal,11157.10,0.00,EUR,1.0800,12049.67,true
+JE-20260717,2026-07-25,6400,Travel Expense,Engineering,Monthly accrual,777.18,0.00,USD,1.0000,777.18,true
+JE-20260950,2026-07-25,6100,Payroll Expense,Finance,Refund,1037.83,0.00,USD,1.0000,1037.83,true
+JE-20261181,2026-07-25,4000,Product Revenue,Sales,Asset purchase,0.00,1155.36,USD,1.0000,1155.36,true
+JE-20261454,2026-07-25,6200,Rent Expense,Marketing,Expense report,2426.98,0.00,EUR,1.0800,2621.14,true
+JE-20260063,2026-07-26,6300,Software Subscriptions,Finance,Asset purchase,188.11,0.00,CAD,0.7300,137.32,true
+JE-20260684,2026-07-26,6100,Payroll Expense,Engineering,Asset purchase,596.05,0.00,CAD,0.7300,435.12,true
+JE-20261280,2026-07-26,6300,Software Subscriptions,Sales,Refund,4669.98,0.00,CAD,0.7300,3409.09,true
+JE-20260638,2026-07-27,6300,Software Subscriptions,Finance,Payroll run,923.65,0.00,USD,1.0000,923.65,true
+JE-20261401,2026-07-27,6200,Rent Expense,HR,Subscription renewal,294.28,0.00,USD,1.0000,294.28,true
+JE-20260810,2026-07-28,2000,Accounts Payable,Finance,Vendor bill,362.22,0.00,EUR,1.0800,391.20,true
+JE-20261091,2026-07-28,6300,Software Subscriptions,Marketing,Asset purchase,937.02,0.00,USD,1.0000,937.02,false
+JE-20260093,2026-07-29,6300,Software Subscriptions,HR,Subscription renewal,1151.46,0.00,GBP,1.2700,1462.35,true
+JE-20260190,2026-07-29,6100,Payroll Expense,Marketing,Invoice payment,0.00,2692.06,CAD,0.7300,1965.20,true
+JE-20260247,2026-07-29,6100,Payroll Expense,Engineering,Asset purchase,825.74,0.00,EUR,1.0800,891.80,true
+JE-20260273,2026-07-29,4000,Product Revenue,Finance,Refund,0.00,904.47,CAD,0.7300,660.26,true
+JE-20260730,2026-07-29,6200,Rent Expense,Sales,Payroll run,3726.94,0.00,USD,1.0000,3726.94,false
+JE-20260181,2026-07-30,6400,Travel Expense,Operations,Asset purchase,478.11,0.00,GBP,1.2700,607.20,true
+JE-20260435,2026-07-30,6300,Software Subscriptions,HR,Asset purchase,0.00,366.60,GBP,1.2700,465.58,false
+JE-20260510,2026-07-30,1100,Accounts Receivable,Sales,Asset purchase,640.22,0.00,EUR,1.0800,691.44,true
+JE-20260662,2026-07-30,2000,Accounts Payable,HR,Subscription renewal,0.00,593.97,USD,1.0000,593.97,true
+JE-20260965,2026-07-30,6200,Rent Expense,Marketing,Monthly accrual,1117.64,0.00,USD,1.0000,1117.64,false
+JE-20260940,2026-07-31,6300,Software Subscriptions,Engineering,Subscription renewal,1012.23,0.00,GBP,1.2700,1285.53,true
+JE-20261423,2026-07-31,4000,Product Revenue,Marketing,Monthly accrual,620.07,0.00,EUR,1.0800,669.68,true
+JE-20260366,2026-08-01,2000,Accounts Payable,Marketing,Subscription renewal,740.04,0.00,USD,1.0000,740.04,true
+JE-20260373,2026-08-01,6100,Payroll Expense,,Payroll run,129.60,0.00,USD,1.0000,129.60,true
+JE-20260391,2026-08-01,6400,Travel Expense,Sales,Monthly accrual,1314.63,0.00,EUR,1.0800,1419.80,false
+JE-20260445,2026-08-01,4100,Service Revenue,Sales,Monthly accrual,0.00,178.23,USD,1.0000,178.23,false
+JE-20260527,2026-08-01,6400,Travel Expense,Engineering,Subscription renewal,577.84,0.00,EUR,1.0800,624.07,true
+JE-20261145,2026-08-01,5000,Cost of Goods Sold,Finance,Refund,885.62,0.00,CAD,0.7300,646.50,true
+JE-20261275,2026-08-01,1500,Equipment,HR,Monthly accrual,3295.67,0.00,GBP,1.2700,4185.50,true
+JE-20260550,2026-08-02,1000,Cash,Engineering,Payroll run,198.72,0.00,GBP,1.2700,252.37,true
+JE-20261036,2026-08-02,1000,Cash,Operations,Asset purchase,530.95,0.00,USD,1.0000,530.95,false
+JE-20261088,2026-08-02,6200,Rent Expense,Finance,Refund,5628.92,0.00,USD,1.0000,5628.92,true
+JE-20260221,2026-08-03,5000,Cost of Goods Sold,Finance,Invoice payment,687.72,0.00,USD,1.0000,687.72,true
+JE-20260504,2026-08-03,4000,Product Revenue,HR,Invoice payment,0.00,338.56,EUR,1.0800,365.64,false
+JE-20260835,2026-08-03,1100,Accounts Receivable,Operations,Monthly accrual,982.24,0.00,GBP,1.2700,1247.44,false
+JE-20261170,2026-08-03,6400,Travel Expense,Engineering,Payroll run,0.00,823.35,GBP,1.2700,1045.65,true
+JE-20261376,2026-08-03,6100,Payroll Expense,Finance,Invoice payment,4230.11,0.00,EUR,1.0800,4568.52,true
+JE-20261408,2026-08-03,6300,Software Subscriptions,Engineering,Vendor bill,0.00,5997.68,USD,1.0000,5997.68,true
+JE-20260294,2026-08-04,5000,Cost of Goods Sold,Operations,Refund,0.00,1062.36,USD,1.0000,1062.36,true
+JE-20260404,2026-08-04,6400,Travel Expense,Sales,Subscription renewal,0.00,3775.08,USD,1.0000,3775.08,true
+JE-20260912,2026-08-04,1100,Accounts Receivable,HR,Monthly accrual,630.82,0.00,USD,1.0000,630.82,true
+JE-20260961,2026-08-04,5000,Cost of Goods Sold,Finance,Subscription renewal,2941.65,0.00,USD,1.0000,2941.65,false
+JE-20261189,2026-08-04,1500,Equipment,HR,Refund,1174.85,0.00,GBP,1.2700,1492.06,true
+JE-20261243,2026-08-04,5000,Cost of Goods Sold,Sales,Refund,912.48,0.00,USD,1.0000,912.48,true
+JE-20260371,2026-08-05,6100,Payroll Expense,Sales,Monthly accrual,1318.29,0.00,USD,1.0000,1318.29,true
+JE-20260710,2026-08-05,4000,Product Revenue,Sales,Monthly accrual,1433.61,0.00,EUR,1.0800,1548.30,true
+JE-20260854,2026-08-05,1500,Equipment,Finance,Expense report,408.51,0.00,GBP,1.2700,518.81,true
+JE-20260125,2026-08-06,6200,Rent Expense,Sales,Subscription renewal,0.00,422.28,USD,1.0000,422.28,true
+JE-20260159,2026-08-06,1000,Cash,HR,Subscription renewal,2868.63,0.00,GBP,1.2700,3643.16,true
+JE-20260921,2026-08-06,6200,Rent Expense,Finance,Payroll run,688.15,0.00,EUR,1.0800,743.20,true
+JE-20260966,2026-08-06,5000,Cost of Goods Sold,Sales,Payroll run,0.00,2701.42,USD,1.0000,2701.42,true
+JE-20261405,2026-08-06,6300,Software Subscriptions,HR,Expense report,1612.20,0.00,CAD,0.7300,1176.91,false
+JE-20260003,2026-08-07,4100,Service Revenue,Engineering,Asset purchase,0.00,625.21,EUR,1.0800,675.23,false
+JE-20260220,2026-08-07,6100,Payroll Expense,HR,Expense report,2785.92,0.00,GBP,1.2700,3538.12,true
+JE-20260335,2026-08-08,1100,Accounts Receivable,Sales,Refund,747.32,0.00,GBP,1.2700,949.10,true
+JE-20260506,2026-08-08,1100,Accounts Receivable,HR,Invoice payment,0.00,999.99,USD,1.0000,999.99,false
+JE-20261054,2026-08-08,6400,Travel Expense,Marketing,Monthly accrual,808.63,0.00,USD,1.0000,808.63,false
+JE-20261087,2026-08-08,6300,Software Subscriptions,Sales,Invoice payment,886.17,0.00,CAD,0.7300,646.90,true
+JE-20261158,2026-08-08,4100,Service Revenue,Sales,Payroll run,0.00,4212.22,GBP,1.2700,5349.52,false
+JE-20261378,2026-08-08,4000,Product Revenue,Operations,Payroll run,0.00,576.22,USD,1.0000,576.22,true
+JE-20261158,2026-08-08,4100,Service Revenue,Sales,Payroll run,0.00,4212.22,GBP,1.2700,5349.52,false
+JE-20260348,2026-08-09,4100,Service Revenue,Engineering,Monthly accrual,0.00,1507.30,USD,1.0000,1507.30,true
+JE-20260469,2026-08-09,6400,Travel Expense,HR,Asset purchase,636.09,0.00,CAD,0.7300,464.35,true
+JE-20260612,2026-08-09,5000,Cost of Goods Sold,Sales,Asset purchase,0.00,2672.09,USD,1.0000,2672.09,true
+JE-20260765,2026-08-09,1000,Cash,Operations,Refund,198.42,0.00,USD,1.0000,198.42,true
+JE-20260997,2026-08-09,2000,Accounts Payable,Sales,Subscription renewal,0.00,228.72,USD,1.0000,228.72,true
+JE-20261067,2026-08-09,6100,Payroll Expense,Finance,Vendor bill,1031.11,0.00,USD,1.0000,1031.11,false
+JE-20261288,2026-08-09,2000,Accounts Payable,Operations,Refund,0.00,863.84,USD,1.0000,863.84,true
+JE-20261466,2026-08-09,4000,Product Revenue,Marketing,Subscription renewal,524.81,0.00,USD,1.0000,524.81,false
+JE-20260210,2026-08-10,4100,Service Revenue,Operations,Expense report,0.00,681.11,USD,1.0000,681.11,true
+JE-20260232,2026-08-10,1000,Cash,Sales,Payroll run,2038.93,0.00,CAD,0.7300,1488.42,false
+JE-20260356,2026-08-10,6400,Travel Expense,HR,Invoice payment,238.92,0.00,CAD,0.7300,174.41,false
+JE-20260468,2026-08-10,4100,Service Revenue,Marketing,Monthly accrual,1873.94,0.00,EUR,1.0800,2023.86,true
+JE-20260706,2026-08-10,6100,Payroll Expense,Operations,Expense report,681.07,0.00,GBP,1.2700,864.96,false
+JE-20260818,2026-08-10,1000,Cash,Sales,Monthly accrual,740.50,0.00,USD,1.0000,740.50,true
+JE-20261047,2026-08-10,6200,Rent Expense,Engineering,Invoice payment,749.65,0.00,USD,1.0000,749.65,true
+JE-20261058,2026-08-10,6100,Payroll Expense,Engineering,Vendor bill,239.68,0.00,USD,1.0000,239.68,true
+JE-20260137,2026-08-11,6300,Software Subscriptions,Engineering,Refund,0.00,177.86,GBP,1.2700,225.88,false
+JE-20260166,2026-08-11,1100,Accounts Receivable,Engineering,Expense report,1680.40,0.00,USD,1.0000,1680.40,false
+JE-20260341,2026-08-11,1000,Cash,HR,Monthly accrual,138.39,0.00,USD,1.0000,138.39,true
+JE-20260398,2026-08-11,1500,Equipment,Sales,Vendor bill,900.25,0.00,EUR,1.0800,972.27,true
+JE-20260461,2026-08-11,5000,Cost of Goods Sold,Engineering,Monthly accrual,1611.64,0.00,USD,1.0000,1611.64,true
+JE-20260463,2026-08-11,1100,Accounts Receivable,Marketing,Asset purchase,1998.80,0.00,CAD,0.7300,1459.12,false
+JE-20260146,2026-08-13,1500,Equipment,Engineering,Refund,721.20,0.00,USD,1.0000,721.20,true
+JE-20260343,2026-08-13,1500,Equipment,HR,Payroll run,688.01,0.00,USD,1.0000,688.01,true
+JE-20260852,2026-08-13,2000,Accounts Payable,Engineering,Payroll run,1596.52,0.00,USD,1.0000,1596.52,true
+JE-20260881,2026-08-13,4100,Service Revenue,Operations,Asset purchase,0.00,1972.03,USD,1.0000,1972.03,true
+JE-20261336,2026-08-13,4000,Product Revenue,Operations,Vendor bill,0.00,802.25,USD,1.0000,802.25,true
+JE-20260034,2026-08-14,6100,Payroll Expense,Engineering,Subscription renewal,0.00,596.36,CAD,0.7300,435.34,true
+JE-20260171,2026-08-14,1500,Equipment,Engineering,Subscription renewal,0.00,167.15,USD,1.0000,167.15,true
+JE-20260649,2026-08-14,6100,Payroll Expense,Finance,Expense report,0.00,2844.51,USD,1.0000,2844.51,true
+JE-20260768,2026-08-14,1500,Equipment,Marketing,Expense report,1209.95,0.00,EUR,1.0800,1306.75,true
+JE-20261043,2026-08-14,6400,Travel Expense,Engineering,Subscription renewal,2976.48,0.00,USD,1.0000,2976.48,false
+JE-20261292,2026-08-14,4100,Service Revenue,Marketing,Refund,0.00,1175.27,USD,1.0000,1175.27,true
+JE-20260018,2026-08-15,4100,Service Revenue,Marketing,Payroll run,0.00,1399.89,USD,1.0000,1399.89,true
+JE-20260291,2026-08-15,2000,Accounts Payable,Sales,Refund,507.08,0.00,EUR,1.0800,547.65,false
+JE-20260384,2026-08-15,6100,Payroll Expense,Marketing,Asset purchase,1316.88,0.00,CAD,0.7300,961.32,true
+JE-20260075,2026-08-16,1500,Equipment,Marketing,Asset purchase,942.69,0.00,USD,1.0000,942.69,true
+JE-20260105,2026-08-16,5000,Cost of Goods Sold,Operations,Vendor bill,296.55,0.00,USD,1.0000,296.55,true
+JE-20260201,2026-08-16,4100,Service Revenue,Engineering,Payroll run,0.00,956.95,EUR,1.0800,1033.51,true
+JE-20260324,2026-08-16,6400,Travel Expense,Finance,Invoice payment,1072.17,0.00,GBP,1.2700,1361.66,true
+JE-20260443,2026-08-16,1100,Accounts Receivable,Operations,Vendor bill,121.31,0.00,USD,1.0000,121.31,false
+JE-20260712,2026-08-16,6300,Software Subscriptions,Engineering,Vendor bill,5836.62,0.00,USD,1.0000,5836.62,false
+JE-20260426,2026-08-17,1500,Equipment,Marketing,Expense report,104.96,0.00,USD,1.0000,104.96,false
+JE-20260665,2026-08-17,2000,Accounts Payable,HR,Expense report,0.00,1617.85,EUR,1.0800,1747.28,true
+JE-20261424,2026-08-17,6300,Software Subscriptions,Finance,Asset purchase,957.86,0.00,USD,1.0000,957.86,false
+JE-20261430,2026-08-17,1500,Equipment,HR,Refund,954.78,0.00,USD,1.0000,954.78,true
+JE-20260446,2026-08-18,1100,Accounts Receivable,Operations,Invoice payment,702.07,0.00,CAD,0.7300,512.51,true
+JE-20261220,2026-08-18,2000,Accounts Payable,Marketing,Invoice payment,0.00,659.05,USD,1.0000,659.05,true
+JE-20261409,2026-08-18,6400,Travel Expense,Operations,Monthly accrual,648.87,0.00,GBP,1.2700,824.06,true
+JE-20260314,2026-08-19,2000,Accounts Payable,Sales,Refund,0.00,1323.00,USD,1.0000,1323.00,true
+JE-20260544,2026-08-19,1000,Cash,Sales,Invoice payment,2036.02,0.00,GBP,1.2700,2585.75,true
+JE-20261130,2026-08-19,6100,Payroll Expense,HR,Payroll run,0.00,724.83,USD,1.0000,724.83,true
+JE-20261433,2026-08-19,1000,Cash,Marketing,Payroll run,0.00,863.09,USD,1.0000,863.09,true
+JE-20260150,2026-08-20,6400,Travel Expense,HR,Invoice payment,1541.11,0.00,USD,1.0000,1541.11,true
+JE-20260179,2026-08-20,1000,Cash,Engineering,Monthly accrual,694.11,0.00,USD,1.0000,694.11,true
+JE-20260301,2026-08-20,1100,Accounts Receivable,Marketing,Asset purchase,875.36,0.00,USD,1.0000,875.36,true
+JE-20260494,2026-08-20,4100,Service Revenue,Marketing,Payroll run,0.00,616.31,USD,1.0000,616.31,true
+JE-20260512,2026-08-20,4000,Product Revenue,Engineering,Invoice payment,0.00,564.42,USD,1.0000,564.42,true
+JE-20260713,2026-08-20,1100,Accounts Receivable,Finance,Expense report,0.00,534.97,EUR,1.0800,577.77,false
+JE-20261366,2026-08-20,4000,Product Revenue,Engineering,Refund,0.00,7247.38,USD,1.0000,7247.38,true
+JE-20260499,2026-08-21,4100,Service Revenue,Engineering,Expense report,0.00,1150.10,CAD,0.7300,839.57,false
+JE-20260664,2026-08-21,6400,Travel Expense,Finance,Invoice payment,1983.97,0.00,USD,1.0000,1983.97,false
+JE-20260838,2026-08-21,1000,Cash,Engineering,Asset purchase,3184.22,0.00,EUR,1.0800,3438.96,true
+JE-20260880,2026-08-21,5000,Cost of Goods Sold,Operations,Invoice payment,623.70,0.00,EUR,1.0800,126718.63,true
+JE-20261068,2026-08-21,1000,Cash,Engineering,Subscription renewal,3058.46,0.00,USD,1.0000,3058.46,true
+JE-20261150,2026-08-21,1000,Cash,Marketing,Refund,861.57,0.00,USD,1.0000,861.57,true
+JE-20261193,2026-08-21,4100,Service Revenue,Marketing,Payroll run,0.00,108.75,USD,1.0000,108.75,false
+JE-20261012,2026-08-23,2000,Accounts Payable,Operations,Refund,0.00,2510.10,EUR,1.0800,2710.91,true
+JE-20261096,2026-08-23,6400,Travel Expense,Sales,Asset purchase,221.29,0.00,USD,1.0000,221.29,true
+JE-20261296,2026-08-23,1500,Equipment,Engineering,Invoice payment,0.00,864.02,EUR,1.0800,933.14,true
+JE-20261491,2026-08-23,1100,Accounts Receivable,Marketing,Payroll run,342.39,0.00,GBP,1.2700,434.84,true
+JE-20260104,2026-08-24,4100,Service Revenue,HR,Monthly accrual,0.00,324.20,GBP,1.2700,411.73,true
+JE-20261032,2026-08-24,4000,Product Revenue,Sales,Payroll run,0.00,136.44,CAD,0.7300,99.60,false
+JE-20260059,2026-08-25,5000,Cost of Goods Sold,Marketing,Expense report,113.00,0.00,USD,1.0000,113.00,true
+JE-20260178,2026-08-25,6300,Software Subscriptions,Sales,Vendor bill,69.92,0.00,CAD,0.7300,51.04,true
+JE-20260186,2026-08-25,1000,Cash,Finance,Payroll run,2101.45,0.00,CAD,0.7300,1534.06,true
+JE-20260318,2026-08-25,6400,Travel Expense,,Invoice payment,200.13,0.00,EUR,1.0800,216.14,true
+JE-20260459,2026-08-25,6200,Rent Expense,HR,Subscription renewal,150.43,0.00,USD,1.0000,150.43,true
+JE-20261149,2026-08-25,1100,Accounts Receivable,Finance,Monthly accrual,0.00,232.92,USD,1.0000,232.92,true
+JE-20260008,2026-08-26,6200,Rent Expense,Marketing,Monthly accrual,5303.90,0.00,GBP,1.2700,6735.95,true
+JE-20260100,2026-08-26,6100,Payroll Expense,Operations,Subscription renewal,444.23,0.00,CAD,0.7300,324.29,false
+JE-20260449,2026-08-26,5000,Cost of Goods Sold,Finance,Vendor bill,947.82,0.00,EUR,1.0800,1023.65,true
+JE-20261115,2026-08-26,1100,Accounts Receivable,Marketing,Payroll run,739.13,0.00,USD,1.0000,739.13,true
+JE-20261446,2026-08-26,5000,Cost of Goods Sold,Sales,Asset purchase,583.55,0.00,GBP,1.2700,741.11,true
+JE-20260674,2026-08-27,1100,Accounts Receivable,Operations,Subscription renewal,218.24,0.00,GBP,1.2700,277.16,false
+JE-20260812,2026-08-27,6300,Software Subscriptions,Marketing,Subscription renewal,243.52,0.00,USD,1.0000,243.52,true
+JE-20260949,2026-08-27,5000,Cost of Goods Sold,Operations,Expense report,1818.96,0.00,USD,1.0000,1818.96,true
+JE-20260629,2026-08-28,5000,Cost of Goods Sold,Finance,Refund,1062.71,0.00,GBP,1.2700,1349.64,true
+JE-20261117,2026-08-28,5000,Cost of Goods Sold,HR,Monthly accrual,0.00,195.15,EUR,1.0800,210.76,true
+JE-20260328,2026-08-29,5000,Cost of Goods Sold,Engineering,Monthly accrual,4047.81,0.00,GBP,1.2700,5140.72,false
+JE-20260791,2026-08-29,5000,Cost of Goods Sold,Sales,Asset purchase,306.02,0.00,GBP,1.2700,388.65,false
+JE-20260995,2026-08-29,6100,Payroll Expense,Sales,Invoice payment,3288.41,0.00,EUR,1.0800,3551.48,false
+JE-20261256,2026-08-29,2000,Accounts Payable,HR,Invoice payment,0.00,586.88,USD,1.0000,586.88,true
+JE-20261342,2026-08-29,1000,Cash,Sales,Expense report,483.06,0.00,CAD,0.7300,352.63,true
+JE-20260162,2026-08-30,1500,Equipment,Marketing,Payroll run,1250.47,0.00,USD,1.0000,1250.47,false
+JE-20261176,2026-08-30,6200,Rent Expense,Sales,Expense report,10700.68,0.00,USD,1.0000,10700.68,true
+JE-20261450,2026-08-30,6100,Payroll Expense,Finance,Refund,681.35,0.00,EUR,1.0800,735.86,false
+JE-20261484,2026-08-30,5000,Cost of Goods Sold,Sales,Monthly accrual,2846.40,0.00,GBP,1.2700,3614.93,true
+JE-20260038,2026-08-31,1000,Cash,Operations,Payroll run,199.67,0.00,CAD,0.7300,145.76,false
+JE-20260282,2026-08-31,6200,Rent Expense,Finance,Payroll run,768.97,0.00,GBP,1.2700,976.59,true
+JE-20260283,2026-08-31,4000,Product Revenue,Marketing,Expense report,0.00,2907.77,USD,1.0000,2907.77,false
+JE-20260610,2026-08-31,2000,Accounts Payable,Finance,Refund,0.00,504.23,USD,1.0000,504.23,true
+JE-20260726,2026-08-31,1000,Cash,Engineering,Payroll run,1976.78,0.00,USD,1.0000,1976.78,false
+JE-20260031,2026-09-01,6100,Payroll Expense,Sales,Monthly accrual,0.00,2715.74,CAD,0.7300,1982.49,false
+JE-20260126,2026-09-01,6100,Payroll Expense,Finance,Asset purchase,0.00,344.35,USD,1.0000,344.35,false
+JE-20260477,2026-09-01,6300,Software Subscriptions,Finance,Monthly accrual,1472.17,0.00,CAD,0.7300,1074.68,false
+JE-20261124,2026-09-01,2000,Accounts Payable,Sales,Invoice payment,0.00,559.86,GBP,1.2700,711.02,true
+JE-20261260,2026-09-01,1000,Cash,Engineering,Invoice payment,1381.18,0.00,USD,1.0000,1381.18,false
+JE-20260127,2026-09-02,6400,Travel Expense,HR,Refund,598.84,0.00,CAD,0.7300,437.15,true
+JE-20260194,2026-09-03,5000,Cost of Goods Sold,Operations,Subscription renewal,1015.73,0.00,USD,1.0000,1015.73,true
+JE-20261195,2026-09-03,6300,Software Subscriptions,Sales,Invoice payment,2242.69,0.00,EUR,1.0800,2422.11,true
+JE-20261233,2026-09-03,6400,Travel Expense,HR,Monthly accrual,1264.14,0.00,USD,1.0000,1264.14,false
+JE-20261375,2026-09-03,6200,Rent Expense,Sales,Payroll run,551.44,0.00,CAD,0.7300,402.55,true
+JE-20261407,2026-09-03,6100,Payroll Expense,Engineering,Refund,8603.87,0.00,USD,1.0000,8603.87,false
+JE-20260486,2026-09-04,6100,Payroll Expense,Sales,Refund,0.00,427.20,CAD,0.7300,311.86,true
+JE-20260904,2026-09-04,4000,Product Revenue,Sales,Subscription renewal,0.00,933.17,EUR,1.0800,1007.82,true
+JE-20261073,2026-09-04,2000,Accounts Payable,HR,Invoice payment,0.00,1356.60,CAD,0.7300,990.32,false
+JE-20260053,2026-09-05,6400,Travel Expense,Engineering,Asset purchase,1866.52,0.00,GBP,1.2700,2370.48,true
+JE-20260097,2026-09-05,1000,Cash,Engineering,Payroll run,278.20,0.00,USD,1.0000,278.20,true
+JE-20260924,2026-09-05,6100,Payroll Expense,Sales,Vendor bill,1154.58,0.00,CAD,0.7300,842.84,true
+JE-20261090,2026-09-05,1500,Equipment,Operations,Asset purchase,2091.05,0.00,USD,1.0000,2091.05,true
+JE-20260240,2026-09-06,1500,Equipment,Finance,Invoice payment,578.95,0.00,CAD,0.7300,422.63,true
+JE-20260955,2026-09-06,6100,Payroll Expense,Engineering,Expense report,803.21,0.00,USD,1.0000,803.21,true
+JE-20261338,2026-09-06,4000,Product Revenue,Marketing,Invoice payment,0.00,282.18,USD,1.0000,282.18,true
+JE-20260681,2026-09-07,4000,Product Revenue,Finance,Monthly accrual,0.00,327.99,USD,1.0000,327.99,false
+JE-20260919,2026-09-07,6200,Rent Expense,Operations,Asset purchase,544.70,0.00,CAD,0.7300,397.63,true
+JE-20260920,2026-09-07,6400,Travel Expense,Engineering,Vendor bill,678.68,0.00,CAD,0.7300,495.44,true
+JE-20260958,2026-09-07,6200,Rent Expense,Marketing,Monthly accrual,1433.17,0.00,CAD,0.7300,1046.21,true
+JE-20261236,2026-09-07,4100,Service Revenue,Marketing,Payroll run,0.00,2026.72,EUR,1.0800,2188.86,true
+JE-20260681,2026-09-07,4000,Product Revenue,Finance,Monthly accrual,0.00,327.99,USD,1.0000,327.99,false
+JE-20260827,2026-09-08,4100,Service Revenue,HR,Refund,0.00,1646.36,USD,1.0000,1646.36,true
+JE-20261229,2026-09-08,6100,Payroll Expense,Marketing,Invoice payment,177.97,0.00,EUR,1.0800,192.21,true
+JE-20260457,2026-09-09,6300,Software Subscriptions,Operations,Asset purchase,297.88,0.00,USD,1.0000,297.88,true
+JE-20261129,2026-09-09,4000,Product Revenue,Marketing,Invoice payment,0.00,545.04,USD,1.0000,545.04,true
+JE-20261206,2026-09-09,2000,Accounts Payable,Marketing,Monthly accrual,0.00,1388.24,USD,1.0000,1388.24,true
+JE-20261228,2026-09-09,1000,Cash,Engineering,Invoice payment,1133.84,0.00,CAD,0.7300,827.70,true
+JE-20260115,2026-09-10,6300,Software Subscriptions,HR,Payroll run,169.36,0.00,USD,1.0000,169.36,true
+JE-20260154,2026-09-10,1500,Equipment,Sales,Refund,2057.56,0.00,CAD,0.7300,1502.02,false
+JE-20260694,2026-09-10,1000,Cash,Marketing,Asset purchase,1866.82,0.00,CAD,0.7300,1362.78,false
+JE-20260782,2026-09-10,1100,Accounts Receivable,Marketing,Expense report,4048.06,0.00,EUR,1.0800,4371.90,false
+JE-20261141,2026-09-10,6100,Payroll Expense,Operations,Invoice payment,12652.47,0.00,CAD,0.7300,9236.30,false
+JE-20261185,2026-09-10,1000,Cash,Sales,Expense report,3471.97,0.00,USD,1.0000,3471.97,false
+JE-20260483,2026-09-11,5000,Cost of Goods Sold,Operations,Invoice payment,1765.12,0.00,GBP,1.2700,2241.70,true
+JE-20260414,2026-09-12,4100,Service Revenue,Marketing,Invoice payment,0.00,2156.23,CAD,0.7300,1574.05,false
+JE-20260888,2026-09-12,4100,Service Revenue,HR,Payroll run,0.00,856.65,GBP,1.2700,1087.95,false
+JE-20260938,2026-09-12,2000,Accounts Payable,Engineering,Payroll run,0.00,83.06,USD,1.0000,83.06,false
+JE-20261023,2026-09-12,6100,Payroll Expense,Marketing,Payroll run,1021.78,0.00,USD,1.0000,1021.78,true
+JE-20260183,2026-09-13,6100,Payroll Expense,Sales,Expense report,1906.51,0.00,CAD,0.7300,1391.75,true
+JE-20260338,2026-09-13,1000,Cash,HR,Refund,2405.79,0.00,GBP,1.2700,3055.35,false
+JE-20260594,2026-09-14,4000,Product Revenue,Marketing,Asset purchase,0.00,523.59,EUR,1.0800,565.48,false
+JE-20260886,2026-09-14,4000,Product Revenue,Operations,Payroll run,0.00,1288.85,GBP,1.2700,1636.84,true
+JE-20261447,2026-09-14,6300,Software Subscriptions,Operations,Refund,471.94,0.00,CAD,0.7300,344.52,false
+JE-20261122,2026-09-15,1500,Equipment,Engineering,Payroll run,4068.41,0.00,CAD,0.7300,2969.94,false
+JE-20260553,2026-09-16,6400,Travel Expense,HR,Monthly accrual,1070.32,0.00,USD,1.0000,1070.32,false
+JE-20260667,2026-09-16,1500,Equipment,Operations,Refund,257.01,0.00,USD,1.0000,257.01,true
+JE-20261061,2026-09-16,6100,Payroll Expense,Operations,Monthly accrual,0.00,2870.90,USD,1.0000,136314.36,false
+JE-20260046,2026-09-17,6200,Rent Expense,Engineering,Invoice payment,207.32,0.00,EUR,1.0800,223.91,false
+JE-20260209,2026-09-17,2000,Accounts Payable,Operations,Invoice payment,0.00,495.85,USD,1.0000,495.85,false
+JE-20260715,2026-09-17,6100,Payroll Expense,Engineering,Invoice payment,3336.08,0.00,USD,1.0000,3336.08,true
+JE-20260805,2026-09-17,6300,Software Subscriptions,Operations,Invoice payment,2280.61,0.00,GBP,1.2700,2896.37,true
+JE-20260858,2026-09-17,6300,Software Subscriptions,Operations,Invoice payment,5145.95,0.00,USD,1.0000,5145.95,true
+JE-20260939,2026-09-17,1000,Cash,Operations,Refund,2836.79,0.00,EUR,1.0800,3063.73,true
+JE-20260977,2026-09-17,2000,Accounts Payable,Sales,Monthly accrual,0.00,327.24,CAD,0.7300,238.89,true
+JE-20261441,2026-09-17,2000,Accounts Payable,Sales,Expense report,0.00,208.23,USD,1.0000,208.23,false
+JE-20260026,2026-09-18,4000,Product Revenue,Marketing,Subscription renewal,0.00,1801.23,CAD,0.7300,1314.90,false
+JE-20261005,2026-09-18,6400,Travel Expense,Operations,Payroll run,615.90,0.00,EUR,1.0800,665.17,true
+JE-20260144,2026-09-19,4000,Product Revenue,Finance,Refund,0.00,540.12,EUR,1.0800,583.33,true
+JE-20260326,2026-09-19,6400,Travel Expense,HR,Vendor bill,230.33,0.00,USD,1.0000,230.33,false
+JE-20260946,2026-09-19,5000,Cost of Goods Sold,Marketing,Monthly accrual,209.94,0.00,USD,1.0000,209.94,true
+JE-20261029,2026-09-19,6200,Rent Expense,Engineering,Refund,515.66,0.00,CAD,0.7300,376.43,true
+JE-20260152,2026-09-20,4100,Service Revenue,Marketing,Subscription renewal,1909.67,0.00,GBP,1.2700,2425.28,true
+JE-20260219,2026-09-20,6100,Payroll Expense,HR,Vendor bill,213.11,0.00,GBP,1.2700,270.65,false
+JE-20260313,2026-09-20,6300,Software Subscriptions,Marketing,Monthly accrual,538.80,0.00,EUR,1.0800,581.90,false
+JE-20260682,2026-09-20,5000,Cost of Goods Sold,Finance,Payroll run,0.00,597.16,USD,1.0000,597.16,false
+JE-20260935,2026-09-20,1500,Equipment,Marketing,Refund,4893.97,0.00,CAD,0.7300,3572.60,false
+JE-20261341,2026-09-20,6400,Travel Expense,Marketing,Monthly accrual,1065.27,0.00,USD,1.0000,1065.27,true
+JE-20261417,2026-09-20,6100,Payroll Expense,Operations,Vendor bill,0.00,3939.45,USD,1.0000,3939.45,true
+JE-20261483,2026-09-20,4000,Product Revenue,Marketing,Expense report,0.00,744.27,USD,1.0000,744.27,true
+JE-20260011,2026-09-21,6400,Travel Expense,Sales,Expense report,10279.20,0.00,CAD,0.7300,7503.82,true
+JE-20260133,2026-09-21,6100,Payroll Expense,Engineering,Vendor bill,278.73,0.00,CAD,0.7300,203.47,true
+JE-20260803,2026-09-21,1000,Cash,Engineering,Monthly accrual,521.26,0.00,GBP,1.2700,662.00,true
+JE-20260964,2026-09-21,6200,Rent Expense,Sales,Subscription renewal,849.44,0.00,USD,1.0000,849.44,true
+JE-20260118,2026-09-22,6100,Payroll Expense,Marketing,Subscription renewal,503.58,0.00,CAD,0.7300,367.61,true
+JE-20260451,2026-09-22,5000,Cost of Goods Sold,Sales,Payroll run,0.00,1311.63,CAD,0.7300,957.49,false
+JE-20260555,2026-09-22,5000,Cost of Goods Sold,Operations,Subscription renewal,0.00,405.04,GBP,1.2700,514.40,false
+JE-20261089,2026-09-22,2000,Accounts Payable,Engineering,Vendor bill,0.00,205.45,EUR,1.0800,221.89,false
+JE-20261318,2026-09-22,6400,Travel Expense,Operations,Payroll run,371.14,0.00,CAD,0.7300,270.93,true
+JE-20261393,2026-09-22,6100,Payroll Expense,Engineering,Subscription renewal,2169.49,0.00,GBP,1.2700,2755.25,true
+JE-20260118,2026-09-22,6100,Payroll Expense,Marketing,Subscription renewal,503.58,0.00,CAD,0.7300,367.61,true
+JE-20260006,2026-09-23,6100,Payroll Expense,HR,Monthly accrual,429.42,0.00,GBP,1.2700,545.36,true
+JE-20260766,2026-09-23,6200,Rent Expense,Engineering,Payroll run,238.23,0.00,CAD,0.7300,173.91,true
+JE-20260771,2026-09-23,6300,Software Subscriptions,Finance,Subscription renewal,569.65,0.00,USD,1.0000,569.65,false
+JE-20260948,2026-09-23,1500,Equipment,Engineering,Payroll run,937.37,0.00,GBP,1.2700,1190.46,false
+JE-20260985,2026-09-23,5000,Cost of Goods Sold,Marketing,Expense report,126.17,0.00,USD,1.0000,126.17,false
+JE-20261352,2026-09-23,1500,Equipment,Engineering,Monthly accrual,3530.94,0.00,USD,1.0000,3530.94,false
+JE-20260624,2026-09-24,4000,Product Revenue,Finance,Expense report,263.52,0.00,USD,1.0000,263.52,false
+JE-20260057,2026-09-25,1000,Cash,Finance,Invoice payment,1064.67,0.00,USD,1.0000,1064.67,false
+JE-20260889,2026-09-25,6200,Rent Expense,Sales,Asset purchase,0.00,468.75,USD,1.0000,468.75,false
+JE-20261435,2026-09-25,5000,Cost of Goods Sold,Marketing,Subscription renewal,3214.20,0.00,USD,1.0000,3214.20,false
+JE-20260393,2026-09-26,6100,Payroll Expense,Sales,Payroll run,269.91,0.00,USD,1.0000,269.91,true
+JE-20260395,2026-09-26,1000,Cash,Engineering,Invoice payment,664.73,0.00,USD,1.0000,664.73,true
+JE-20260029,2026-09-27,6200,Rent Expense,,Expense report,1100.64,0.00,EUR,1.0800,1188.69,true
+JE-20260160,2026-09-27,1100,Accounts Receivable,Engineering,Invoice payment,1314.13,0.00,USD,1.0000,1314.13,true
+JE-20260583,2026-09-27,6300,Software Subscriptions,Engineering,Subscription renewal,93.64,0.00,USD,1.0000,93.64,true
+JE-20260845,2026-09-27,1100,Accounts Receivable,Engineering,Refund,355.39,0.00,EUR,1.0800,383.82,true
+JE-20261298,2026-09-27,2000,Accounts Payable,Sales,Payroll run,0.00,120.55,USD,1.0000,120.55,false
+JE-20260845,2026-09-27,1100,Accounts Receivable,Engineering,Refund,355.39,0.00,EUR,1.0800,383.82,true
+JE-20260245,2026-09-28,6400,Travel Expense,Sales,Vendor bill,1406.11,0.00,USD,1.0000,1406.11,true
+JE-20260598,2026-09-28,4000,Product Revenue,HR,Invoice payment,0.00,2116.89,EUR,1.0800,2286.24,true
+JE-20260816,2026-09-28,6300,Software Subscriptions,Operations,Refund,4012.19,0.00,CAD,0.7300,2928.90,true
+JE-20261350,2026-09-28,1100,Accounts Receivable,Sales,Asset purchase,579.41,0.00,EUR,1.0800,625.76,false
+JE-20261478,2026-09-28,6400,Travel Expense,HR,Subscription renewal,729.24,0.00,CAD,0.7300,532.35,false
+JE-20260411,2026-09-29,1100,Accounts Receivable,Engineering,Subscription renewal,0.00,595.25,USD,1.0000,595.25,false
+JE-20260746,2026-09-29,6100,Payroll Expense,HR,Expense report,0.00,599.30,USD,1.0000,599.30,false
+JE-20261024,2026-09-29,4100,Service Revenue,HR,Monthly accrual,0.00,1377.87,GBP,1.2700,1749.89,false
+JE-20260708,2026-09-30,5000,Cost of Goods Sold,Marketing,Monthly accrual,932.17,0.00,EUR,1.0800,1006.74,true
+JE-20260933,2026-09-30,1000,Cash,Engineering,Payroll run,2401.56,0.00,USD,1.0000,2401.56,false
+JE-20261007,2026-09-30,5000,Cost of Goods Sold,HR,Invoice payment,1472.36,0.00,CAD,0.7300,1074.82,true
+JE-20260562,2026-10-01,6300,Software Subscriptions,Operations,Monthly accrual,516.81,0.00,GBP,1.2700,656.35,false
+JE-20260788,2026-10-01,6400,Travel Expense,Sales,Vendor bill,577.21,0.00,EUR,1.0800,623.39,true
+JE-20260083,2026-10-02,1500,Equipment,HR,Monthly accrual,1729.20,0.00,EUR,1.0800,1867.54,true
+JE-20260809,2026-10-02,1100,Accounts Receivable,HR,Refund,3567.12,0.00,GBP,1.2700,4530.24,true
+JE-20260831,2026-10-02,4000,Product Revenue,Finance,Refund,0.00,405.90,EUR,1.0800,438.37,true
+JE-20261016,2026-10-02,4000,Product Revenue,Marketing,Subscription renewal,0.00,532.87,USD,1.0000,532.87,true
+JE-20261265,2026-10-02,4000,Product Revenue,Marketing,Asset purchase,0.00,612.03,USD,1.0000,612.03,true
+JE-20261418,2026-10-02,1100,Accounts Receivable,HR,Expense report,432.39,0.00,CAD,0.7300,315.64,true
+JE-20261458,2026-10-02,6200,Rent Expense,HR,Expense report,2033.12,0.00,GBP,1.2700,2582.06,false
+JE-20260113,2026-10-03,6400,Travel Expense,Operations,Vendor bill,1157.75,0.00,USD,1.0000,1157.75,false
+JE-20260117,2026-10-03,4100,Service Revenue,Marketing,Invoice payment,733.66,0.00,USD,1.0000,733.66,true
+JE-20260645,2026-10-04,1100,Accounts Receivable,HR,Expense report,777.78,0.00,USD,1.0000,777.78,false
+JE-20260711,2026-10-04,6100,Payroll Expense,Finance,Subscription renewal,2656.90,0.00,CAD,0.7300,1939.54,false
+JE-20261301,2026-10-04,1100,Accounts Receivable,Sales,Asset purchase,199.37,0.00,GBP,1.2700,253.20,true
+JE-20260899,2026-10-05,6100,Payroll Expense,Marketing,Subscription renewal,0.00,1619.30,USD,1.0000,1619.30,false
+JE-20261399,2026-10-05,5000,Cost of Goods Sold,Engineering,Vendor bill,872.62,0.00,GBP,1.2700,1108.23,true
+JE-20260039,2026-10-06,1500,Equipment,,Subscription renewal,310.20,0.00,GBP,1.2700,393.95,true
+JE-20260163,2026-10-06,1000,Cash,Finance,Refund,518.99,0.00,EUR,1.0800,560.51,true
+JE-20260225,2026-10-06,5000,Cost of Goods Sold,Marketing,Vendor bill,287.55,0.00,USD,1.0000,287.55,true
+JE-20260256,2026-10-06,2000,Accounts Payable,Engineering,Refund,0.00,771.46,USD,1.0000,771.46,false
+JE-20260306,2026-10-06,1500,Equipment,Marketing,Vendor bill,571.20,0.00,USD,1.0000,571.20,true
+JE-20260636,2026-10-06,6100,Payroll Expense,Finance,Payroll run,740.24,0.00,USD,1.0000,740.24,true
+JE-20260787,2026-10-06,2000,Accounts Payable,Finance,Monthly accrual,0.00,665.61,GBP,1.2700,845.32,true
+JE-20260813,2026-10-06,6100,Payroll Expense,HR,Subscription renewal,1595.45,0.00,USD,1.0000,1595.45,false
+JE-20260929,2026-10-07,1100,Accounts Receivable,Operations,Invoice payment,23.57,0.00,EUR,1.0800,25.46,true
+JE-20261497,2026-10-07,2000,Accounts Payable,HR,Monthly accrual,0.00,3200.59,GBP,1.2700,4064.75,true
+JE-20261044,2026-10-08,1000,Cash,HR,Expense report,954.31,0.00,USD,1.0000,954.31,true
+JE-20261081,2026-10-08,6300,Software Subscriptions,Engineering,Payroll run,624.95,0.00,USD,1.0000,624.95,true
+JE-20261476,2026-10-08,4100,Service Revenue,Finance,Expense report,0.00,415.80,USD,1.0000,415.80,true
+JE-20260014,2026-10-09,6400,Travel Expense,HR,Expense report,9716.38,0.00,GBP,1.2700,12339.80,true
+JE-20260473,2026-10-09,2000,Accounts Payable,Operations,Payroll run,0.00,3389.17,EUR,1.0800,3660.30,true
+JE-20260608,2026-10-09,1100,Accounts Receivable,HR,Monthly accrual,3282.62,0.00,EUR,1.0800,3545.23,true
+JE-20260643,2026-10-09,5000,Cost of Goods Sold,Engineering,Asset purchase,492.64,0.00,USD,1.0000,492.64,false
+JE-20260653,2026-10-09,6300,Software Subscriptions,Marketing,Refund,769.10,0.00,CAD,0.7300,561.44,true
+JE-20261140,2026-10-09,6300,Software Subscriptions,Operations,Expense report,1117.74,0.00,GBP,1.2700,1419.53,true
+JE-20261299,2026-10-09,4100,Service Revenue,Engineering,Invoice payment,0.00,968.14,EUR,1.0800,1045.59,true
+JE-20261203,2026-10-10,4100,Service Revenue,HR,Refund,0.00,560.35,EUR,1.0800,605.18,false
+JE-20261347,2026-10-10,1500,Equipment,Marketing,Vendor bill,729.18,0.00,EUR,1.0800,787.51,false
+JE-20260120,2026-10-11,4000,Product Revenue,Marketing,Expense report,0.00,165.88,EUR,1.0800,179.15,false
+JE-20260236,2026-10-11,6100,Payroll Expense,Marketing,Refund,5040.81,0.00,USD,1.0000,5040.81,true
+JE-20260488,2026-10-11,1500,Equipment,Sales,Payroll run,0.00,2037.00,CAD,0.7300,1487.01,true
+JE-20260606,2026-10-11,6100,Payroll Expense,Finance,Expense report,691.61,0.00,CAD,0.7300,504.88,true
+JE-20260716,2026-10-11,1100,Accounts Receivable,Marketing,Expense report,963.74,0.00,EUR,1.0800,1040.84,true
+JE-20260780,2026-10-11,1100,Accounts Receivable,Engineering,Vendor bill,374.57,0.00,USD,1.0000,374.57,false
+JE-20261326,2026-10-11,6200,Rent Expense,Marketing,Monthly accrual,5088.32,0.00,USD,1.0000,5088.32,false
+JE-20260299,2026-10-12,6300,Software Subscriptions,Engineering,Vendor bill,139.78,0.00,USD,1.0000,139.78,true
+JE-20260833,2026-10-12,2000,Accounts Payable,Sales,Expense report,0.00,1697.41,USD,1.0000,1697.41,false
+JE-20260991,2026-10-12,6100,Payroll Expense,Engineering,Expense report,113.87,0.00,GBP,1.2700,144.61,false
+JE-20261357,2026-10-12,5000,Cost of Goods Sold,Operations,Vendor bill,1241.04,0.00,USD,1.0000,1241.04,false
+JE-20260663,2026-10-13,1500,Equipment,HR,Vendor bill,125.20,0.00,CAD,0.7300,91.40,true
+JE-20260890,2026-10-13,5000,Cost of Goods Sold,Operations,Refund,277.63,0.00,CAD,0.7300,202.67,true
+JE-20260017,2026-10-14,4000,Product Revenue,Engineering,Asset purchase,0.00,797.80,EUR,1.0800,861.62,true
+JE-20260062,2026-10-14,6400,Travel Expense,Operations,Vendor bill,727.25,0.00,USD,1.0000,727.25,true
+JE-20260627,2026-10-14,1000,Cash,Engineering,Invoice payment,413.17,0.00,EUR,1.0800,446.22,false
+JE-20261178,2026-10-14,5000,Cost of Goods Sold,Marketing,Expense report,281.61,0.00,USD,1.0000,281.61,true
+JE-20260257,2026-10-15,1500,Equipment,HR,Monthly accrual,981.32,0.00,GBP,1.2700,1246.28,true
+JE-20260478,2026-10-15,4000,Product Revenue,Marketing,Refund,0.00,649.04,USD,1.0000,649.04,false
+JE-20260848,2026-10-15,6400,Travel Expense,Operations,Refund,1955.92,0.00,GBP,1.2700,2484.02,true
+JE-20260947,2026-10-15,2000,Accounts Payable,Engineering,Payroll run,0.00,664.83,CAD,0.7300,485.33,false
+JE-20261133,2026-10-15,6400,Travel Expense,Sales,Invoice payment,320.88,0.00,USD,1.0000,320.88,true
+JE-20261163,2026-10-15,2000,Accounts Payable,Marketing,Invoice payment,0.00,2221.67,USD,1.0000,2221.67,true
+JE-20261361,2026-10-15,6100,Payroll Expense,Sales,Invoice payment,0.00,704.49,GBP,1.2700,894.70,true
+JE-20260055,2026-10-16,6200,Rent Expense,Sales,Subscription renewal,5610.60,0.00,USD,1.0000,5610.60,true
+JE-20260686,2026-10-16,6100,Payroll Expense,Engineering,Monthly accrual,141.66,0.00,USD,1.0000,141.66,true
+JE-20261155,2026-10-16,1000,Cash,HR,Invoice payment,0.00,496.40,USD,1.0000,496.40,true
+JE-20261161,2026-10-16,6200,Rent Expense,Engineering,Subscription renewal,0.00,7592.55,USD,1.0000,7592.55,false
+JE-20260028,2026-10-17,1500,Equipment,Operations,Monthly accrual,0.00,205.84,USD,1.0000,205.84,true
+JE-20260460,2026-10-17,6200,Rent Expense,HR,Asset purchase,0.00,1355.14,EUR,1.0800,1463.55,true
+JE-20260729,2026-10-17,2000,Accounts Payable,Operations,Expense report,0.00,353.02,USD,1.0000,353.02,true
+JE-20260898,2026-10-17,4100,Service Revenue,Marketing,Invoice payment,0.00,180.43,EUR,1.0800,194.86,false
+JE-20260164,2026-10-18,1100,Accounts Receivable,Sales,Expense report,220.48,0.00,EUR,1.0800,238.12,true
+JE-20260197,2026-10-18,1000,Cash,Sales,Subscription renewal,785.85,0.00,GBP,1.2700,998.03,false
+JE-20260843,2026-10-18,2000,Accounts Payable,Sales,Payroll run,0.00,185.36,USD,1.0000,185.36,true
+JE-20260911,2026-10-18,2000,Accounts Payable,HR,Vendor bill,0.00,79.35,USD,1.0000,79.35,true
+JE-20261028,2026-10-18,1500,Equipment,Sales,Monthly accrual,683.24,0.00,CAD,0.7300,498.77,false
+JE-20261033,2026-10-18,2000,Accounts Payable,Engineering,Asset purchase,0.00,2216.15,USD,1.0000,2216.15,true
+JE-20261074,2026-10-18,2000,Accounts Payable,HR,Monthly accrual,0.00,1578.53,USD,1.0000,1578.53,false
+JE-20260156,2026-10-19,4000,Product Revenue,Marketing,Payroll run,0.00,259.37,USD,1.0000,259.37,false
+JE-20261215,2026-10-19,6200,Rent Expense,HR,Payroll run,10419.86,0.00,GBP,1.2700,13233.22,true
+JE-20260496,2026-10-20,4000,Product Revenue,Finance,Subscription renewal,0.00,3219.82,EUR,1.0800,3477.41,false
+JE-20260616,2026-10-20,4000,Product Revenue,Finance,Monthly accrual,0.00,879.79,EUR,1.0800,950.17,true
+JE-20260023,2026-10-21,6300,Software Subscriptions,Finance,Asset purchase,1470.70,0.00,USD,1.0000,1470.70,true
+JE-20260148,2026-10-22,6400,Travel Expense,Marketing,Vendor bill,0.00,2002.93,USD,1.0000,2002.93,false
+JE-20260400,2026-10-22,4100,Service Revenue,Operations,Monthly accrual,0.00,1180.31,USD,1.0000,1180.31,true
+JE-20260474,2026-10-22,6400,Travel Expense,Operations,Refund,693.25,0.00,CAD,0.7300,506.07,true
+JE-20260900,2026-10-22,6400,Travel Expense,Operations,Asset purchase,223.61,0.00,GBP,1.2700,283.98,false
+JE-20260114,2026-10-23,6200,Rent Expense,HR,Subscription renewal,728.33,0.00,EUR,1.0800,786.60,false
+JE-20260380,2026-10-23,6100,Payroll Expense,HR,Refund,2655.21,0.00,EUR,1.0800,2867.63,false
+JE-20260482,2026-10-23,4000,Product Revenue,HR,Asset purchase,754.44,0.00,USD,1.0000,754.44,true
+JE-20260484,2026-10-23,6400,Travel Expense,HR,Invoice payment,615.41,0.00,USD,1.0000,615.41,true
+JE-20260760,2026-10-23,6200,Rent Expense,Sales,Invoice payment,1367.96,0.00,USD,1.0000,1367.96,true
+JE-20260998,2026-10-23,4000,Product Revenue,HR,Payroll run,702.84,0.00,GBP,1.2700,892.61,true
+JE-20261370,2026-10-23,6100,Payroll Expense,HR,Monthly accrual,312.10,0.00,EUR,1.0800,337.07,true
+JE-20260012,2026-10-24,2000,Accounts Payable,Marketing,Vendor bill,725.99,0.00,EUR,1.0800,221565.69,true
+JE-20260089,2026-10-24,6200,Rent Expense,Sales,Invoice payment,1730.82,0.00,GBP,1.2700,87669.71,false
+JE-20260360,2026-10-24,2000,Accounts Payable,HR,Subscription renewal,0.00,385.50,GBP,1.2700,489.58,true
+JE-20260593,2026-10-24,6200,Rent Expense,Engineering,Vendor bill,6140.13,0.00,USD,1.0000,6140.13,true
+JE-20260945,2026-10-24,1000,Cash,HR,Refund,558.21,0.00,CAD,0.7300,407.49,true
+JE-20260990,2026-10-24,6400,Travel Expense,Engineering,Asset purchase,0.00,494.79,USD,1.0000,494.79,true
+JE-20261371,2026-10-24,6300,Software Subscriptions,Finance,Invoice payment,2265.62,0.00,EUR,1.0800,2446.87,true
+JE-20261009,2026-10-25,1500,Equipment,Operations,Expense report,402.23,0.00,USD,1.0000,402.23,false
+JE-20261219,2026-10-25,1100,Accounts Receivable,Marketing,Refund,6115.08,0.00,GBP,1.2700,7766.15,false
+JE-20260079,2026-10-26,1100,Accounts Receivable,HR,Monthly accrual,0.00,719.98,USD,1.0000,719.98,false
+JE-20260124,2026-10-26,6400,Travel Expense,Marketing,Payroll run,804.47,0.00,USD,1.0000,804.47,true
+JE-20260304,2026-10-26,6100,Payroll Expense,Marketing,Expense report,0.00,925.77,USD,1.0000,925.77,true
+JE-20260573,2026-10-26,1100,Accounts Receivable,Marketing,Invoice payment,596.46,0.00,EUR,1.0800,644.18,true
+JE-20260658,2026-10-26,2000,Accounts Payable,Marketing,Invoice payment,0.00,411.78,USD,1.0000,411.78,true
+JE-20260320,2026-10-27,2000,Accounts Payable,Sales,Asset purchase,0.00,171.48,CAD,0.7300,125.18,false
+JE-20260497,2026-10-27,6300,Software Subscriptions,Finance,Monthly accrual,0.00,303.47,EUR,1.0800,327.75,false
+JE-20260417,2026-10-28,6200,Rent Expense,Engineering,Payroll run,1235.68,0.00,USD,1.0000,1235.68,false
+JE-20260432,2026-10-28,4000,Product Revenue,HR,Vendor bill,498.38,0.00,CAD,0.7300,363.82,false
+JE-20260989,2026-10-28,5000,Cost of Goods Sold,Engineering,Invoice payment,615.80,0.00,GBP,1.2700,782.07,true
+JE-20261444,2026-10-28,1100,Accounts Receivable,Finance,Invoice payment,1084.30,0.00,USD,1.0000,1084.30,true
+JE-20260285,2026-10-29,5000,Cost of Goods Sold,Operations,Payroll run,537.26,0.00,EUR,1.0800,580.24,true
+JE-20260828,2026-10-29,1000,Cash,Engineering,Asset purchase,2109.73,0.00,USD,1.0000,2109.73,false
+JE-20261169,2026-10-29,4000,Product Revenue,Marketing,Asset purchase,0.00,1130.35,CAD,0.7300,825.16,true
+JE-20261379,2026-10-29,6400,Travel Expense,Operations,Payroll run,0.00,604.84,GBP,1.2700,768.15,true
+JE-20260352,2026-10-30,4000,Product Revenue,Marketing,Payroll run,0.00,1149.51,USD,1.0000,1149.51,true
+JE-20260734,2026-10-30,6100,Payroll Expense,Sales,Subscription renewal,4705.46,0.00,USD,1.0000,4705.46,true
+JE-20261388,2026-10-30,4100,Service Revenue,HR,Payroll run,0.00,568.87,EUR,1.0800,614.38,true
+JE-20260187,2026-10-31,1100,Accounts Receivable,Marketing,Payroll run,0.00,2430.47,USD,1.0000,2430.47,true
+JE-20260651,2026-10-31,6300,Software Subscriptions,HR,Payroll run,1139.46,0.00,EUR,1.0800,1230.62,false
+JE-20260747,2026-10-31,2000,Accounts Payable,Operations,Payroll run,0.00,1899.10,CAD,0.7300,1386.34,true
+JE-20260863,2026-10-31,6200,Rent Expense,Sales,Subscription renewal,0.00,376.93,USD,1.0000,376.93,true
+JE-20260928,2026-10-31,6200,Rent Expense,HR,Refund,283.46,0.00,USD,1.0000,283.46,true
+JE-20261198,2026-10-31,1000,Cash,Engineering,Expense report,376.12,0.00,GBP,1.2700,477.67,false
+JE-20261307,2026-10-31,6300,Software Subscriptions,,Expense report,0.00,206.62,EUR,1.0800,223.15,true
+JE-20260035,2026-11-01,1000,Cash,Engineering,Expense report,71.46,0.00,USD,1.0000,71.46,true
+JE-20260051,2026-11-01,1100,Accounts Receivable,Finance,Payroll run,2168.66,0.00,USD,1.0000,2168.66,true
+JE-20260074,2026-11-01,6100,Payroll Expense,Engineering,Asset purchase,1394.58,0.00,CAD,0.7300,1018.04,true
+JE-20260535,2026-11-01,2000,Accounts Payable,Finance,Invoice payment,484.06,0.00,EUR,1.0800,522.78,true
+JE-20260001,2026-11-02,5000,Cost of Goods Sold,Sales,Payroll run,723.12,0.00,CAD,0.7300,527.88,true
+JE-20260078,2026-11-02,1000,Cash,Finance,Expense report,244.72,0.00,USD,1.0000,244.72,false
+JE-20260101,2026-11-02,2000,Accounts Payable,Marketing,Expense report,800.02,0.00,USD,1.0000,800.02,false
+JE-20261411,2026-11-02,1500,Equipment,Engineering,Expense report,152.08,0.00,USD,1.0000,152.08,false
+JE-20260815,2026-11-03,6400,Travel Expense,Operations,Asset purchase,0.00,200.14,CAD,0.7300,146.10,false
+JE-20260121,2026-11-04,6300,Software Subscriptions,Finance,Monthly accrual,572.76,0.00,USD,1.0000,572.76,false
+JE-20260238,2026-11-04,6100,Payroll Expense,Marketing,Refund,650.21,0.00,USD,1.0000,650.21,true
+JE-20260678,2026-11-04,4000,Product Revenue,HR,Subscription renewal,0.00,1551.12,USD,1.0000,1551.12,true
+JE-20260875,2026-11-04,1000,Cash,Sales,Monthly accrual,297.38,0.00,GBP,1.2700,377.67,false
+JE-20261137,2026-11-04,6100,Payroll Expense,Engineering,Expense report,1111.48,0.00,GBP,1.2700,1411.58,true
+JE-20261254,2026-11-04,1500,Equipment,Marketing,Asset purchase,957.72,0.00,USD,1.0000,957.72,false
+JE-20261273,2026-11-04,1000,Cash,Operations,Vendor bill,0.00,120.91,USD,1.0000,120.91,true
+JE-20260228,2026-11-05,6100,Payroll Expense,Marketing,Subscription renewal,785.75,0.00,USD,1.0000,785.75,true
+JE-20260415,2026-11-05,1100,Accounts Receivable,Operations,Refund,327.04,0.00,USD,1.0000,327.04,true
+JE-20260622,2026-11-05,1000,Cash,Operations,Subscription renewal,1278.99,0.00,USD,1.0000,1278.99,true
+JE-20261271,2026-11-05,6200,Rent Expense,Engineering,Invoice payment,849.02,0.00,USD,1.0000,849.02,true
+JE-20260087,2026-11-06,1500,Equipment,Operations,Invoice payment,1373.31,0.00,CAD,0.7300,1002.52,true
+JE-20260340,2026-11-06,5000,Cost of Goods Sold,HR,Expense report,416.38,0.00,USD,1.0000,416.38,true
+JE-20260869,2026-11-06,1000,Cash,HR,Subscription renewal,796.44,0.00,CAD,0.7300,581.40,true
+JE-20261202,2026-11-06,2000,Accounts Payable,Sales,Expense report,0.00,564.01,USD,1.0000,564.01,false
+JE-20261432,2026-11-06,2000,Accounts Payable,Marketing,Subscription renewal,0.00,806.33,GBP,1.2700,1024.04,false
+JE-20261148,2026-11-07,1000,Cash,Engineering,Monthly accrual,3732.25,0.00,GBP,1.2700,4739.96,true
+JE-20261211,2026-11-07,6300,Software Subscriptions,HR,Payroll run,164.42,0.00,EUR,1.0800,177.57,true
+JE-20260422,2026-11-08,1000,Cash,Sales,Expense report,226.14,0.00,CAD,0.7300,165.08,false
+JE-20260786,2026-11-08,4000,Product Revenue,Operations,Refund,0.00,3279.68,USD,1.0000,3279.68,false
+JE-20261187,2026-11-08,6300,Software Subscriptions,Engineering,Subscription renewal,1141.42,0.00,EUR,1.0800,1232.73,false
+JE-20260396,2026-11-09,4000,Product Revenue,HR,Monthly accrual,0.00,1022.68,CAD,0.7300,746.56,false
+JE-20260551,2026-11-09,1500,Equipment,Finance,Expense report,0.00,194.29,USD,1.0000,194.29,true
+JE-20260582,2026-11-09,6300,Software Subscriptions,HR,Expense report,904.64,0.00,USD,1.0000,904.64,false
+JE-20260635,2026-11-09,1500,Equipment,Finance,Refund,89.49,0.00,EUR,1.0800,96.65,true
+JE-20260646,2026-11-09,1000,Cash,Finance,Invoice payment,659.78,0.00,USD,1.0000,659.78,true
+JE-20260926,2026-11-09,1500,Equipment,Operations,Monthly accrual,791.31,0.00,GBP,1.2700,1004.96,true
+JE-20260963,2026-11-09,1500,Equipment,Engineering,Vendor bill,366.93,0.00,CAD,0.7300,267.86,true
+JE-20261166,2026-11-09,6300,Software Subscriptions,Sales,Vendor bill,3847.12,0.00,CAD,0.7300,2808.40,false
+JE-20261194,2026-11-09,1100,Accounts Receivable,Engineering,Vendor bill,295.18,0.00,USD,1.0000,295.18,true
+JE-20261459,2026-11-09,5000,Cost of Goods Sold,Sales,Refund,785.15,0.00,USD,1.0000,785.15,true
+JE-20260188,2026-11-10,4100,Service Revenue,Sales,Payroll run,64.89,0.00,GBP,1.2700,82.41,false
+JE-20260561,2026-11-10,6200,Rent Expense,HR,Payroll run,976.43,0.00,USD,1.0000,976.43,true
+JE-20260604,2026-11-10,6400,Travel Expense,Engineering,Expense report,76.20,0.00,USD,1.0000,76.20,true
+JE-20260607,2026-11-10,2000,Accounts Payable,Sales,Payroll run,0.00,104.67,USD,1.0000,104.67,false
+JE-20260829,2026-11-10,6100,Payroll Expense,Operations,Monthly accrual,697.42,0.00,USD,1.0000,697.42,true
+JE-20261474,2026-11-10,6400,Travel Expense,Operations,Asset purchase,392.78,0.00,EUR,1.0800,424.20,false
+JE-20260129,2026-11-11,6100,Payroll Expense,Engineering,Asset purchase,309.78,0.00,USD,1.0000,309.78,false
+JE-20261135,2026-11-11,2000,Accounts Payable,HR,Subscription renewal,0.00,1459.50,GBP,1.2700,1853.57,false
+JE-20261264,2026-11-11,6100,Payroll Expense,Marketing,Expense report,644.31,0.00,USD,1.0000,644.31,true
+JE-20260255,2026-11-12,6100,Payroll Expense,Finance,Refund,1269.48,0.00,USD,1.0000,1269.48,false
+JE-20260501,2026-11-12,1100,Accounts Receivable,Engineering,Payroll run,734.46,0.00,USD,1.0000,734.46,true
+JE-20260601,2026-11-12,6300,Software Subscriptions,Sales,Refund,1400.82,0.00,CAD,0.7300,1022.60,true
+JE-20260677,2026-11-12,4000,Product Revenue,Marketing,Monthly accrual,0.00,290.43,EUR,1.0800,313.66,false
+JE-20260781,2026-11-12,4100,Service Revenue,Sales,Refund,0.00,537.70,GBP,1.2700,682.88,true
+JE-20261164,2026-11-12,6400,Travel Expense,Sales,Subscription renewal,1469.72,0.00,USD,1.0000,1469.72,true
+JE-20261266,2026-11-12,2000,Accounts Payable,Marketing,Refund,0.00,211.26,USD,1.0000,211.26,false
+JE-20261293,2026-11-12,2000,Accounts Payable,Sales,Monthly accrual,1277.49,0.00,USD,1.0000,1277.49,false
+JE-20260342,2026-11-13,6300,Software Subscriptions,Operations,Expense report,1069.11,0.00,USD,1.0000,1069.11,false
+JE-20260556,2026-11-13,5000,Cost of Goods Sold,Engineering,Vendor bill,989.44,0.00,GBP,1.2700,1256.59,true
+JE-20260821,2026-11-13,5000,Cost of Goods Sold,Finance,Invoice payment,611.91,0.00,EUR,1.0800,660.86,true
+JE-20260861,2026-11-13,1100,Accounts Receivable,Marketing,Payroll run,88.38,0.00,CAD,0.7300,64.52,false
+JE-20261020,2026-11-13,6100,Payroll Expense,Marketing,Subscription renewal,2003.58,0.00,CAD,0.7300,1462.61,true
+JE-20261060,2026-11-13,1100,Accounts Receivable,Sales,Payroll run,496.08,0.00,GBP,1.2700,630.02,false
+JE-20261339,2026-11-13,4000,Product Revenue,Operations,Vendor bill,0.00,1099.08,USD,1.0000,1099.08,true
+JE-20260151,2026-11-14,1000,Cash,Engineering,Asset purchase,3031.24,0.00,USD,1.0000,3031.24,false
+JE-20260438,2026-11-14,6200,Rent Expense,Marketing,Refund,62.36,0.00,USD,1.0000,62.36,true
+JE-20260467,2026-11-14,6100,Payroll Expense,Finance,Asset purchase,945.57,0.00,GBP,1.2700,1200.87,false
+JE-20260577,2026-11-14,2000,Accounts Payable,Finance,Vendor bill,0.00,1280.46,GBP,1.2700,1626.18,false
+JE-20260597,2026-11-14,6300,Software Subscriptions,Marketing,Payroll run,1949.39,0.00,USD,1.0000,1949.39,true
+JE-20261487,2026-11-14,4000,Product Revenue,Marketing,Invoice payment,0.00,413.75,USD,1.0000,413.75,true
+JE-20260267,2026-11-15,6400,Travel Expense,HR,Invoice payment,727.64,0.00,USD,1.0000,727.64,false
+JE-20260557,2026-11-15,5000,Cost of Goods Sold,HR,Payroll run,1618.05,0.00,USD,1.0000,1618.05,false
+JE-20260840,2026-11-15,1000,Cash,Finance,Asset purchase,2496.74,0.00,CAD,0.7300,1822.62,true
+JE-20261213,2026-11-15,2000,Accounts Payable,Marketing,Expense report,0.00,157.00,CAD,0.7300,114.61,false
+JE-20261224,2026-11-15,1000,Cash,Operations,Asset purchase,1126.87,0.00,GBP,1.2700,1431.12,true
+JE-20260016,2026-11-16,6200,Rent Expense,Marketing,Payroll run,0.00,774.77,CAD,0.7300,565.58,true
+JE-20260266,2026-11-16,1500,Equipment,Operations,Payroll run,696.05,0.00,EUR,1.0800,751.73,true
+JE-20260530,2026-11-16,6400,Travel Expense,Finance,Vendor bill,226.45,0.00,USD,1.0000,226.45,true
+JE-20260673,2026-11-16,1000,Cash,Engineering,Monthly accrual,783.59,0.00,CAD,0.7300,572.02,false
+JE-20260680,2026-11-16,5000,Cost of Goods Sold,HR,Asset purchase,2398.76,0.00,GBP,1.2700,3046.43,true
+JE-20261201,2026-11-16,6300,Software Subscriptions,HR,Invoice payment,865.42,0.00,USD,1.0000,865.42,true
+JE-20261207,2026-11-16,6400,Travel Expense,HR,Monthly accrual,45.63,0.00,CAD,0.7300,33.31,true
+JE-20261438,2026-11-16,5000,Cost of Goods Sold,Engineering,Payroll run,1648.24,0.00,GBP,1.2700,2093.26,false
+JE-20260543,2026-11-17,4000,Product Revenue,HR,Refund,0.00,543.31,EUR,1.0800,586.77,true
+JE-20260580,2026-11-17,2000,Accounts Payable,Marketing,Invoice payment,0.00,10217.58,EUR,1.0800,11034.99,true
+JE-20260591,2026-11-17,5000,Cost of Goods Sold,Sales,Refund,876.43,0.00,CAD,0.7300,639.79,true
+JE-20261268,2026-11-17,6100,Payroll Expense,Engineering,Asset purchase,117.36,0.00,USD,1.0000,117.36,true
+JE-20261419,2026-11-17,6300,Software Subscriptions,Operations,Vendor bill,1468.66,0.00,USD,1.0000,1468.66,false
+JE-20260096,2026-11-18,6100,Payroll Expense,Engineering,Asset purchase,0.00,319.67,EUR,1.0800,345.24,true
+JE-20260307,2026-11-18,2000,Accounts Payable,Marketing,Refund,842.69,0.00,USD,1.0000,842.69,true
+JE-20260383,2026-11-18,5000,Cost of Goods Sold,Finance,Expense report,602.35,0.00,USD,1.0000,602.35,true
+JE-20260549,2026-11-18,1000,Cash,Sales,Payroll run,1437.42,0.00,USD,1.0000,1437.42,false
+JE-20260568,2026-11-18,6400,Travel Expense,Sales,Asset purchase,93.86,0.00,GBP,1.2700,119.20,true
+JE-20260570,2026-11-18,1100,Accounts Receivable,Marketing,Vendor bill,1459.52,0.00,USD,1.0000,1459.52,false
+JE-20260795,2026-11-18,5000,Cost of Goods Sold,HR,Monthly accrual,0.00,376.14,CAD,0.7300,274.58,true
+JE-20260442,2026-11-19,4000,Product Revenue,Finance,Monthly accrual,0.00,1139.48,USD,1.0000,1139.48,false
+JE-20260878,2026-11-19,1500,Equipment,Operations,Vendor bill,1529.21,0.00,USD,1.0000,1529.21,true
+JE-20260942,2026-11-19,5000,Cost of Goods Sold,Marketing,Expense report,1066.32,0.00,GBP,1.2700,1354.23,true
+JE-20261479,2026-11-19,1000,Cash,Finance,Asset purchase,3397.79,0.00,CAD,0.7300,2480.39,false
+JE-20260132,2026-11-20,4000,Product Revenue,HR,Payroll run,0.00,822.32,EUR,1.0800,888.11,false
+JE-20260290,2026-11-20,6300,Software Subscriptions,Operations,Expense report,1405.72,0.00,USD,1.0000,1405.72,true
+JE-20260336,2026-11-20,1000,Cash,Engineering,Subscription renewal,1161.27,0.00,USD,1.0000,1161.27,true
+JE-20260493,2026-11-20,1000,Cash,Sales,Refund,791.92,0.00,USD,1.0000,791.92,false
+JE-20260769,2026-11-20,6100,Payroll Expense,HR,Payroll run,377.57,0.00,EUR,1.0800,407.78,false
+JE-20260916,2026-11-20,4000,Product Revenue,Finance,Monthly accrual,0.00,5341.37,GBP,1.2700,6783.54,true
+JE-20261107,2026-11-20,6400,Travel Expense,Operations,Monthly accrual,0.00,541.17,USD,1.0000,541.17,true
+JE-20260311,2026-11-21,6100,Payroll Expense,Sales,Invoice payment,549.91,0.00,GBP,1.2700,698.39,false
+JE-20260321,2026-11-21,6400,Travel Expense,HR,Vendor bill,875.77,0.00,USD,1.0000,875.77,false
+JE-20260433,2026-11-21,6300,Software Subscriptions,Finance,Invoice payment,0.00,1642.07,GBP,1.2700,2085.43,true
+JE-20260529,2026-11-21,6200,Rent Expense,Engineering,Payroll run,483.21,0.00,EUR,1.0800,521.87,false
+JE-20260575,2026-11-21,6100,Payroll Expense,Engineering,Monthly accrual,539.10,0.00,USD,1.0000,539.10,true
+JE-20260906,2026-11-21,1500,Equipment,Marketing,Payroll run,399.09,0.00,EUR,1.0800,431.02,true
+JE-20261244,2026-11-21,6200,Rent Expense,HR,Monthly accrual,575.48,0.00,USD,1.0000,575.48,true
+JE-20261410,2026-11-21,1000,Cash,Sales,Asset purchase,957.87,0.00,USD,1.0000,957.87,true
+JE-20260347,2026-11-22,5000,Cost of Goods Sold,Sales,Subscription renewal,2057.47,0.00,GBP,1.2700,2612.99,true
+JE-20261062,2026-11-22,4100,Service Revenue,Marketing,Vendor bill,0.00,276.44,CAD,0.7300,201.80,true
+JE-20260140,2026-11-23,1000,Cash,Sales,Asset purchase,532.32,0.00,EUR,1.0800,574.91,false
+JE-20260193,2026-11-23,4100,Service Revenue,Marketing,Monthly accrual,1044.13,0.00,USD,1.0000,1044.13,true
+JE-20260456,2026-11-23,6400,Travel Expense,Sales,Asset purchase,370.88,0.00,CAD,0.7300,270.74,true
+JE-20260632,2026-11-23,6100,Payroll Expense,Sales,Subscription renewal,414.50,0.00,EUR,1.0800,447.66,true
+JE-20260644,2026-11-23,1500,Equipment,Marketing,Expense report,8077.39,0.00,CAD,0.7300,5896.49,false
+JE-20260882,2026-11-23,4000,Product Revenue,Engineering,Monthly accrual,0.00,395.57,USD,1.0000,395.57,false
+JE-20261188,2026-11-23,4100,Service Revenue,Operations,Expense report,0.00,362.09,EUR,1.0800,391.06,true
+JE-20261404,2026-11-23,1000,Cash,Marketing,Expense report,261.74,0.00,EUR,1.0800,282.68,true
+JE-20261460,2026-11-23,6200,Rent Expense,Engineering,Invoice payment,159.43,0.00,USD,1.0000,159.43,true
+JE-20260182,2026-11-24,4100,Service Revenue,Engineering,Payroll run,0.00,505.72,USD,1.0000,505.72,false
+JE-20260988,2026-11-24,5000,Cost of Goods Sold,Sales,Asset purchase,3098.63,0.00,EUR,1.0800,3346.52,true
+JE-20261070,2026-11-24,6400,Travel Expense,Operations,Monthly accrual,2941.20,0.00,GBP,1.2700,3735.32,true
+JE-20261071,2026-11-24,1000,Cash,Engineering,Monthly accrual,182.94,0.00,CAD,0.7300,133.55,true
+JE-20261118,2026-11-24,6300,Software Subscriptions,Sales,Subscription renewal,1209.37,0.00,USD,1.0000,1209.37,false
+JE-20261303,2026-11-24,1100,Accounts Receivable,Marketing,Payroll run,0.00,1163.14,CAD,0.7300,849.09,false
+JE-20260061,2026-11-25,4000,Product Revenue,HR,Expense report,0.00,1203.58,USD,1.0000,1203.58,false
+JE-20261110,2026-11-25,5000,Cost of Goods Sold,Marketing,Subscription renewal,103.95,0.00,GBP,1.2700,132.02,false
+JE-20261467,2026-11-25,6400,Travel Expense,Sales,Refund,459.00,0.00,USD,1.0000,459.00,true
+JE-20260471,2026-11-26,1500,Equipment,Finance,Monthly accrual,817.78,0.00,CAD,0.7300,596.98,false
+JE-20260524,2026-11-26,6400,Travel Expense,Marketing,Asset purchase,556.10,0.00,USD,1.0000,556.10,true
+JE-20261276,2026-11-26,1500,Equipment,HR,Payroll run,899.58,0.00,USD,1.0000,899.58,true
+JE-20260021,2026-11-27,6100,Payroll Expense,Engineering,Payroll run,383.15,0.00,USD,1.0000,383.15,false
+JE-20260149,2026-11-27,5000,Cost of Goods Sold,HR,Refund,242.94,0.00,EUR,1.0800,262.38,true
+JE-20260243,2026-11-27,4100,Service Revenue,Operations,Invoice payment,0.00,145.93,EUR,1.0800,157.60,true
+JE-20260362,2026-11-27,6300,Software Subscriptions,HR,Refund,1285.33,0.00,USD,1.0000,1285.33,true
+JE-20260516,2026-11-27,2000,Accounts Payable,Finance,Asset purchase,0.00,967.13,CAD,0.7300,706.00,false
+JE-20260630,2026-11-27,6200,Rent Expense,Sales,Invoice payment,2067.32,0.00,USD,1.0000,2067.32,true
+JE-20260753,2026-11-27,6200,Rent Expense,Operations,Payroll run,367.85,0.00,CAD,0.7300,268.53,true
+JE-20261461,2026-11-27,4100,Service Revenue,Finance,Monthly accrual,0.00,1996.70,EUR,1.0800,2156.44,false
+JE-20260050,2026-11-28,5000,Cost of Goods Sold,HR,Payroll run,396.73,0.00,EUR,1.0800,428.47,true
+JE-20260172,2026-11-28,1100,Accounts Receivable,Marketing,Payroll run,0.00,599.18,GBP,1.2700,760.96,true
+JE-20260180,2026-11-28,6300,Software Subscriptions,Marketing,Payroll run,0.00,1419.69,USD,1.0000,1419.69,true
+JE-20261147,2026-11-28,1000,Cash,Engineering,Subscription renewal,0.00,5403.34,EUR,1.0800,5835.61,false
+JE-20260387,2026-11-29,1500,Equipment,Engineering,Invoice payment,131.24,0.00,GBP,1.2700,166.67,true
+JE-20260158,2026-11-30,6300,Software Subscriptions,HR,Vendor bill,2522.51,0.00,USD,1.0000,2522.51,true
+JE-20260292,2026-11-30,2000,Accounts Payable,Operations,Subscription renewal,1375.65,0.00,USD,1.0000,1375.65,true
+JE-20260458,2026-11-30,1000,Cash,Engineering,Vendor bill,341.46,0.00,EUR,1.0800,368.78,true
+JE-20260586,2026-11-30,1100,Accounts Receivable,Marketing,Asset purchase,343.64,0.00,GBP,1.2700,436.42,true
+JE-20260794,2026-11-30,1500,Equipment,Marketing,Expense report,411.43,0.00,GBP,1.2700,522.52,true
+JE-20260856,2026-11-30,1000,Cash,Marketing,Expense report,1757.33,0.00,USD,1.0000,1757.33,true
+JE-20261315,2026-11-30,4100,Service Revenue,Finance,Asset purchase,0.00,1253.90,USD,1.0000,1253.90,false
+JE-20260669,2026-12-01,6400,Travel Expense,Engineering,Monthly accrual,2454.78,0.00,EUR,1.0800,2651.16,true
+JE-20260832,2026-12-01,6400,Travel Expense,HR,Refund,970.74,0.00,EUR,1.0800,1048.40,true
+JE-20261064,2026-12-01,1100,Accounts Receivable,HR,Subscription renewal,227.48,0.00,USD,1.0000,227.48,true
+JE-20261121,2026-12-01,6400,Travel Expense,Engineering,Refund,2160.02,0.00,EUR,1.0800,2332.82,true
+JE-20261151,2026-12-01,2000,Accounts Payable,HR,Subscription renewal,0.00,892.72,USD,1.0000,892.72,true
+JE-20260047,2026-12-02,6100,Payroll Expense,Engineering,Expense report,0.00,1561.25,USD,1.0000,1561.25,false
+JE-20260064,2026-12-02,6300,Software Subscriptions,Marketing,Subscription renewal,3984.60,0.00,USD,1.0000,3984.60,false
+JE-20260139,2026-12-02,4000,Product Revenue,Sales,Refund,0.00,212.30,USD,1.0000,212.30,false
+JE-20260752,2026-12-02,1500,Equipment,Finance,Payroll run,452.23,0.00,CAD,0.7300,330.13,true
+JE-20260823,2026-12-02,6300,Software Subscriptions,Operations,Monthly accrual,1092.13,0.00,GBP,1.2700,1387.01,true
+JE-20260286,2026-12-03,1500,Equipment,Engineering,Vendor bill,0.00,800.76,USD,1.0000,800.76,false
+JE-20260323,2026-12-03,2000,Accounts Payable,Engineering,Payroll run,0.00,232.92,USD,1.0000,232.92,false
+JE-20260418,2026-12-03,6200,Rent Expense,Operations,Refund,2416.54,0.00,GBP,1.2700,3069.01,false
+JE-20260742,2026-12-03,6300,Software Subscriptions,Operations,Asset purchase,136.14,0.00,USD,1.0000,136.14,false
+JE-20261263,2026-12-03,1100,Accounts Receivable,Finance,Refund,435.98,0.00,CAD,0.7300,318.27,true
+JE-20261421,2026-12-03,1000,Cash,Sales,Vendor bill,1152.30,0.00,GBP,1.2700,1463.42,true
+JE-20260043,2026-12-04,6100,Payroll Expense,HR,Payroll run,146.67,0.00,GBP,1.2700,186.27,false
+JE-20260103,2026-12-04,5000,Cost of Goods Sold,Sales,Expense report,0.00,1663.85,CAD,0.7300,1214.61,true
+JE-20260868,2026-12-04,6200,Rent Expense,Sales,Payroll run,638.00,0.00,USD,1.0000,638.00,false
+JE-20260437,2026-12-05,1000,Cash,Finance,Expense report,276.69,0.00,USD,1.0000,276.69,true
+JE-20260725,2026-12-05,1000,Cash,Marketing,Expense report,2220.63,0.00,USD,1.0000,2220.63,true
+JE-20260800,2026-12-05,4100,Service Revenue,Engineering,Refund,0.00,1640.00,USD,1.0000,1640.00,true
+JE-20261209,2026-12-05,4100,Service Revenue,Marketing,Expense report,0.00,2949.70,CAD,0.7300,2153.28,false
+JE-20261251,2026-12-05,6300,Software Subscriptions,Engineering,Asset purchase,570.50,0.00,CAD,0.7300,416.46,true
+JE-20261453,2026-12-05,5000,Cost of Goods Sold,Operations,Payroll run,969.30,0.00,CAD,0.7300,707.59,true
+JE-20261455,2026-12-05,6100,Payroll Expense,Sales,Vendor bill,0.00,643.90,CAD,0.7300,470.05,true
+JE-20260060,2026-12-06,6100,Payroll Expense,Marketing,Refund,811.84,0.00,USD,1.0000,811.84,true
+JE-20260147,2026-12-06,1500,Equipment,HR,Monthly accrual,1356.74,0.00,USD,1.0000,1356.74,true
+JE-20260688,2026-12-06,1100,Accounts Receivable,Operations,Subscription renewal,1189.69,0.00,GBP,1.2700,1510.91,true
+JE-20260755,2026-12-06,5000,Cost of Goods Sold,Marketing,Payroll run,5028.73,0.00,USD,1.0000,5028.73,true
+JE-20260797,2026-12-06,4100,Service Revenue,Finance,Subscription renewal,0.00,112.96,USD,1.0000,112.96,true
+JE-20260819,2026-12-06,6100,Payroll Expense,HR,Asset purchase,88.81,0.00,CAD,0.7300,64.83,true
+JE-20260631,2026-12-07,6300,Software Subscriptions,Sales,Invoice payment,545.09,0.00,USD,1.0000,545.09,true
+JE-20260143,2026-12-08,5000,Cost of Goods Sold,Engineering,Vendor bill,878.39,0.00,GBP,1.2700,1115.56,true
+JE-20260578,2026-12-08,6400,Travel Expense,Marketing,Vendor bill,0.00,4050.42,USD,1.0000,4050.42,true
+JE-20261180,2026-12-08,1100,Accounts Receivable,Operations,Expense report,1504.77,0.00,CAD,0.7300,1098.48,true
+JE-20261358,2026-12-08,6300,Software Subscriptions,Finance,Asset purchase,823.42,0.00,USD,1.0000,823.42,true
+JE-20260242,2026-12-09,2000,Accounts Payable,HR,Vendor bill,0.00,1083.86,EUR,1.0800,1170.57,false
+JE-20260430,2026-12-09,6200,Rent Expense,Sales,Refund,1386.07,0.00,GBP,1.2700,1760.31,false
+JE-20261255,2026-12-09,6200,Rent Expense,Engineering,Refund,0.00,96.34,GBP,1.2700,122.35,true
+JE-20261442,2026-12-09,6200,Rent Expense,,Refund,357.45,0.00,USD,1.0000,357.45,true
+JE-20260350,2026-12-10,6200,Rent Expense,HR,Monthly accrual,343.66,0.00,CAD,0.7300,250.87,true
+JE-20260351,2026-12-10,2000,Accounts Payable,Engineering,Vendor bill,0.00,1320.89,CAD,0.7300,964.25,false
+JE-20260369,2026-12-10,1000,Cash,Marketing,Refund,1210.23,0.00,EUR,1.0800,1307.05,false
+JE-20260464,2026-12-10,4100,Service Revenue,HR,Payroll run,676.97,0.00,USD,1.0000,676.97,true
+JE-20260481,2026-12-10,6400,Travel Expense,Finance,Refund,398.45,0.00,USD,1.0000,398.45,false
+JE-20260692,2026-12-10,5000,Cost of Goods Sold,Finance,Refund,237.13,0.00,USD,1.0000,237.13,true
+JE-20261245,2026-12-10,6200,Rent Expense,HR,Vendor bill,365.70,0.00,GBP,1.2700,464.44,true
+JE-20260007,2026-12-11,6100,Payroll Expense,Finance,Subscription renewal,1271.08,0.00,USD,1.0000,1271.08,true
+JE-20260030,2026-12-11,4000,Product Revenue,Finance,Subscription renewal,0.00,198.03,GBP,1.2700,251.50,false
+JE-20260196,2026-12-11,6400,Travel Expense,Engineering,Asset purchase,1081.15,0.00,EUR,1.0800,1167.64,true
+JE-20260691,2026-12-11,1100,Accounts Receivable,Engineering,Invoice payment,108.22,0.00,USD,1.0000,108.22,true
+JE-20260392,2026-12-12,6200,Rent Expense,Sales,Payroll run,1535.21,0.00,EUR,1.0800,1658.03,true
+JE-20261222,2026-12-12,4100,Service Revenue,Operations,Payroll run,616.71,0.00,CAD,0.7300,450.20,true
+JE-20260748,2026-12-13,2000,Accounts Payable,Engineering,Subscription renewal,0.00,245.38,USD,1.0000,245.38,true
+JE-20260750,2026-12-13,6400,Travel Expense,HR,Asset purchase,379.90,0.00,GBP,1.2700,482.47,true
+JE-20260864,2026-12-13,6400,Travel Expense,Sales,Monthly accrual,2587.98,0.00,GBP,1.2700,3286.73,true
+JE-20261184,2026-12-13,5000,Cost of Goods Sold,Marketing,Expense report,101.41,0.00,USD,1.0000,101.41,true
+JE-20260846,2026-12-14,6100,Payroll Expense,Marketing,Vendor bill,2172.44,0.00,EUR,1.0800,2346.24,true
+JE-20260951,2026-12-14,2000,Accounts Payable,Engineering,Invoice payment,0.00,2705.28,GBP,1.2700,3435.71,false
+JE-20261316,2026-12-14,1000,Cash,Finance,Vendor bill,130.35,0.00,USD,1.0000,130.35,true
+JE-20260424,2026-12-15,6300,Software Subscriptions,,Refund,6103.48,0.00,USD,1.0000,6103.48,true
+JE-20260735,2026-12-15,6300,Software Subscriptions,Engineering,Subscription renewal,0.00,348.05,USD,1.0000,348.05,true
+JE-20260802,2026-12-15,6300,Software Subscriptions,Marketing,Subscription renewal,2473.98,0.00,USD,1.0000,2473.98,true
+JE-20260871,2026-12-15,6400,Travel Expense,Sales,Asset purchase,564.76,0.00,EUR,1.0800,609.94,true
+JE-20260894,2026-12-15,1000,Cash,HR,Asset purchase,255.64,0.00,USD,1.0000,255.64,false
+JE-20261324,2026-12-15,4000,Product Revenue,Operations,Subscription renewal,0.00,846.51,USD,1.0000,846.51,false
+JE-20260110,2026-12-16,6200,Rent Expense,Engineering,Monthly accrual,1965.71,0.00,EUR,1.0800,2122.97,true
+JE-20260540,2026-12-16,6100,Payroll Expense,Marketing,Asset purchase,1505.28,0.00,GBP,1.2700,1911.71,true
+JE-20260811,2026-12-16,1000,Cash,Operations,Subscription renewal,493.79,0.00,GBP,1.2700,627.11,true
+JE-20260241,2026-12-17,6200,Rent Expense,Engineering,Subscription renewal,1666.06,0.00,EUR,1.0800,1799.34,true
+JE-20260971,2026-12-17,2000,Accounts Payable,Marketing,Monthly accrual,0.00,3258.00,CAD,0.7300,2378.34,true
+JE-20261015,2026-12-17,6100,Payroll Expense,Operations,Asset purchase,888.82,0.00,USD,1.0000,888.82,true
+JE-20261119,2026-12-17,1100,Accounts Receivable,Marketing,Subscription renewal,967.84,0.00,GBP,1.2700,1229.16,true
+JE-20260375,2026-12-18,1500,Equipment,Marketing,Expense report,3408.96,0.00,USD,1.0000,3408.96,true
+JE-20260526,2026-12-18,6100,Payroll Expense,Sales,Refund,384.45,0.00,USD,1.0000,384.45,false
+JE-20260994,2026-12-18,6300,Software Subscriptions,Sales,Subscription renewal,0.00,1450.73,CAD,0.7300,1059.03,true
+JE-20261055,2026-12-18,1500,Equipment,HR,Payroll run,802.19,0.00,EUR,1.0800,866.37,false
+JE-20261337,2026-12-18,6100,Payroll Expense,Engineering,Monthly accrual,320.78,0.00,EUR,1.0800,346.44,true
+JE-20261351,2026-12-18,1000,Cash,Finance,Monthly accrual,574.87,0.00,USD,1.0000,574.87,true
+JE-20261381,2026-12-18,2000,Accounts Payable,Operations,Payroll run,0.00,511.89,USD,1.0000,511.89,false
+JE-20260195,2026-12-19,1500,Equipment,Operations,Expense report,6869.97,0.00,USD,1.0000,6869.97,true
+JE-20260698,2026-12-19,6400,Travel Expense,HR,Asset purchase,379.64,0.00,USD,1.0000,379.64,true
+JE-20261014,2026-12-20,5000,Cost of Goods Sold,Marketing,Asset purchase,380.57,0.00,GBP,1.2700,483.32,true
+JE-20261139,2026-12-20,2000,Accounts Payable,Operations,Monthly accrual,1281.98,0.00,USD,1.0000,1281.98,false
+JE-20261413,2026-12-20,6300,Software Subscriptions,Engineering,Refund,3068.65,0.00,CAD,0.7300,2240.11,true
+JE-20261425,2026-12-20,2000,Accounts Payable,HR,Refund,0.00,1122.93,CAD,0.7300,819.74,true
+JE-20260170,2026-12-21,4000,Product Revenue,Engineering,Invoice payment,0.00,1658.63,EUR,1.0800,1791.32,true
+JE-20260521,2026-12-21,6200,Rent Expense,HR,Asset purchase,637.94,0.00,USD,1.0000,637.94,false
+JE-20260901,2026-12-21,4000,Product Revenue,Finance,Vendor bill,221.96,0.00,USD,1.0000,221.96,true
+JE-20260915,2026-12-21,1500,Equipment,Marketing,Subscription renewal,499.33,0.00,USD,1.0000,499.33,true
+JE-20261098,2026-12-21,2000,Accounts Payable,Sales,Vendor bill,0.00,255.45,USD,1.0000,255.45,true
+JE-20260358,2026-12-22,1500,Equipment,Finance,Expense report,567.41,0.00,USD,1.0000,567.41,true
+JE-20260405,2026-12-22,1100,Accounts Receivable,Marketing,Subscription renewal,0.00,580.33,EUR,1.0800,626.76,true
+JE-20260679,2026-12-22,1100,Accounts Receivable,Operations,Refund,1008.46,0.00,CAD,0.7300,736.18,true
+JE-20260876,2026-12-22,1500,Equipment,Engineering,Payroll run,1027.28,0.00,USD,1.0000,1027.28,true
+JE-20260917,2026-12-22,6300,Software Subscriptions,HR,Expense report,1745.57,0.00,CAD,0.7300,1274.27,true
+JE-20261182,2026-12-22,1100,Accounts Receivable,Marketing,Expense report,715.77,0.00,USD,1.0000,99827.36,true
+JE-20261481,2026-12-22,4100,Service Revenue,Engineering,Refund,0.00,202.43,USD,1.0000,202.43,true
+JE-20260131,2026-12-23,6100,Payroll Expense,HR,Monthly accrual,4474.99,0.00,USD,1.0000,4474.99,false
+JE-20260413,2026-12-23,4100,Service Revenue,Marketing,Asset purchase,0.00,5867.41,USD,1.0000,5867.41,true
+JE-20260525,2026-12-23,4000,Product Revenue,HR,Asset purchase,0.00,269.09,USD,1.0000,269.09,true
+JE-20260576,2026-12-23,6400,Travel Expense,Operations,Expense report,2276.99,0.00,EUR,1.0800,2459.15,true
+JE-20260721,2026-12-23,5000,Cost of Goods Sold,HR,Monthly accrual,986.55,0.00,USD,1.0000,986.55,false
+JE-20260867,2026-12-23,1100,Accounts Receivable,Finance,Expense report,614.04,0.00,USD,1.0000,614.04,true
+JE-20260202,2026-12-24,1100,Accounts Receivable,Sales,Refund,176.18,0.00,EUR,1.0800,190.27,true
+JE-20260331,2026-12-24,6400,Travel Expense,Engineering,Refund,421.09,0.00,USD,1.0000,421.09,true
+JE-20260261,2026-12-25,1000,Cash,Operations,Subscription renewal,432.47,0.00,GBP,1.2700,549.24,true
+JE-20260773,2026-12-25,1100,Accounts Receivable,Operations,Subscription renewal,3375.17,0.00,GBP,1.2700,4286.47,true
+JE-20260090,2026-12-26,4000,Product Revenue,Sales,Subscription renewal,0.00,939.15,EUR,1.0800,1014.28,true
+JE-20260862,2026-12-26,6100,Payroll Expense,HR,Expense report,0.00,121.45,USD,1.0000,121.45,true
+JE-20261072,2026-12-26,6100,Payroll Expense,Finance,Expense report,695.64,0.00,CAD,0.7300,507.82,true
+JE-20261362,2026-12-26,5000,Cost of Goods Sold,Engineering,Asset purchase,0.00,709.35,USD,1.0000,709.35,true
+JE-20261482,2026-12-26,6100,Payroll Expense,HR,Subscription renewal,438.10,0.00,EUR,1.0800,473.15,false
+JE-20260200,2026-12-27,6200,Rent Expense,Marketing,Monthly accrual,338.49,0.00,EUR,1.0800,365.57,false
+JE-20260565,2026-12-27,6200,Rent Expense,Finance,Asset purchase,520.01,0.00,GBP,1.2700,660.41,true
+JE-20260588,2026-12-27,5000,Cost of Goods Sold,Operations,Subscription renewal,3343.52,0.00,EUR,1.0800,3611.00,true
+JE-20260727,2026-12-27,4100,Service Revenue,Engineering,Subscription renewal,0.00,250.47,EUR,1.0800,270.51,true

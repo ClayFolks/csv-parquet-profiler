@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- Made by Farbod Yekta. -->
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CSV &amp; Parquet Data Profiler: data quality profiling, schema drift and cleaning scripts</title>
+<meta name="description" content="Browser-based data quality profiler for CSV, TSV, JSON Lines and Parquet files: column statistics, missing values, outliers, duplicates, schema drift comparison, and SQL and Python cleaning scripts.">
+<meta name="theme-color" content="#0f141b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script>
+  try { var t = localStorage.getItem("cpp.theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="icons/icon.svg" alt="" width="28" height="28">
+    <div class="brand-text">
+      <span class="brand-name">CSV &amp; Parquet Data Profiler</span>
+      <span class="brand-sub">ClayFolks · Data quality workbench</span>
+    </div>
+  </div>
+  <nav class="views" role="tablist" aria-label="Workbench views">
+    <button type="button" role="tab" data-view="overview" aria-selected="true">Overview</button>
+    <button type="button" role="tab" data-view="columns" aria-selected="false">Columns</button>
+    <button type="button" role="tab" data-view="duplicates" aria-selected="false">Duplicates</button>
+    <button type="button" role="tab" data-view="drift" aria-selected="false">Schema drift</button>
+    <button type="button" role="tab" data-view="scripts" aria-selected="false">SQL &amp; Python</button>
+    <button type="button" role="tab" data-view="export" aria-selected="false">Export</button>
+    <button type="button" role="tab" data-view="preview" aria-selected="false">Data preview</button>
+  </nav>
+  <div class="top-actions">
+    <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme" title="Switch theme"></button>
+    <span id="pro-slot"></span>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Datasets">
+    <section class="panel">
+      <h2 class="panel-title">Sample datasets</h2>
+      <div id="sampleList" class="sample-list"></div>
+    </section>
+    <section class="panel">
+      <h2 class="panel-title">Upload a file</h2>
+      <label class="dropzone" id="dropzone" for="fileInput">
+        <strong>Drop a file here</strong>
+        <span>or click to browse</span>
+        <span class="formats">CSV · TSV · JSONL · JSON · Parquet</span>
+        <input type="file" id="fileInput" accept=".csv,.tsv,.tab,.jsonl,.ndjson,.json,.parquet,.pq,text/csv,application/json" hidden>
+      </label>
+      <p class="muted small" id="limitNote">Free preview: uploads up to 2 MB / 5,000 rows. Pro removes the limit.</p>
+    </section>
+    <section class="panel" id="loadedPanel" hidden>
+      <h2 class="panel-title">Loaded datasets</h2>
+      <div id="loadedList" class="sample-list"></div>
+    </section>
+    <section class="panel">
+      <h2 class="panel-title">Privacy</h2>
+      <p class="muted small">Files are parsed and profiled locally in your browser. Nothing is uploaded to a server.</p>
+    </section>
+  </aside>
+
+  <main class="content" id="content">
+    <div class="dataset-head" id="datasetHead">
+      <div>
+        <h1 id="dsTitle">Loading sample…</h1>
+        <div class="ds-meta" id="dsMeta"></div>
+      </div>
+      <div class="head-actions">
+        <button type="button" class="btn" id="exportQuick">Export audit report</button>
+      </div>
+    </div>
+    <div id="statusBar" class="status-bar" role="status" aria-live="polite" hidden></div>
+
+    <section class="view" data-view="overview" id="view-overview"></section>
+    <section class="view" data-view="columns" id="view-columns" hidden></section>
+    <section class="view" data-view="duplicates" id="view-duplicates" hidden></section>
+    <section class="view" data-view="drift" id="view-drift" hidden></section>
+    <section class="view" data-view="scripts" id="view-scripts" hidden></section>
+    <section class="view" data-view="export" id="view-export" hidden></section>
+    <section class="view" data-view="preview" id="view-preview" hidden></section>
+  </main>
+</div>
+
+<footer class="statusbar">
+  <span id="stDataset">No dataset</span>
+  <span id="stRows"></span>
+  <span id="stEngine">Profiler ready</span>
+  <span class="spacer"></span>
+  <span>Runs locally in your browser</span>
+  <span>Copyright (c) 2026 ClayFolks.</span>
+</footer>
+
+<script src="license-core.js"></script>
+<script src="pro-gate.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
